@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import { srcSetFor } from "@/lib/imageSrcSet";
 
 const BLOCK_TAG_RE = /<(p|div|ul|ol|li|table|h[1-6]|blockquote|section|figure|pre|hr|dl|form|details|address|fieldset)\b/i;
@@ -194,8 +195,19 @@ const renderBlock = (block, blockIdx, sectionId) => {
   }
 };
 
-const BlogRenderer = ({ content }) => {
+// Index of the section after which `midSlot` (the inline lead form) goes:
+// halfway through the article body, always before the closing sections.
+const CLOSING_SECTION = /^(conclusion|author|faq|related)/i;
+const midSlotIndex = (sections) => {
+  const end = sections.findIndex((s) => s && CLOSING_SECTION.test(s.id || ""));
+  const bodyLen = end > 0 ? end : sections.length;
+  if (bodyLen < 3) return -1;
+  return Math.floor(bodyLen / 2) - 1;
+};
+
+const BlogRenderer = ({ content, midSlot = null }) => {
   if (!content || !Array.isArray(content.sections)) return null;
+  const slotAfter = midSlot ? midSlotIndex(content.sections) : -1;
 
   return (
     <>
@@ -205,12 +217,15 @@ const BlogRenderer = ({ content }) => {
         const blocks = Array.isArray(section.blocks) ? section.blocks : [];
 
         return (
-          <section key={sectionId} id={sectionId} className="mb-5 mt-4">
-            {section.heading || section.id === "related-blogs" ? (
-              <h2 className="fw-bold">{section.heading || "Related reads"}</h2>
-            ) : null}
-            {blocks.map((block, bIdx) => renderBlock(block, bIdx, sectionId))}
-          </section>
+          <Fragment key={sectionId}>
+            <section id={sectionId} className="mb-5 mt-4">
+              {section.heading || section.id === "related-blogs" ? (
+                <h2 className="fw-bold">{section.heading || "Related reads"}</h2>
+              ) : null}
+              {blocks.map((block, bIdx) => renderBlock(block, bIdx, sectionId))}
+            </section>
+            {sIdx === slotAfter ? midSlot : null}
+          </Fragment>
         );
       })}
     </>

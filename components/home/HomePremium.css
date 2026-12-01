@@ -321,6 +321,7 @@
 .home-shell .hp-sec-blog                  { contain-intrinsic-size: auto 1410px; }
 .home-shell .faq2-section                 { contain-intrinsic-size: auto 760px; }
 .home-shell .cta-section-v2               { contain-intrinsic-size: auto 350px; }
+.home-shell main > .svc-form-section { contain-intrinsic-size: auto 1390px; }
 .home-shell > footer                      { contain-intrinsic-size: auto 1440px; }
 @media (min-width: 992px) {
   .home-shell .hp-sec-svc                   { contain-intrinsic-size: auto 920px; }
@@ -334,6 +335,7 @@
   .home-shell .hp-sec-blog                  { contain-intrinsic-size: auto 980px; }
   .home-shell .faq2-section                 { contain-intrinsic-size: auto 480px; }
   .home-shell .cta-section-v2               { contain-intrinsic-size: auto 280px; }
+  .home-shell main > .svc-form-section { contain-intrinsic-size: auto 580px; }
   .home-shell > footer                      { contain-intrinsic-size: auto 620px; }
 }
 

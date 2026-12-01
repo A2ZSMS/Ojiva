@@ -7,6 +7,7 @@ import { faqSchema } from '@/lib/metadata';
 // ── JSON-driven blog infrastructure ──────────────────────
 import BlogLayout from '@/components/blogs/BlogLayout';
 import BlogRenderer from '@/components/blogs/BlogRenderer';
+import BlogInlineLead from '@/components/blogs/BlogInlineLead';
 
 // ── JSON Blog Imports (one per slug in blog.json) ──
 // Files are organised as public/data/blogs/YYYY/MM/<slug>.json.
@@ -374,7 +375,10 @@ export default async function BlogPost({ params }) {
         category={blog.category}
         toc={jsonContent.toc}
       >
-        <BlogRenderer content={jsonContent} />
+        <BlogRenderer
+          content={jsonContent}
+          midSlot={<BlogInlineLead slug={blog.slug} category={blog.category} />}
+        />
       </BlogLayout>
     </>
   );

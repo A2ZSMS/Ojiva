@@ -135,10 +135,12 @@ export default function LandingLeadForm({
   introLabel    = 'YOUR BUSINESS. YOUR WALKTHROUGH.',
   nextStepText  = 'Our team contacts you to discuss your use case and arrange your demo.',
   formLabel     = 'Request a WhatsApp Business API demo',
+  urgency       = true,  /* false hides the countdown, "slots left" strip and activity ticker (full card only) */
+  initialService = '',   /* pre-selects the service question */
 }) {
   const router    = useRouter();
-  const countdown = useCountdown(!compact);
-  const activity  = useActivity(!compact);
+  const countdown = useCountdown(!compact && urgency);
+  const activity  = useActivity(!compact && urgency);
   const formId = useId();
   const formRef = useRef(null);
   const inFlight = useRef(false);
@@ -153,7 +155,7 @@ export default function LandingLeadForm({
     return RULES[key](value);
   }, [askService, requireCompany, requireEmail]);
 
-  const [form,         setForm]         = useState({ name:'', email:'', phone:'', company:'', service:'', message:'' });
+  const [form,         setForm]         = useState({ name:'', email:'', phone:'', company:'', service:initialService, message:'' });
   const [volume,       setVolume]       = useState('');
   const [errors,       setErrors]       = useState(EMPTY_ERR);
   const [touched,      setTouched]      = useState({});
@@ -366,6 +368,7 @@ export default function LandingLeadForm({
   return (
     <div className="llf-card">
 
+      {urgency && <>
       {/* ── 1. Dark countdown bar (green default; override via accentColor) ── */}
       <div
         className="llf-bar-countdown"
@@ -384,6 +387,8 @@ export default function LandingLeadForm({
           : <>Only <strong>{spotsLeft} setup slots available this month</strong> — secure yours before they&apos;re gone</>
         }
       </div>
+
+      </>}
 
       {/* ── 3. Green response strip ── */}
       <div className="llf-bar-response">
@@ -523,6 +528,7 @@ export default function LandingLeadForm({
         <span><i className="bi bi-lightning-charge-fill" style={{ color:'#f59e0b' }} /> Reply in 2 hrs</span>
       </div>
 
+      {urgency && <>
       {/* ── 8. Activity feed ── */}
       <div className="llf-act">
         <span className="llf-dot llf-dot--green" />
@@ -531,6 +537,7 @@ export default function LandingLeadForm({
           <span className="llf-act-ago">{activity.ago}</span>
         </span>
       </div>
+      </>}
 
     </div>
   );

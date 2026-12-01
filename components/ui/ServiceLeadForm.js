@@ -41,9 +41,13 @@ export default function ServiceLeadForm({
   formBadge       = 'Instant Setup · No lock-in · No credit card',
   submitLabel     = 'Book My Demo & Get Pricing →',
   thankYouUrl,
+  urgency,          // false hides fake-urgency strips (new placements)
+  services,         // service options; omit for the form's default list
+  initialService,   // pre-selected service
+  id,               // optional section id (anchor)
 }) {
   return (
-    <section className="svc-form-section">
+    <section className="svc-form-section" id={id}>
       <div className="container">
         <div className="row align-items-center g-5">
 
@@ -52,8 +56,12 @@ export default function ServiceLeadForm({
             <div className="svc-form-left">
               <p className="svc-form-eyebrow">{eyebrow}</p>
               <h2 className="svc-form-h2">
-                {headingHighlight
-                  ? <>{heading.replace(headingHighlight, '')} <span>{headingHighlight}</span></>
+                {headingHighlight && heading.includes(headingHighlight)
+                  ? <>
+                      {heading.slice(0, heading.indexOf(headingHighlight))}
+                      <span>{headingHighlight}</span>
+                      {heading.slice(heading.indexOf(headingHighlight) + headingHighlight.length)}
+                    </>
                   : heading
                 }
               </h2>
@@ -88,6 +96,9 @@ export default function ServiceLeadForm({
               badge={formBadge}
               submitLabel={submitLabel}
               thankYouUrl={thankYouUrl || THANK_YOU_SERVICE}
+              {...(urgency !== undefined && { urgency })}
+              {...(services !== undefined && { services })}
+              {...(initialService !== undefined && { initialService })}
             />
           </div>
 

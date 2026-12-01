@@ -5,6 +5,8 @@ import Link from 'next/link';
 import { srcSetFor } from '@/lib/imageSrcSet';
 import SectionHeading from '@/components/ui/SectionHeading';
 import CTA from '@/components/ui/CTA';
+import ServiceLeadForm from '@/components/ui/ServiceLeadForm';
+import { CHANNEL_SERVICES } from '@/lib/formConfig';
 import FAQAccordion from '@/components/ui/FAQAccordion';
 import { FadeUp, SlideLeft, SlideRight, StaggerContainer, StaggerItem } from '@/components/ui/Animations';
 import { CHANNEL_TO_URL } from '@/lib/industries';
@@ -596,6 +598,28 @@ export default function IndustryPageLayout({ industry }) {
           </FadeUp>
         </div>
       </section>
+
+      {/* ══════════════════════════════════════════
+          8b. LEAD FORM — enquire without leaving the page
+      ══════════════════════════════════════════ */}
+      <ServiceLeadForm
+        id="get-started"
+        source={`solutions-${slug}`}
+        eyebrow={`FOR ${String(name).toUpperCase()} TEAMS`}
+        heading={`Talk to our team about ${name.toLowerCase()} messaging`}
+        description={`Share your use case and our India-based team will suggest the right mix of SMS, WhatsApp, RCS and voice for ${name.toLowerCase()} — with DLT registration and template approvals handled for you.`}
+        perks={[
+          'SMS, WhatsApp, RCS, voice and OTP from one dashboard',
+          'DLT registration, sender ID and template approvals handled',
+          'Smart fallback between channels so messages get through',
+          'India-based team, Monday to Saturday',
+        ]}
+        formTitle="Book a free demo"
+        formSubtitle="Takes 30 seconds · Our team will call you back"
+        submitLabel="Book My Free Demo →"
+        services={CHANNEL_SERVICES}
+        urgency={false}
+      />
 
       {/* ══════════════════════════════════════════
           9. FAQ

@@ -17,6 +17,8 @@ import WhyOjiva from './sections/WhyOjiva';
 import BlogPreview from './BlogPreview';
 import FaqSchema from './sections/FaqSchema';
 import CTA from '@/components/ui/CTA';
+import ServiceLeadForm from '@/components/ui/ServiceLeadForm';
+import { CHANNEL_SERVICES } from '@/lib/formConfig';
 
 /* ─────────────────────────────────────────────────────────
    PAGE COMPONENT
@@ -56,6 +58,27 @@ export default function HomePage() {
 
       {/* ══ 10. BLOG PREVIEW ═════════════════════════════════ */}
       <BlogPreview />
+
+      {/* ══ 10b. LEAD FORM — organic visitors can enquire without leaving ══ */}
+      <ServiceLeadForm
+        id="get-started"
+        source="home"
+        eyebrow="TALK TO OUR TEAM"
+        heading="Find the right channel for your business"
+        headingHighlight="right channel"
+        description="Tell us what you want to send — OTPs, order updates, offers or reminders — and our India-based team will suggest the right mix of SMS, WhatsApp, RCS and voice, with DLT registration handled for you."
+        perks={[
+          'SMS, WhatsApp, RCS, voice and OTP from one dashboard',
+          'DLT registration, sender ID and template approvals handled',
+          'Smart fallback between channels so messages get through',
+          'India-based team, Monday to Saturday',
+        ]}
+        formTitle="Book a free demo"
+        formSubtitle="Takes 30 seconds · Our team will call you back"
+        submitLabel="Book My Free Demo →"
+        services={CHANNEL_SERVICES}
+        urgency={false}
+      />
 
       {/* ══ FAQ Schema (JSON-LD) ══════════════════════════════ */}
       <FaqSchema />
