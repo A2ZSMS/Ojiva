@@ -291,3 +291,49 @@
     transform: none !important;
   }
 }
+
+/* ── Render-on-approach for below-the-fold sections ───────────────────────
+   The first full layout of the homepage (~1,400 elements) was one 250 ms+
+   main-thread task (≈1.5 s on a throttled phone) that delayed the hero
+   paint and drove Total Blocking Time. content-visibility:auto lets the
+   browser skip layout/paint of sections until they near the viewport;
+   they still exist in the DOM, so SEO, anchors (#home-faq) and find-in-page
+   are unaffected. contain-intrinsic-size reserves an estimated height so the
+   scrollbar doesn't jump; `auto` remembers the real height once rendered.
+   The hero (.hs-section) stays normal, and so does the ChannelStory scroll
+   section (.cs-section), which uses position:sticky pinning on desktop. */
+.home-shell main > section:where(:not(.hs-section):not(.cs-section)),
+.home-shell > footer {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 900px;
+}
+/* Per-section content-height estimates (padding excluded, measured Dec 2026
+   at 375px and 1280px) so the page length stays close to real while sections
+   are still skipped: phone first, then desktop. */
+.home-shell .hp-sec-svc                   { contain-intrinsic-size: auto 1950px; }
+.home-shell .ind-section                  { contain-intrinsic-size: auto 510px; }
+.home-shell .security-section             { contain-intrinsic-size: auto 840px; }
+.home-shell .hp-sec-hiw                   { contain-intrinsic-size: auto 980px; }
+.home-shell main > .bg-section            { contain-intrinsic-size: auto 2480px; }
+.home-shell .hp-sec-platform              { contain-intrinsic-size: auto 640px; }
+.home-shell main > [class="section-padding"] { contain-intrinsic-size: auto 680px; }
+.home-shell .hp-sec-why                   { contain-intrinsic-size: auto 810px; }
+.home-shell .hp-sec-blog                  { contain-intrinsic-size: auto 1410px; }
+.home-shell .faq2-section                 { contain-intrinsic-size: auto 760px; }
+.home-shell .cta-section-v2               { contain-intrinsic-size: auto 350px; }
+.home-shell > footer                      { contain-intrinsic-size: auto 1440px; }
+@media (min-width: 992px) {
+  .home-shell .hp-sec-svc                   { contain-intrinsic-size: auto 920px; }
+  .home-shell .ind-section                  { contain-intrinsic-size: auto 680px; }
+  .home-shell .security-section             { contain-intrinsic-size: auto 950px; }
+  .home-shell .hp-sec-hiw                   { contain-intrinsic-size: auto 380px; }
+  .home-shell main > .bg-section            { contain-intrinsic-size: auto 1520px; }
+  .home-shell .hp-sec-platform              { contain-intrinsic-size: auto 580px; }
+  .home-shell main > [class="section-padding"] { contain-intrinsic-size: auto 530px; }
+  .home-shell .hp-sec-why                   { contain-intrinsic-size: auto 360px; }
+  .home-shell .hp-sec-blog                  { contain-intrinsic-size: auto 980px; }
+  .home-shell .faq2-section                 { contain-intrinsic-size: auto 480px; }
+  .home-shell .cta-section-v2               { contain-intrinsic-size: auto 280px; }
+  .home-shell > footer                      { contain-intrinsic-size: auto 620px; }
+}
+
