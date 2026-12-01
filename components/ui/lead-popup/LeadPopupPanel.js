@@ -178,7 +178,7 @@ export default function LeadPopupPanel({ desktop, trigger, source, defaultServic
           {status === 'test' && (
             <>
               <h2 id={`${id}-title`} className={styles.title}>Test only — nothing was sent</h2>
-              <p id={`${id}-sub`} className={styles.sub}>On localhost the popup creates no TeleCRM lead, SMS, email or Make.com run (the data it would send is in the browser console). On the live site this lead goes to TeleCRM and the visitor lands on the thank-you page.</p>
+              <p id={`${id}-sub`} className={styles.sub}>On localhost the popup creates no TeleCRM lead, SMS or email (the data it would send is in the browser console). On the live site this lead goes to TeleCRM and the visitor lands on the thank-you page.</p>
               <button type="button" className={styles.submit} onClick={onClose}>Close</button>
             </>
           )}

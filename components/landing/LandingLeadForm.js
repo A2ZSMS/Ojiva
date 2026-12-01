@@ -2,7 +2,7 @@
 
 import { useState, useCallback, useEffect, useId, useRef } from 'react';
 import { useRouter } from 'next/navigation';
-import { WEB3_ACCESS_KEY, MAKE_HOOK_LANDING, THANK_YOU_LANDING, TEST_MODE_SMS_ONLY } from '@/lib/formConfig';
+import { WEB3_ACCESS_KEY, THANK_YOU_LANDING, TEST_MODE_SMS_ONLY } from '@/lib/formConfig';
 import { sendLeadSms, normalizeIndianMobile } from '@/lib/sms';
 import { trackFormError } from '@/lib/formTracking';
 import { getAttribution, fireOpenAiLeadCreated } from '@/lib/attribution';
@@ -10,7 +10,6 @@ import { fireTeleCRM } from '@/lib/telecrm';
 
 /* ─── Config ──────────────────────────────────────────────── */
 const WEB3_KEY  = WEB3_ACCESS_KEY;
-const MAKE_HOOK = MAKE_HOOK_LANDING;
 const THANK_YOU = THANK_YOU_LANDING;
 // Hidden spam-trap input. Deliberately meaningless name: words like "website",
 // "url" or "company" get filled by browser autofill and password managers.
@@ -131,7 +130,6 @@ export default function LandingLeadForm({
   volumeLabel   = 'Monthly SMS Requirement',
   scarcityText  = null,
   agreeBrand    = 'Ojiva AI',
-  makeHook      = MAKE_HOOK,
   accentColor   = null,  /* When set, overrides the default green of the countdown bar + submit button */
   compact       = false,
   introLabel    = 'YOUR BUSINESS. YOUR WALKTHROUGH.',
@@ -252,18 +250,18 @@ export default function LandingLeadForm({
       if (TEST_MODE_SMS_ONLY) {
         const smsResult = await smsPromise;
         // ⚠️ TESTING ONLY — set TEST_MODE_SMS_ONLY = false in lib/formConfig.js
-        // to restore TeleCRM + OpenAI pixel + Web3Forms + Make.com.
+        // to restore TeleCRM + OpenAI pixel + Web3Forms.
         // Deliberately does NOT redirect to the thank-you page: that page view
         // is what Google Ads counts as a conversion, and test runs must not.
         console.warn('[SMS test]', smsResult);
         window.alert(smsResult.ok
-          ? `TEST OK — welcome SMS sent to ${smsResult.mobile}.\n\nOnly the SMS fired. No CRM lead, no email, no Make.com, no ad conversion.`
+          ? `TEST OK — welcome SMS sent to ${smsResult.mobile}.\n\nOnly the SMS fired. No CRM lead, no email, no ad conversion.`
           : `TEST FAILED — ${smsResult.error}\n\nNothing else was sent. Check the console and the Network tab.`);
         inFlight.current = false;
         setSubmitting(false);
         return;
       }
-      fireTeleCRM({
+      const crm = fireTeleCRM({
         name:        payload.name,
         phone:       payload.phone,
         email:       payload.email,
@@ -283,16 +281,18 @@ export default function LandingLeadForm({
         referrerUrl: attr._first_referrer,
       });
       if (!compact) fireOpenAiLeadCreated();
-      const [w, m] = await Promise.allSettled([
+      // TeleCRM and the Web3Forms email run in parallel; the lead counts as
+      // sent (thank-you page = Google Ads conversion) if either succeeds.
+      const [w, c] = await Promise.allSettled([
         fetch('https://api.web3forms.com/submit', {
           method:  'POST',
           ...(compact ? { signal: AbortSignal.timeout(15000) } : {}),
           headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
           body:    JSON.stringify({ access_key: WEB3_KEY, subject: `Lead — ojiva.ai/${source}`, from_name: 'Ojiva AI Landing Page', redirect: 'false', ...payload }),
         }).then(r => r.json()),
-        fetch(makeHook, { method: 'POST', ...(compact ? { signal: AbortSignal.timeout(15000) } : {}), headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) }),
+        crm,
       ]);
-      if ((w.status === 'fulfilled' && w.value?.success) || (m.status === 'fulfilled' && m.value?.ok)) {
+      if ((w.status === 'fulfilled' && w.value?.success) || (c.status === 'fulfilled' && c.value === true)) {
         if (compact) fireOpenAiLeadCreated();
         router.push(thankYouUrl);
       } else {
