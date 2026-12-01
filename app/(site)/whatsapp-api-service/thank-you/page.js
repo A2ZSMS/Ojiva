@@ -1,6 +1,7 @@
 import Ico from '@/components/ui/Ico';
 import Link from 'next/link';
 import Image from 'next/image';
+import StarterKitCard from '@/components/ui/StarterKitCard';
 
 export const metadata = {
   title: 'Thank You — Ojiva AI',
@@ -48,10 +49,13 @@ export default function ThankYouPage() {
             <strong>2 business hours</strong> to get your WhatsApp Business API live.
           </p>
 
+          {/* Lead magnet: free starter kit for every lead */}
+          <StarterKitCard />
+
           {/* What happens next */}
           <div className="ty-steps">
             {[
-              { num: '1', text: 'Check your inbox — a confirmation email is on its way.' },
+              { num: '1', text: 'Check your phone — we’ve sent you a welcome SMS.' },
               { num: '2', text: 'Our onboarding specialist will WhatsApp you to schedule a quick call.' },
               { num: '3', text: 'Go live with your WhatsApp API in 48 hours.' },
             ].map(({ num, text }) => (

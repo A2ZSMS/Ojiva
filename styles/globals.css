@@ -9646,6 +9646,8 @@ input:focus, textarea:focus, select:focus {
   50%       { transform: scale(1.12); opacity: 0.6; }
 }
 .ty-icon { font-size: 3.5rem; line-height: 1; position: relative; }
+/* Dark /thank-you page: beat the global `h1, h2 { color: … !important }` */
+.ty-dark-title { color: #ffffff !important; }
 .ty-h1 {
   font-size: clamp(1.6rem, 4vw, 2rem);
   font-weight: 900;
@@ -10963,7 +10965,7 @@ input:focus, textarea:focus, select:focus {
   top: -16px;
   font-size: 0.6rem;
   font-weight: 700;
-  color: #16a34a;
+  color: #15803d;
 }
 
 /* ── Form ── */
@@ -10982,7 +10984,7 @@ input:focus, textarea:focus, select:focus {
   color: #374151;
 }
 .llf-req { color: #ef4444; }
-.llf-opt { color: #94a3b8; font-weight: 400; }
+.llf-opt { color: #64748b; font-weight: 400; }
 
 /* Lead popup (components/ui/lead-popup): Intercom's bubble would cover the
    popup's submit button, so it is hidden while the popup is open. */
@@ -11143,7 +11145,7 @@ body.ojv-popup-open .intercom-lightweight-app-launcher { display: none !importan
   justify-content: center;
   gap: 0.3rem;
   font-size: 0.69rem;
-  color: #94a3b8;
+  color: #64748b;
   padding: 0.25rem 1.4rem 0;
   text-align: center;
 }

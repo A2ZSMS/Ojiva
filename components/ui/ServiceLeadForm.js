@@ -1,5 +1,17 @@
 import LandingLeadForm from '@/components/landing/LandingLeadForm';
-import { THANK_YOU_SERVICE } from '@/lib/formConfig';
+import { THANK_YOU_SERVICE, CHANNEL_SERVICES } from '@/lib/formConfig';
+
+// Service pages pre-select their own channel (TeleCRM labels). Before Dec
+// 2026 these forms fell back to LandingLeadForm's WhatsApp-only list, so the
+// SMS/RCS/Voice/OTP pages asked visitors to pick a WhatsApp product.
+const SOURCE_SERVICE = {
+  'sms-service':              'Bulk SMS',
+  'otp-service':              'OTP SMS',
+  'rcs-service':              'RCS Messaging',
+  'voice-service':            'Voice / IVR',
+  'whatsapp-service':         'WhatsApp Business API',
+  'whatsapp-chatbot-service': 'WhatsApp Chatbot',
+};
 
 /**
  * ServiceLeadForm — reusable inline lead capture section for service pages.
@@ -97,8 +109,8 @@ export default function ServiceLeadForm({
               submitLabel={submitLabel}
               thankYouUrl={thankYouUrl || THANK_YOU_SERVICE}
               {...(urgency !== undefined && { urgency })}
-              {...(services !== undefined && { services })}
-              {...(initialService !== undefined && { initialService })}
+              services={services !== undefined ? services : CHANNEL_SERVICES}
+              initialService={initialService !== undefined ? initialService : (SOURCE_SERVICE[source] || '')}
             />
           </div>
 

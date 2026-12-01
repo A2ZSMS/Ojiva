@@ -413,8 +413,8 @@ export default function LandingLeadForm({
 
         {/* Full Name */}
         <div className="llf-field">
-          <label className="llf-label">Full Name <span className="llf-req">*</span></label>
-          <IField icon="bi-person" placeholder="Your Full Name" type="text" autoComplete="name"
+          <label className="llf-label" htmlFor={`${formId}-name`}>Full Name <span className="llf-req">*</span></label>
+          <IField icon="bi-person" id={`${formId}-name`} placeholder="Your Full Name" type="text" autoComplete="name"
             disabled={submitting} value={form.name}
             onChange={handleChange('name')} onBlur={handleBlur('name')}
             error={isErr('name')} valid={isOk('name')} />
@@ -424,16 +424,16 @@ export default function LandingLeadForm({
         {/* Email + Phone */}
         <div className="llf-row">
           <div className="llf-field">
-            <label className="llf-label">Email <span className="llf-opt">(optional)</span></label>
-            <IField icon="bi-envelope" placeholder="you@company.com" type="email" autoComplete="email"
+            <label className="llf-label" htmlFor={`${formId}-email`}>Email <span className="llf-opt">(optional)</span></label>
+            <IField icon="bi-envelope" id={`${formId}-email`} placeholder="you@company.com" type="email" autoComplete="email"
               disabled={submitting} value={form.email}
               onChange={handleChange('email')} onBlur={handleBlur('email')}
               error={isErr('email')} valid={isOk('email')} />
             {isErr('email') && <span className="llf-err">{errors.email}</span>}
           </div>
           <div className="llf-field">
-            <label className="llf-label">Mobile <span className="llf-req">*</span></label>
-            <IField icon="bi-telephone" placeholder="10-digit mobile number" type="tel" autoComplete="tel" inputMode="tel"
+            <label className="llf-label" htmlFor={`${formId}-phone`}>Mobile <span className="llf-req">*</span></label>
+            <IField icon="bi-telephone" id={`${formId}-phone`} placeholder="10-digit mobile number" type="tel" autoComplete="tel" inputMode="tel"
               disabled={submitting} value={form.phone}
               onChange={handleChange('phone')} onBlur={handleBlur('phone')}
               error={isErr('phone')} valid={isOk('phone')} />
@@ -444,15 +444,15 @@ export default function LandingLeadForm({
         {/* Company + Service */}
         <div className="llf-row">
           <div className="llf-field">
-            <label className="llf-label">Company Name <span className="llf-opt">(optional)</span></label>
-            <IField icon="bi-building" placeholder="Your Company Name" type="text" autoComplete="organization"
+            <label className="llf-label" htmlFor={`${formId}-company`}>Company Name <span className="llf-opt">(optional)</span></label>
+            <IField icon="bi-building" id={`${formId}-company`} placeholder="Your Company Name" type="text" autoComplete="organization"
               disabled={submitting} value={form.company}
               onChange={handleChange('company')} />
 
           </div>
           {askService && <div className="llf-field">
-            <label className="llf-label">{serviceLabel} <span className="llf-req">*</span></label>
-            <ISelect icon="bi-grid" disabled={submitting}
+            <label className="llf-label" htmlFor={`${formId}-service`}>{serviceLabel} <span className="llf-req">*</span></label>
+            <ISelect icon="bi-grid" id={`${formId}-service`} disabled={submitting}
               value={form.service} onChange={handleChange('service')} onBlur={handleBlur('service')}
               error={isErr('service')} valid={isOk('service')}>
               {services.map(s => <option key={s.value} value={s.value}>{s.label}</option>)}
@@ -464,8 +464,8 @@ export default function LandingLeadForm({
         {/* Monthly Volume (optional — only when volumeOptions prop provided) */}
         {volumeOptions && (
           <div className="llf-field">
-            <label className="llf-label">{volumeLabel} <span className="llf-opt">(optional)</span></label>
-            <ISelect icon="bi-graph-up-arrow" disabled={submitting}
+            <label className="llf-label" htmlFor={`${formId}-volume`}>{volumeLabel} <span className="llf-opt">(optional)</span></label>
+            <ISelect icon="bi-graph-up-arrow" id={`${formId}-volume`} disabled={submitting}
               value={volume} onChange={(e) => setVolume(e.target.value)}>
               {volumeOptions.map(o => <option key={o.value} value={o.value}>{o.label}</option>)}
             </ISelect>
@@ -474,8 +474,8 @@ export default function LandingLeadForm({
 
         {/* Message */}
         <div className="llf-field">
-          <label className="llf-label">{messageLabel}</label>
-          <textarea className="llf-ta"
+          <label className="llf-label" htmlFor={`${formId}-message`}>{messageLabel}</label>
+          <textarea className="llf-ta" id={`${formId}-message`}
             placeholder="Tell us about your requirements…"
             rows={2} disabled={submitting}
             value={form.message} onChange={handleChange('message')} />

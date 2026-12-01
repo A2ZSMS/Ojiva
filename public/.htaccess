@@ -67,6 +67,11 @@
   <FilesMatch "^ai-knowledge\.txt$">
     Header set X-Robots-Tag "noindex, nofollow"
   </FilesMatch>
+  # Lead-magnet PDF is handed out on the thank-you pages; keep it out of
+  # search results so the guide stays a reason to enquire.
+  <FilesMatch "^ojiva-business-messaging-starter-kit-.*\.pdf$">
+    Header set X-Robots-Tag "noindex, nofollow"
+  </FilesMatch>
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
 
   # Content-hashed Next.js build output → 1 year, immutable (safe: filename changes on rebuild)

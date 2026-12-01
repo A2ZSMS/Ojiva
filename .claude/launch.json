@@ -12,6 +12,16 @@
       "autoPort": true
     },
     {
+      "name": "ojiva-ai-node",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "node_modules/next/dist/bin/next",
+        "dev"
+      ],
+      "port": 3000,
+      "autoPort": true
+    },
+    {
       "name": "ojiva-php-test",
       "runtimeExecutable": "php",
       "runtimeArgs": [

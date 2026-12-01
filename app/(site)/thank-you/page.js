@@ -1,6 +1,6 @@
 import Ico from '@/components/ui/Ico';
 import Link from 'next/link';
-import Image from 'next/image';
+import StarterKitCard from '@/components/ui/StarterKitCard';
 
 export const metadata = {
   title: 'Thank You — Ojiva AI',
@@ -11,13 +11,6 @@ export const metadata = {
 export default function ThankYouPage() {
   return (
     <div style={{ minHeight: '100vh', background: '#060d1a', display: 'flex', flexDirection: 'column' }}>
-
-      {/* Header */}
-      <header style={{ padding: '1rem 2rem', borderBottom: '1px solid rgba(255,255,255,0.08)' }}>
-        <Link href="/" aria-label="Ojiva AI Home">
-          <Image src="/ojiva-wordmark-white.v1.webp" alt="Ojiva AI" width={132} height={40} priority unoptimized style={{ height: 'auto' }} />
-        </Link>
-      </header>
 
       {/* Main */}
       <main style={{ flex: 1, display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '2rem 1rem' }}>
@@ -40,7 +33,7 @@ export default function ThankYouPage() {
             fontSize: '2rem', margin: '0 auto 1.5rem',
           }}><Ico e="✅" style={{ color: '#22c55e' }} /></div>
 
-          <h1 style={{ color: '#fff', fontSize: '1.8rem', fontWeight: 800, marginBottom: '0.75rem', letterSpacing: '-0.02em' }}>
+          <h1 className="ty-dark-title" style={{ color: '#fff', fontSize: '1.8rem', fontWeight: 800, marginBottom: '0.75rem', letterSpacing: '-0.02em' }}>
             You&rsquo;re all set!
           </h1>
           <p style={{ color: 'rgba(148,163,184,0.90)', fontSize: '1rem', lineHeight: 1.6, marginBottom: '2rem' }}>
@@ -48,10 +41,13 @@ export default function ThankYouPage() {
             <strong style={{ color: '#e2e8f0' }}>2 business hours</strong>.
           </p>
 
+          {/* Lead magnet: free starter kit for every lead */}
+          <StarterKitCard />
+
           {/* Steps */}
           <div style={{ textAlign: 'left', marginBottom: '2rem', display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
             {[
-              'Check your inbox — a confirmation email is on its way.',
+              'Check your phone — we’ve sent you a welcome SMS.',
               'Our specialist will call or WhatsApp you to understand your needs.',
               'Go live with your chosen channel in 48 hours.',
             ].map((text, i) => (
@@ -78,7 +74,7 @@ export default function ThankYouPage() {
               Explore Platform <span className="btn-arrow" aria-hidden="true">→</span>
             </Link>
             <Link href="/" style={{
-              color: 'rgba(148,163,184,0.75)', fontSize: '0.85rem',
+              color: 'rgba(148,163,184,0.95)', fontSize: '0.85rem',
               textDecoration: 'none', display: 'block',
             }}>
               ← Back to Ojiva AI
@@ -89,7 +85,7 @@ export default function ThankYouPage() {
 
       {/* Footer */}
       <footer style={{ padding: '1rem 2rem', borderTop: '1px solid rgba(255,255,255,0.07)', textAlign: 'center' }}>
-        <p style={{ color: 'rgba(148,163,184,0.45)', fontSize: '0.78rem', margin: 0 }}>
+        <p style={{ color: 'rgba(148,163,184,0.85)', fontSize: '0.78rem', margin: 0 }}>
           © {new Date().getFullYear()} Ojiva AI ·{' '}
           <Link href="/privacy" style={{ color: 'inherit' }}>Privacy</Link> ·{' '}
           <Link href="/terms"   style={{ color: 'inherit' }}>Terms</Link>
