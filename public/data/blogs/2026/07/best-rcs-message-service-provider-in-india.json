@@ -584,7 +584,9 @@
             {
               "q": "Why choose Ojiva AI as your RCS message service provider?",
               "a": "<p>Ojiva AI combines direct delivery on Jio, Airtel and Vi, in-house Google RBM verification, DLT-compliant SMS fallback, the full RCS format range including carousels and AI conversations, per-button analytics, transparent INR pricing, 48-hour go-live and India-based support — with SMS, WhatsApp, voice and OTP on the same platform.</p>"
-            }
+            },
+            {"q": "Which messaging platform supports branded sender IDs plus RCS in India?", "a": "<p>Look for one provider that handles both your DLT-registered SMS sender IDs and your Google-verified RCS sender, so your brand shows up the same way on every phone. Ojiva AI manages DLT sender ID registration and RCS brand verification in-house, and sends SMS automatically to phones that do not support RCS.</p>"},
+            {"q": "Can I automate campaigns with an RCS API?", "a": "<p>Yes. Your website, CRM or app can trigger RCS messages through Ojiva AI's REST API, with webhooks reporting delivery and replies back to your system, and DLT-compliant SMS fallback for phones without RCS.</p>"}
           ]
         }
       ]
