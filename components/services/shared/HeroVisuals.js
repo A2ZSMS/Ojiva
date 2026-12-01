@@ -186,7 +186,7 @@ export function RcsHeroVisual() {
               <div className="shv-rcs-img-bg" />
             </div>
             <div className="shv-rcs-content">
-              <h4 className="shv-rcs-title">Up to 50% OFF — Today Only</h4>
+              <p className="shv-rcs-title">Up to 50% OFF — Today Only</p>
               <p className="shv-rcs-desc">Shop the biggest sale of the year. Free delivery on orders above ₹499.</p>
               <div className="shv-rcs-actions">
                 <button className="shv-rcs-btn shv-rcs-btn--primary">Shop Now</button>

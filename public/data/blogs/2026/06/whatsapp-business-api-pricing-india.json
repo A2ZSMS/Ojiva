@@ -19,7 +19,7 @@
       "id": "introduction",
       "heading": "Why Your WhatsApp Bill Never Matches the Quote",
       "blocks": [
-        { "type": "p", "html": "You budget a WhatsApp campaign at one number, the invoice lands at nearly double, and nobody can tell you why. It is the most common complaint about WhatsApp Business API pricing in India&mdash;not that it is expensive, but that the real cost is buried under categories, platform fees, markups, and tax that no one explained up front. This guide breaks down every rupee. You will see Meta's 2026 India rate card, what changed on 1 January 2026, the costs your provider does not put on the homepage, and three real cost examples so you can budget accurately before you commit. The short version: India is one of the cheapest WhatsApp markets in the world&mdash;but only if you understand the full cost stack." }
+        { "type": "p", "html": "You budget a WhatsApp campaign at one number, the invoice lands at nearly double, and nobody can tell you why. It is the most common complaint about WhatsApp Business API pricing in India&mdash;not that it is expensive, but that the real cost is buried under categories, platform fees, markups, and tax that no one explained up front. This guide breaks down every rupee. You will see Meta's 2026 India rate card, what changed on 1 January 2026, the costs your provider does not put on the homepage, and three real cost examples so you can budget accurately before you commit. The short version: India is one of the cheapest WhatsApp markets in the world&mdash;but only if you understand the full cost stack. For a summary and a quote for your volume, see <a href=\"/whatsapp/#whatsapp-pricing\">WhatsApp Business API pricing</a> on our service page." }
       ]
     },
     {

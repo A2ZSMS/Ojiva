@@ -3,12 +3,15 @@ import WhatsappPageContent from '@/components/services/whatsapp/WhatsappPage';
 import RelatedGuides from '@/components/ui/RelatedGuides';
 
 export const metadata = buildMetadata({
-  title: "WhatsApp Business API India — Official Meta BSP",
+  title: "WhatsApp Business API Provider in India — Official Meta BSP",
   description:
-    "India's official Meta BSP for WhatsApp Business API. 98% open rates, chatbots & rich media. 48-hr go-live, no setup fees. 500+ businesses.",
+    "WhatsApp Business API provider in India: official Meta BSP, Meta's rates passed through in INR, AI chatbot and team inbox, live in 48 hours. See 2026 pricing.",
   path: "/whatsapp",
   keywords: [
     "WhatsApp Business API India",
+    "WhatsApp Business API provider in India",
+    "WhatsApp API provider Bangalore",
+    "WhatsApp Business API pricing India",
     "WhatsApp Business solution provider India",
     "WhatsApp chatbot India",
     "WhatsApp marketing India",
@@ -21,6 +24,10 @@ const waServiceSchema = serviceSchema({ name: 'WhatsApp Business API', descripti
 const waBreadcrumb = breadcrumbSchema([{ name: 'Home', url: 'https://www.ojiva.ai/' }, { name: 'WhatsApp Business', url: 'https://www.ojiva.ai/whatsapp/' }]);
 
 const WHATSAPP_FAQS = [
+  { q: 'Who is the best WhatsApp Business API provider in India?', a: 'The best provider for you connects through Meta\'s official WhatsApp Business Platform, shows Meta\'s per-category rates and its own fees separately in INR, gets you live quickly and gives you a chatbot plus team inbox with local support. Ojiva AI is an official Meta Business Service Provider: Meta\'s rates are passed through without hidden markup, most businesses go live within 48 hours, and our team is based in Bengaluru.' },
+  { q: 'How much does WhatsApp Business API cost in India?', a: 'Meta charges per delivered template message: about ₹0.8631 for marketing and about ₹0.115 for utility and authentication messages in 2026, while replies inside the 24-hour service window are free. On top of that you pay your provider\'s platform fee and 18% GST. Ojiva AI passes Meta\'s rates through without hidden markup and quotes your exact volume after a free demo.' },
+  { q: 'Is there a WhatsApp Business API provider in Bangalore?', a: 'Yes. Ojiva AI is based in Sahakara Nagar, Bengaluru, and sets up the WhatsApp Business API for businesses across India, with onboarding and support from the same team.' },
+  { q: 'What is a WhatsApp BSP?', a: 'A Business Solution Provider (BSP) is a Meta-approved partner that connects businesses to the WhatsApp Business Platform and provides the dashboard, templates, chatbot and support around it. Ojiva AI is an official Meta Business Service Provider.' },
   { q: 'What is WhatsApp Business API?', a: 'WhatsApp Business API is a cloud-hosted solution that enables businesses to manage WhatsApp messaging at scale. Ojiva AI, an official Meta BSP, provides seamless integration — no server maintenance required.' },
   { q: 'How do I get started with Ojiva WhatsApp API?', a: 'Sign up on Ojiva AI, connect your WhatsApp Business number via Facebook Business Manager, and start sending messages. The entire onboarding takes under 48 hours with dedicated support.' },
   { q: 'What are the key benefits of WhatsApp Business API?', a: 'High scalability for large message volumes, real-time analytics, CRM and ERP integration, 98% open rates, interactive buttons, product catalogs, and reliable cloud infrastructure without ongoing maintenance.' },

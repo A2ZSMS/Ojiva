@@ -3,12 +3,15 @@ import RcsPageContent from '@/components/services/rcs/RcsPage';
 import RelatedGuides from '@/components/ui/RelatedGuides';
 
 export const metadata = buildMetadata({
-  title: "RCS Business Messaging India — Rich Cards & Verified",
+  title: "RCS Messaging Provider in India — Business Messaging",
   description:
-    "India's best RCS messaging provider. Google-verified sender, rich cards & interactive buttons. 94% read rate. Upgrade from SMS to RCS today.",
+    "RCS messaging provider in India with direct Jio, Airtel and Vi delivery, Google verification in 3–5 days and automatic SMS fallback. See 2026 RCS pricing.",
   path: "/rcs",
   keywords: [
     "RCS Business Messaging India",
+    "RCS messaging provider in India",
+    "RCS service provider Bangalore",
+    "RCS pricing India",
     "RCS messaging platform India",
     "RCS vs SMS India",
     "rich communication services India",
@@ -27,6 +30,10 @@ const rcsServiceSchema = serviceSchema({ name: 'RCS Business Messaging', descrip
 const rcsBreadcrumb = breadcrumbSchema([{ name: 'Home', url: 'https://www.ojiva.ai/' }, { name: 'RCS Messaging', url: 'https://www.ojiva.ai/rcs/' }]);
 
 const RCS_FAQS = [
+  { q: 'Who is the best RCS messaging provider in India?', a: 'Choose a provider with direct delivery on Jio, Airtel and Vi, Google brand verification handled for you, DLT-compliant SMS fallback for phones without RCS, every rich format, analytics beyond delivery and a written INR rate card. Ojiva AI covers all of these on one platform with SMS, WhatsApp, voice and OTP, and an India-based team.' },
+  { q: 'How much does RCS messaging cost in India?', a: 'Indicative 2026 rates are ₹0.35–₹0.80 per delivered message depending on format, or ₹1.50–₹3.00 per 24-hour conversation for chatbot-style sessions, with volume discounts. Phones without RCS receive SMS at standard SMS rates. Ojiva AI gives you an INR rate card for your volume after a free demo.' },
+  { q: 'Is there an RCS service provider in Bangalore?', a: 'Yes. Ojiva AI is based in Sahakara Nagar, Bengaluru, and runs RCS campaigns for businesses across India, with Google verification and setup handled by the same team.' },
+  { q: 'How long does RCS verification take?', a: 'You need a Google-verified brand sender before sending RCS. Ojiva AI manages the registration end to end, and most registered Indian businesses are verified within three to five business days.' },
   { q: 'What is RCS Business Messaging?', a: 'RCS (Rich Communication Services) is the next generation of SMS — delivering rich cards, carousels, images, videos, suggested replies, and interactive buttons inside the native Android message app. No app download needed by your customers.' },
   { q: 'How is RCS different from SMS?', a: 'SMS is plain text with no branding. RCS delivers a full multimedia experience — verified business name and logo, rich media, interactive buttons, carousels, and real-time read receipts. It\'s like WhatsApp built into the native Android messenger.' },
   { q: 'Which devices and networks support RCS?', a: 'RCS works on Android devices using Google Messages and is supported by 1 billion+ Android users worldwide. Major Indian telecom operators are rapidly expanding RCS coverage across the country.' },
