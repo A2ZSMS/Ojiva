@@ -1,5 +1,5 @@
 import LandingLeadForm from '@/components/landing/LandingLeadForm';
-import { MAKE_HOOK_SERVICE, THANK_YOU_SERVICE } from '@/lib/formConfig';
+import { THANK_YOU_SERVICE } from '@/lib/formConfig';
 
 /**
  * ServiceLeadForm — reusable inline lead capture section for service pages.
@@ -88,7 +88,6 @@ export default function ServiceLeadForm({
               badge={formBadge}
               submitLabel={submitLabel}
               thankYouUrl={thankYouUrl || THANK_YOU_SERVICE}
-              makeHook={MAKE_HOOK_SERVICE}
             />
           </div>
 

@@ -5,52 +5,13 @@ import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { motion, AnimatePresence } from 'framer-motion';
 
-import { WEB3_ACCESS_KEY, MAKE_HOOK_SERVICE, TEST_MODE_SMS_ONLY } from '@/lib/formConfig';
+import { WEB3_ACCESS_KEY, TEST_MODE_SMS_ONLY } from '@/lib/formConfig';
+import { fireTeleCRM } from '@/lib/telecrm';
 import { sendLeadSms, normalizeIndianMobile } from '@/lib/sms';
 import { trackFormError } from '@/lib/formTracking';
 import { getAttribution, fireOpenAiLeadCreated } from '@/lib/attribution';
 const ACCESS_KEY = WEB3_ACCESS_KEY;
-const MAKE_HOOK  = MAKE_HOOK_SERVICE;
 
-const TELECRM_TOKEN = '9a518e10-1d74-485d-ac8e-479f37d5c4bf1782817303004:3abb1a1f-2527-49e0-a4a9-ec7361c2b4a6';
-const TELECRM_API   = 'https://next-api.telecrm.in/enterprise/6a3cfd845aaa3fd96c26da19/autoupdatelead';
-function fireTeleCRM({ name, phone, email, company, service, source, message, volume, industry, companySize, preferredTime, subject, priority, utmSource, utmMedium, utmCampaign, utmTerm, utmContent, gclid, fbclid, landingUrl, referrerUrl }) {
-  let p = String(phone || '').replace(/\D/g, '');
-  if (p.length === 13 && p.startsWith('091')) p = p.slice(3);
-  if (p.length === 12 && p.startsWith('91'))  p = p.slice(2);
-  if (p.length === 11 && p.startsWith('0'))   p = p.slice(1);
-  if (p.length !== 10 || !/^[6-9]/.test(p)) return;
-  const fields = {
-    name:  String(name || '').trim() || 'Unknown',
-    phone: p,
-    email: String(email || '').trim().toLowerCase(),
-  };
-  const put = (val, keys) => { if (val === undefined || val === null || val === '') return; const v = typeof val === 'number' ? val : String(val).trim(); if (v === '' && v !== 0) return; keys.forEach(k => { fields[k] = v; }); };
-  put(company,       ['companyName', 'company_name', 'company', 'Company Name']);
-  put(service,       ['serviceInterested', 'service_interested', 'service', 'Service Interested']);
-  put(source,        ['source', 'Source']);
-  put(message,       ['remark', 'Remark']);
-  put(volume,        ['monthlyVolume', 'monthly_volume', 'monthly customer messaging volume']);
-  put(industry,      ['Industry', 'industry']);
-  put(companySize,   ['companySize', 'company_size', 'Company Size']);
-  put(preferredTime, ['preferredTime', 'preferred_time', 'Preferred Time']);
-  put(subject,       ['Subject', 'subject']);
-  put(priority,      ['Priority', 'priority']);
-  put(utmSource,     ['utmSource',   'utm_source',   'UTM Source']);
-  put(utmMedium,     ['utmMedium',   'utm_medium',   'UTM Medium']);
-  put(utmCampaign,   ['utmCampaign', 'utm_campaign', 'UTM Campaign']);
-  put(utmTerm,       ['utmTerm',     'utm_term',     'UTM Term']);
-  put(utmContent,    ['utmContent',  'utm_content',  'UTM Content']);
-  put(gclid,         ['gclid',       'googleClickId','Google Click ID']);
-  put(fbclid,        ['fbclid',      'metaClickId',  'Meta Click ID']);
-  put(landingUrl,    ['landingUrl',  'landing_url',  'Landing URL']);
-  put(referrerUrl,   ['referrerUrl', 'referrer_url', 'Referrer URL']);
-  fetch(TELECRM_API, {
-    method: 'POST', keepalive: true,
-    headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${TELECRM_TOKEN}` },
-    body: JSON.stringify({ fields }),
-  }).then(r => r.text()).then(t => console.log('[TeleCRM] status OK, response:', t)).catch(e => console.error('[TeleCRM] error:', e));
-}
 
 // Map form values → TeleCRM dropdown option labels
 const DEMO_SIZE_TO_LABEL = {
@@ -226,17 +187,17 @@ export default function DemoForm() {
       if (TEST_MODE_SMS_ONLY) {
         const smsResult = await smsPromise;
         // ⚠️ TESTING ONLY — set TEST_MODE_SMS_ONLY = false in lib/formConfig.js
-        // to restore TeleCRM + OpenAI pixel + Web3Forms + Make.com.
+        // to restore TeleCRM + OpenAI pixel + Web3Forms.
         // Deliberately does NOT redirect to the thank-you page: that page view
         // is what Google Ads counts as a conversion, and test runs must not.
         console.warn('[SMS test]', smsResult);
         window.alert(smsResult.ok
-          ? `TEST OK — welcome SMS sent to ${smsResult.mobile}.\n\nOnly the SMS fired. No CRM lead, no email, no Make.com, no ad conversion.`
+          ? `TEST OK — welcome SMS sent to ${smsResult.mobile}.\n\nOnly the SMS fired. No CRM lead, no email, no ad conversion.`
           : `TEST FAILED — ${smsResult.error}\n\nNothing else was sent. Check the console and the Network tab.`);
         setSt('idle');
         return;
       }
-      fireTeleCRM({
+      const crm = fireTeleCRM({
         name:          form.name,
         phone,
         email,
@@ -272,20 +233,13 @@ export default function DemoForm() {
       fd.append('subject', `Demo — ${form.name}${form.company ? ` (${form.company})` : ''}`);
       fd.append('botcheck', '');
       fd.append('privacy_consent', 'Agreed');
-      // Fire Web3Forms and Make.com in parallel — a Web3Forms outage must not
-      // silently skip Make.com. Redirect to thank-you if either succeeds.
-      const [w, m] = await Promise.allSettled([
+      // TeleCRM and the Web3Forms email run in parallel — redirect to
+      // thank-you if either succeeds, so one outage never loses a lead.
+      const [w, c] = await Promise.allSettled([
         fetch('https://api.web3forms.com/submit', { method: 'POST', body: fd }).then(r => r.json()),
-        fetch(MAKE_HOOK, { method: 'POST', headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ source: 'book-demo', name: form.name, email,
-            phone, company: form.company,
-            size: size || 'Not specified', volume: volume || 'Not specified',
-            channels: channels.join(', ') || 'Not specified',
-            time: time || 'Not specified', message: msg || 'No message',
-          }),
-        }),
+        crm,
       ]);
-      if ((w.status === 'fulfilled' && w.value?.success) || (m.status === 'fulfilled' && m.value?.ok)) {
+      if ((w.status === 'fulfilled' && w.value?.success) || (c.status === 'fulfilled' && c.value === true)) {
         router.push('/thank-you');
       } else {
         setSt('error'); setErr('Something went wrong. Please try again or contact us directly.');

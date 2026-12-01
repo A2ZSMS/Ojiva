@@ -30,6 +30,7 @@ const quickSteps = [
 const quickFaqs = [
   ['Is this the official WhatsApp Business API?', 'Yes. Ojiva AI is an official Meta WhatsApp Business Solution Provider, so you get the API directly through a Meta-approved partner.'],
   ['Can I use my existing WhatsApp number?', 'Usually, yes. We check how the number is used today and explain the migration or onboarding steps before you decide.'],
+  ['How is the WhatsApp API priced?', 'There are two parts: Meta’s per-message charges, which depend on the message type (marketing, utility or authentication), and your Ojiva AI platform plan. We share a quote for your monthly volume after your demo.'],
   ['Do I need a developer?', 'Our team guides onboarding, templates and the shared inbox. Custom CRM, app or OTP integrations may need developer support; we’ll clarify this in your demo.'],
   ['How soon can we start?', 'After your demo we confirm the onboarding steps for your number and business details. The timeline depends on Meta verification and any integration work.'],
 ];
@@ -79,18 +80,35 @@ export default function WhatsAppApiLanding() {
         </div>
         <div className={styles.heroFoot}><span>Built for the way your business talks.</span><div><span>Sales enquiries</span><span>Customer support</span><span>Order updates</span><span>Appointment reminders</span></div></div>
       </section>
-      <section className={styles.section} id="how-it-works" aria-labelledby="demo-title"><span id="WhatsApp-Automation" aria-hidden="true" /><div className={styles.sectionIntro}><span className={styles.eyebrow}>SEE WHAT YOUR CUSTOMERS EXPERIENCE</span><h2 id="demo-title">A question comes in.<br />Here’s what happens next.</h2><p>Choose a situation. See how a conversation can move from a customer’s question to a useful next step.</p></div><ConversationDemo /></section>
-      <section className={`${styles.section} ${styles.authenticationSection}`} aria-labelledby="authentication-title">
-        <div className={styles.sectionIntro}>
-          <h2 id="authentication-title">WhatsApp OTP &amp; Authentication Messages</h2>
-          <p>Send login OTPs, verification codes and transaction alerts on WhatsApp using Meta-approved authentication templates. Faster delivery than SMS, with read receipts and an SMS fallback option. For businesses and apps only.</p>
-          <a href="#lead-form" className={styles.primaryCta}>Book a Free Demo <LuArrowUpRight aria-hidden="true" /></a>
-          <picture className={styles.supportingPhoto}>
-            <source media="(max-width: 540px)" srcSet="/image/whatsapp-authentication-business-v1-480.webp" />
-            <Image src="/image/whatsapp-authentication-business-v1-960.webp" width={960} height={640} alt="Business professional using a smartphone beside her laptop" loading="lazy" />
-          </picture>
+      <section className={`${styles.section} ${styles.authenticationSection}`} id="WhatsApp-OTP" aria-labelledby="authentication-title">
+        <div className={styles.otpGrid}>
+          <div>
+            <span className={styles.eyebrow}>FOR APPS, WEBSITES AND FINTECH</span>
+            <h2 id="authentication-title">WhatsApp OTP &amp; Authentication API</h2>
+            <p className={styles.otpLead}>Send login OTPs, verification codes and transaction alerts on WhatsApp using Meta-approved authentication templates. Customers get the code in the app they already use, and you see whether it was delivered and read. For businesses and apps only.</p>
+            <ul className={styles.otpFeatures}>
+              <li><LuCheck aria-hidden="true" /> Copy-code button, and one-tap autofill on supported Android apps</li>
+              <li><LuCheck aria-hidden="true" /> Delivery and read status sent to your system by webhook</li>
+              <li><LuCheck aria-hidden="true" /> SMS OTP fallback from the same provider</li>
+              <li><LuCheck aria-hidden="true" /> Login, sign-up, password reset and payment verification</li>
+            </ul>
+            <a href="#lead-form" className={styles.primaryCta}>Discuss my OTP integration <LuArrowUpRight aria-hidden="true" /></a>
+          </div>
+          <div>
+            <h3 className={styles.otpStepsTitle}>How WhatsApp OTP works</h3>
+            <ol className={styles.connectionFlow}>
+              <li><LuCode aria-hidden="true" /><div><h3>Your app requests a code</h3><p>Your backend calls the API with the customer’s number and the one-time code.</p></div></li>
+              <li><LuShieldCheck aria-hidden="true" /><div><h3>We send it on WhatsApp</h3><p>The code goes out on your approved authentication template, under your business name.</p></div></li>
+              <li><LuMessageCircle aria-hidden="true" /><div><h3>The customer verifies</h3><p>They copy the code with one tap. If WhatsApp delivery fails, an SMS OTP can be sent instead.</p></div></li>
+            </ol>
+            <picture className={styles.supportingPhoto}>
+              <source media="(max-width: 540px)" srcSet="/image/whatsapp-authentication-business-v1-480.webp" />
+              <Image src="/image/whatsapp-authentication-business-v1-960.webp" width={960} height={640} alt="Business professional using a smartphone beside her laptop" loading="lazy" />
+            </picture>
+          </div>
         </div>
       </section>
+      <section className={styles.section} id="how-it-works" aria-labelledby="demo-title"><span id="WhatsApp-Automation" aria-hidden="true" /><div className={styles.sectionIntro}><span className={styles.eyebrow}>SEE WHAT YOUR CUSTOMERS EXPERIENCE</span><h2 id="demo-title">A question comes in.<br />Here’s what happens next.</h2><p>Choose a situation. See how a conversation can move from a customer’s question to a useful next step.</p></div><ConversationDemo /></section>
       <section className={`${styles.section} ${styles.benefitsSection}`} aria-labelledby="benefits-title"><span id="Why-Choose-Us" aria-hidden="true" />
         <div className={styles.benefitsHeading}><div><span className={styles.eyebrow}>WHAT WE HELP YOU SET UP</span><h2 id="benefits-title">A WhatsApp workflow.<br />Built around your business.</h2></div><p>Understand the setup, the tools your team will use and the integrations you need. We’ll confirm the scope around your use case in the demo.</p></div>
         <div className={styles.benefitGrid}>
@@ -132,7 +150,7 @@ export default function WhatsAppApiLanding() {
         cta="Book a Free Demo" />
       <section className={`${styles.section} ${styles.faqSection}`} id="questions" aria-labelledby="faq-title"><div><span className={styles.eyebrow}>A FEW THINGS YOU MAY BE WONDERING</span><h2 id="faq-title">Good questions.<br />Clear answers.</h2><p>Have a specific requirement?<br />We can talk it through in your demo.</p><a href="#lead-form" className={styles.textLink}>Ask our team <LuArrowUpRight aria-hidden="true" /></a></div><div className={styles.faqList}>{faqs.map(([q, a]) => <details key={q}><summary>{q}<LuChevronDown aria-hidden="true" /></summary><p>{a}</p></details>)}</div></section>
       <section className={styles.finalSection}><div><span className={styles.eyebrow}>SEE THE WORKFLOW BEFORE YOU DECIDE</span><h2>See how WhatsApp can work for your business.</h2><p>Explore your use case, ask your questions and review the next steps with our team.</p></div><a href="#lead-form" className={styles.primaryCta}>Book a Free Demo <LuArrowUpRight aria-hidden="true" /></a></section>
-      <footer className={styles.footer}><div><Image src="/image/ojiva-landing-logo-v2.webp" width={94} height={28} alt="Ojiva AI" loading="lazy" /><span>© {new Date().getFullYear()} Ojiva AI</span></div><nav aria-label="Contact and legal"><a href="tel:+918431086185"><LuPhone aria-hidden="true" /> Talk to our team</a><SupportChat /><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav></footer>
+      <footer className={styles.footer}><div><Image src="/image/ojiva-landing-logo-v2.webp" width={94} height={28} alt="Ojiva AI" loading="lazy" /><span>© {new Date().getFullYear()} Ojiva AI</span><address className={styles.footerAddress}>183, 2nd Floor, G Block, Sahakara Nagar, Bengaluru, Karnataka 560092</address></div><nav aria-label="Contact and legal"><a href="tel:+918431086185"><LuPhone aria-hidden="true" /> Talk to our team</a><SupportChat /><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav></footer>
       <MobileEnquiryBar label="Book a Free Demo ↗" />
     </div>
   );
