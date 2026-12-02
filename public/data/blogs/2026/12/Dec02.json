@@ -1,0 +1,653 @@
+{
+  "slug": "verified-google-rcs-business-agent-india",
+  "toc": [
+    {
+      "id": "introduction",
+      "label": "Introduction"
+    },
+    {
+      "id": "short-answer",
+      "label": "The Short Answer"
+    },
+    {
+      "id": "what-is-agent",
+      "label": "What an Agent Is"
+    },
+    {
+      "id": "assets",
+      "label": "Brand Assets"
+    },
+    {
+      "id": "documents",
+      "label": "Documents"
+    },
+    {
+      "id": "steps",
+      "label": "Step by Step"
+    },
+    {
+      "id": "carriers",
+      "label": "Carrier Rules"
+    },
+    {
+      "id": "rejections",
+      "label": "Rejections"
+    },
+    {
+      "id": "testing",
+      "label": "Testing"
+    },
+    {
+      "id": "after-launch",
+      "label": "After Launch"
+    },
+    {
+      "id": "choose-partner",
+      "label": "Choosing a Partner"
+    },
+    {
+      "id": "why-ojiva",
+      "label": "Why Ojiva AI"
+    },
+    {
+      "id": "conclusion",
+      "label": "Conclusion"
+    },
+    {
+      "id": "faq",
+      "label": "FAQs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": null,
+      "blocks": [
+        {
+          "type": "p",
+          "html": "<strong>To get a verified Google RCS business agent in India, you prepare your brand assets and legal details, create the agent, complete brand verification with Google, and launch it with each carrier you choose, and for India you also need your DLT Principal Entity (PE) ID.</strong> The process is not hard, but it is strict about names, documents and consistency, and a small mismatch can cost weeks."
+        },
+        {
+          "type": "p",
+          "html": "This guide shows what a verified agent is, the assets and documents to prepare, the step-by-step path from creation to launch, what sources report about Jio, Airtel and Vi, the common rejection reasons, testing before launch, and what to do after launch. Ojiva AI offers <a href=\"/rcs/\">RCS Business Messaging</a> alongside <a href=\"/sms/\">Bulk SMS</a> and WhatsApp on one platform. If you want help planning your launch, <a href=\"/book-demo/\">book a free demo</a>."
+        },
+        {
+          "type": "image",
+          "src": "/image/dec02(1).webp",
+          "alt": "Verified Google RCS business agent with logo, brand colour and checkmark on an Android phone in India"
+        }
+      ]
+    },
+    {
+      "id": "short-answer",
+      "heading": "How to Get a Verified Google RCS Business Agent in India: The Short Answer",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Here is the whole path in one view. Each item is explained below."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-palette-fill",
+              "title": "Prepare your brand assets:",
+              "desc": "a 224 x 224 logo, a 1440 x 448 hero banner, a brand colour and a display name that matches your business."
+            },
+            {
+              "icon": "bi-file-earmark-text-fill",
+              "title": "Gather your details:",
+              "desc": "legal name, PE ID, company-domain email, privacy and terms links, and proof of opt-in."
+            },
+            {
+              "icon": "bi-person-badge-fill",
+              "title": "Create and verify the agent:",
+              "desc": "complete the agent information, submit verification and answer Google's email to your brand contact."
+            },
+            {
+              "icon": "bi-broadcast",
+              "title": "Launch with carriers:",
+              "desc": "choose your carriers and complete their review. India requirements are reported to differ by carrier."
+            },
+            {
+              "icon": "bi-phone-fill",
+              "title": "Test first:",
+              "desc": "use invited test devices until the agent is launched."
+            },
+            {
+              "icon": "bi-arrow-repeat",
+              "title": "Keep SMS underneath:",
+              "desc": "your SMS fallback still needs DLT."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "Want help planning your RCS launch? Talk to Ojiva AI about <a href=\"/rcs/\">RCS messaging</a> or <a href=\"/book-demo/\">book a free demo</a>."
+        }
+      ]
+    },
+    {
+      "id": "what-is-agent",
+      "heading": "What a Verified RCS Business Agent Is",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "An RCS agent is the business profile that represents your brand in RCS messaging. Customers see your name and logo, and verified agents show a checkmark, so they can tell the message really comes from you. Verification is how Google and the carriers confirm that the business behind the agent is genuine."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-person-badge-fill",
+              "title": "The agent:",
+              "desc": "your name, logo, brand colour, description and contact details, as customers see them."
+            },
+            {
+              "icon": "bi-patch-check-fill",
+              "title": "Verification:",
+              "desc": "Google reviews the agent and emails your brand contact to confirm that you authorise it."
+            },
+            {
+              "icon": "bi-broadcast",
+              "title": "Launch:",
+              "desc": "carriers approve the agent for their networks, one by one."
+            },
+            {
+              "icon": "bi-shield-check",
+              "title": "Why it matters:",
+              "desc": "unverified senders are easy to spoof, and a verified profile helps customers trust a message."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "Our guides to <a href=\"/blogs/upgrade-bulk-sms-to-rcs-india/\">upgrading bulk SMS to RCS</a> and <a href=\"/blogs/rcs-vs-sms-key-differences-and-which-is-better-for-business/\">RCS vs SMS</a> cover what RCS adds once you are live."
+        }
+      ]
+    },
+    {
+      "id": "assets",
+      "heading": "Brand Assets and Agent Details: Google's Specs",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Define the agent information before you submit anything, because Google says you cannot edit it once your verification details are submitted. See Google's <a href=\"https://developers.google.com/business-communications/rcs-business-messaging/guides/build/agents/edit-agent-information\" target=\"_blank\" rel=\"noopener\">agent information guide</a> for the current fields."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-image-fill",
+              "title": "Logo:",
+              "desc": "224 x 224 pixels, up to 50 KB, shown as a circle, so keep the artwork centred. Google also states it cannot be changed after verification."
+            },
+            {
+              "icon": "bi-card-image",
+              "title": "Hero banner:",
+              "desc": "1440 x 448 pixels, up to 200 KB. It appears on the agent's information page on Android. Keep key content away from the edges."
+            },
+            {
+              "icon": "bi-palette-fill",
+              "title": "Brand colour:",
+              "desc": "a hex colour with enough contrast against white, commonly given as at least 4.5 to 1."
+            },
+            {
+              "icon": "bi-type",
+              "title": "Display name:",
+              "desc": "it should match your registered brand and your website exactly, because carriers check for consistency."
+            },
+            {
+              "icon": "bi-chat-left-text-fill",
+              "title": "Description and contact details:",
+              "desc": "a short description of what customers will receive, plus a phone number, email and website."
+            },
+            {
+              "icon": "bi-tag-fill",
+              "title": "Use case category:",
+              "desc": "choose carefully, such as OTP, transactional, promotional or multi-use. It affects how traffic is billed, and it can only be changed before launch."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "heading": "Documents and Details to Prepare for India",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Requirements vary by provider and carrier, so treat this as a core checklist and ask your provider for the full list. Keep every name, address and registration detail identical across your documents, your website and the agent."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-hash",
+              "title": "Your PE ID (DLT entity ID):",
+              "desc": "Google's agent documentation says the India business principal entity identifier is required if you plan to launch the agent in India. See <a href=\"https://developers.google.com/business-communications/rcs-business-messaging/reference/business-communications/rest/v1/brands.agents\" target=\"_blank\" rel=\"noopener\">Google's agent reference</a>."
+            },
+            {
+              "icon": "bi-building-fill",
+              "title": "Business registration details:",
+              "desc": "your legal name, address and tax details, matching official records."
+            },
+            {
+              "icon": "bi-envelope-fill",
+              "title": "A contact email on your company domain:",
+              "desc": "Salesforce's India guide asks for an individual's business email on the company domain, and free mail services are not accepted."
+            },
+            {
+              "icon": "bi-link-45deg",
+              "title": "Privacy policy and terms of service URLs:",
+              "desc": "working, public pages that belong to your brand."
+            },
+            {
+              "icon": "bi-journal-check",
+              "title": "Proof of opt-in:",
+              "desc": "Salesforce's guide asks for a screenshot of the opt-in form you use to collect consent."
+            },
+            {
+              "icon": "bi-file-earmark-check-fill",
+              "title": "An authorisation letter, if asked:",
+              "desc": "some providers ask for a letter on company letterhead. Confirm with yours."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "See Salesforce's <a href=\"https://help.salesforce.com/s/articleView?id=mktg.um_channel_rcs_india.htm&language=en_US&type=5\" target=\"_blank\" rel=\"noopener\">guide to sending RCS messages to India</a> for its listed requirements, and our guide to <a href=\"/blogs/dlt-registration-charges-india/\">DLT registration charges in India</a> to get your PE ID."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "heading": "Step by Step: From Agent Creation to Launch",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "The sequence below follows Google's console stages. In the console, an agent's status moves through Incomplete, Ready for launch, Launch pending and Launched."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-1-circle-fill",
+              "title": "Choose how you will onboard:",
+              "desc": "through a provider or directly with Google. Most Indian businesses use a provider."
+            },
+            {
+              "icon": "bi-2-circle-fill",
+              "title": "Pick the use case category:",
+              "desc": "OTP, transactional, promotional or multi-use, matching what you will actually send."
+            },
+            {
+              "icon": "bi-3-circle-fill",
+              "title": "Create the agent and complete its information:",
+              "desc": "name, description, logo, hero banner, colour, contact details, privacy policy and terms."
+            },
+            {
+              "icon": "bi-4-circle-fill",
+              "title": "Submit verification:",
+              "desc": "provide your business details. After this, agent information can no longer be edited."
+            },
+            {
+              "icon": "bi-5-circle-fill",
+              "title": "Answer Google's email:",
+              "desc": "Google emails the brand contact to confirm the agent. Someone must reply."
+            },
+            {
+              "icon": "bi-6-circle-fill",
+              "title": "Select carriers and complete the launch questionnaire:",
+              "desc": "include your PE ID for India."
+            },
+            {
+              "icon": "bi-7-circle-fill",
+              "title": "Wait for carrier review:",
+              "desc": "each carrier reviews independently. Some may email your brand contact for confirmation."
+            },
+            {
+              "icon": "bi-8-circle-fill",
+              "title": "Test, then launch:",
+              "desc": "check your messages on invited test devices, then go live once the carriers approve."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/image/dec02(2).webp",
+          "alt": "Steps to verify and launch a Google RCS business agent in India from creation to carrier approval"
+        }
+      ]
+    },
+    {
+      "id": "carriers",
+      "heading": "Carrier Rules in India: What Sources Report",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Carrier requirements are the least consistent part of the process. Sources differ, rules change and your provider's setup matters, so use this as a guide for questions to ask, not as a promise."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-broadcast",
+              "title": "Vi (Vodafone Idea):",
+              "desc": "Salesforce's guide reports that template registration is mandatory before sending."
+            },
+            {
+              "icon": "bi-broadcast",
+              "title": "Jio:",
+              "desc": "the same guide reports that template registration and document submission are not mandatory. Other sources describe operator-approved templates for all RCS messages, so confirm with your provider."
+            },
+            {
+              "icon": "bi-broadcast",
+              "title": "Airtel:",
+              "desc": "no clear published requirement turned up in the sources checked for this guide, so ask your provider directly."
+            },
+            {
+              "icon": "bi-clock-history",
+              "title": "Timelines:",
+              "desc": "providers quote anything from a few days to a few weeks for brand vetting, and AWS's own documentation says carrier approval for a country launch can take several months. Plan for delays."
+            },
+            {
+              "icon": "bi-arrow-repeat",
+              "title": "Partial approval:",
+              "desc": "an agent can be approved on one carrier and still pending on another, so confirm how your provider handles customers on a carrier that has not approved you yet. Falling back to SMS is a common approach."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rejections",
+      "heading": "Common Rejection Reasons and How to Avoid Them",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Most rejections have an ordinary cause. Check these before you submit."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-type",
+              "title": "Name mismatch:",
+              "desc": "the display name differs from your website, registration or documents."
+            },
+            {
+              "icon": "bi-envelope-x-fill",
+              "title": "A free email address:",
+              "desc": "use a company-domain email that someone monitors."
+            },
+            {
+              "icon": "bi-link-45deg",
+              "title": "A broken privacy policy or terms link:",
+              "desc": "carriers open them. Make sure they load."
+            },
+            {
+              "icon": "bi-journal-x",
+              "title": "Missing opt-in proof:",
+              "desc": "show how customers agree to receive your messages."
+            },
+            {
+              "icon": "bi-aspect-ratio-fill",
+              "title": "Wrong image sizes:",
+              "desc": "stretched or oversized logos and banners are a common cause."
+            },
+            {
+              "icon": "bi-slash-circle-fill",
+              "title": "Restricted content:",
+              "desc": "Salesforce's guide lists categories that are prohibited in RCS templates, including adult, tobacco, political, hate and violence, and weapons content."
+            },
+            {
+              "icon": "bi-exclamation-triangle-fill",
+              "title": "Inconsistent branding:",
+              "desc": "carriers check that the agent matches your public-facing brand."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "testing",
+      "heading": "Test Before You Launch",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Until your agent is launched, it can message only invited test devices. Use that time well."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-phone-fill",
+              "title": "Add your team's devices:",
+              "desc": "register their numbers as testers, and confirm RCS is enabled on each phone."
+            },
+            {
+              "icon": "bi-card-image",
+              "title": "Check how it looks:",
+              "desc": "test cards, carousels and buttons on several phones."
+            },
+            {
+              "icon": "bi-bell-fill",
+              "title": "Test webhooks and replies:",
+              "desc": "make sure your system receives button taps and delivery events."
+            },
+            {
+              "icon": "bi-arrow-repeat",
+              "title": "Test the SMS fallback:",
+              "desc": "send to a phone without RCS and confirm the fallback text arrives."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "after-launch",
+      "heading": "After Launch: Changes, Templates and Fallback",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Verification is the start, not the finish. Plan for what comes after approval."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-pencil-square",
+              "title": "Changes may trigger a re-review:",
+              "desc": "Google says agent information cannot be edited after verification details are submitted, and changes such as a new brand name, a different use case or extra carriers may require a fresh review."
+            },
+            {
+              "icon": "bi-file-earmark-text-fill",
+              "title": "Templates:",
+              "desc": "ask your provider which templates your carriers require, and plan approvals before campaigns."
+            },
+            {
+              "icon": "bi-chat-text-fill",
+              "title": "SMS fallback and DLT:",
+              "desc": "your fallback needs your DLT entity, sender ID and approved templates."
+            },
+            {
+              "icon": "bi-megaphone-fill",
+              "title": "Campaigns:",
+              "desc": "see our guide to <a href=\"/blogs/how-to-run-an-rcs-campaign-india/\">running an RCS campaign</a> and <a href=\"/blogs/rcs-messaging-for-ecommerce-d2c-india/\">RCS messaging for e-commerce</a>."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "choose-partner",
+      "heading": "How to Choose a Partner for Agent Setup",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "A good partner makes the process smoother, and a poor one adds weeks. Ask the same questions of every provider."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-patch-check-fill",
+              "title": "Who submits and monitors the agent:",
+              "desc": "ask who handles verification emails, carrier follow-ups and resubmissions."
+            },
+            {
+              "icon": "bi-file-earmark-check-fill",
+              "title": "A written requirements list:",
+              "desc": "ask for the documents they need, per carrier."
+            },
+            {
+              "icon": "bi-clock-history",
+              "title": "Honest timelines:",
+              "desc": "be wary of fixed approval promises, because Google and the carriers decide."
+            },
+            {
+              "icon": "bi-arrow-repeat",
+              "title": "SMS fallback on the same account:",
+              "desc": "so customers on a carrier that has not approved you still get your message."
+            },
+            {
+              "icon": "bi-receipt",
+              "title": "Itemised fees:",
+              "desc": "ask what is included in setup and what is billed separately."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "why-ojiva",
+      "heading": "How Ojiva AI Helps With RCS Launch",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Ojiva AI is a Bengaluru (Bangalore) based CPaaS company and Meta Business Partner offering RCS, Bulk SMS, WhatsApp Business API, AI voice and OTP on one platform. Ask us what agent setup support fits your case. Here is how the platform maps to the steps above."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-chat-dots-fill",
+              "title": "RCS and SMS fallback on one account:",
+              "desc": "so customers whose carrier or phone cannot receive RCS still get your message."
+            },
+            {
+              "icon": "bi-patch-check-fill",
+              "title": "Guided DLT filing:",
+              "desc": "help with entity, header and template registration, which also gives you the PE ID your India launch needs."
+            },
+            {
+              "icon": "bi-plug-fill",
+              "title": "Triggers and API:",
+              "desc": "connect order events, forms and CRM stages so RCS messages fire automatically once you are live."
+            },
+            {
+              "icon": "bi-clock-history",
+              "title": "Reports with reasons:",
+              "desc": "live delivery reports that explain failures, so you can tell which ones are yours to fix."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/image/dec02(3).webp",
+          "alt": "Ojiva AI RCS platform with verified agent, SMS fallback and delivery reports for Indian businesses"
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "heading": "Conclusion: Get the Details Right Before You Submit",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Verification rewards preparation. Finalise your name, assets and category before you submit, keep every detail consistent, use a monitored company-domain email, have your PE ID and opt-in proof ready, test on invited devices, and build a buffer for carrier review. Keep SMS underneath for customers you cannot yet reach on RCS."
+        },
+        {
+          "type": "p",
+          "html": "To plan your launch, <a href=\"/book-demo/\">book a free demo</a> with Ojiva AI and we will map your documents, carriers and fallback flow together. You can also explore our <a href=\"/rcs/\">RCS messaging</a> and <a href=\"/sms/\">Bulk SMS</a> services. Prepare carefully, and a verified Google RCS business agent becomes a trusted way to reach customers in India. Conversations that convert start with messages customers recognise."
+        }
+      ]
+    },
+    {
+      "id": "author",
+      "heading": null,
+      "blocks": []
+    },
+    {
+      "id": "related-blogs",
+      "heading": "",
+      "blocks": [
+        {
+          "type": "related",
+          "items": [
+            {
+              "title": "How to Run an RCS Campaign: Rich Cards, Carousels and Templates That Convert",
+              "href": "/blogs/how-to-run-an-rcs-campaign-india/"
+            },
+            {
+              "title": "RCS Messaging for E-commerce and D2C",
+              "href": "/blogs/rcs-messaging-for-ecommerce-d2c-india/"
+            },
+            {
+              "title": "How to Upgrade Bulk SMS to RCS Messaging in India",
+              "href": "/blogs/upgrade-bulk-sms-to-rcs-india/"
+            },
+            {
+              "title": "DLT Registration Charges in India: Fees and What You Actually Pay",
+              "href": "/blogs/dlt-registration-charges-india/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "heading": "Frequently Asked Questions",
+      "blocks": [
+        {
+          "type": "accordion",
+          "items": [
+            {
+              "q": "Do I need DLT registration to launch an RCS agent in India?",
+              "a": "<p>Google's agent documentation says the India business principal entity identifier, your PE ID, is required if you plan to launch the agent in India. That is the entity ID you get when you register on a DLT platform. Your SMS fallback also needs DLT, including a sender ID and approved templates.</p>"
+            },
+            {
+              "q": "What documents and details do I need?",
+              "a": "<p>Prepare your legal business name and registration details, your PE ID, a contact email on your company domain, privacy policy and terms links, and a screenshot of your opt-in form. Providers and carriers may ask for more, such as an authorisation letter. Details must match your official records, so keep names consistent everywhere.</p>"
+            },
+            {
+              "q": "What are the logo and hero image sizes?",
+              "a": "<p>Google's documentation gives the logo as 224 x 224 pixels, up to 50 KB, and the hero banner as 1440 x 448 pixels, up to 200 KB. The logo is shown as a circle, so keep it centred. These can't be changed after your verification details are submitted, so finalise them first.</p>"
+            },
+            {
+              "q": "How long does RCS agent verification take in India?",
+              "a": "<p>No one can promise a fixed time. Providers quote anything from a few days to a few weeks, while AWS's own documentation says carrier approval for a country launch can take several months. Approval depends on Google and each carrier, so build a buffer into your launch plan, and ask your provider for a realistic range.</p>"
+            },
+            {
+              "q": "Can I use a Gmail address for verification?",
+              "a": "<p>Not as the brand contact. Documentation from Salesforce and AWS asks for a business email on the brand's own domain, and free mail services are not accepted. Use an address such as firstname.lastname@yourcompany.com that someone will monitor, because Google and the carriers may email it.</p>"
+            },
+            {
+              "q": "Can I edit my agent after verification?",
+              "a": "<p>Google says you cannot edit agent information after your verification details are submitted. Changes such as a new brand name, a different use case or extra carriers can also trigger a fresh review. Finalise your name, assets, category and contact details before you submit.</p>"
+            },
+            {
+              "q": "Can I test before the agent is launched?",
+              "a": "<p>Yes. Until the agent is launched, it can message only invited test devices. Use them to check how your cards, buttons and fallback look, and to test your webhooks, before carriers approve the launch. Your provider can add your team's numbers as testers.</p>"
+            },
+            {
+              "q": "Why was my RCS agent rejected?",
+              "a": "<p>Common causes are a display name that does not match your website or registration, a free email address, a broken privacy policy link, missing opt-in proof, wrong image sizes, restricted content, or inconsistent branding across documents. Fix the reason given, and resubmit with consistent details.</p>"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
