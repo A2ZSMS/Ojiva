@@ -20,7 +20,7 @@
 import { useEffect, useId, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { THANK_YOU_SERVICE } from '@/lib/formConfig';
-import { normalizeIndianMobile } from '@/lib/sms';
+import { mobileProblem, nameProblem } from '@/lib/leadChecks';
 import { submitPopupLead } from '@/lib/popupLead';
 import { trackEvent, trackFormError } from '@/lib/formTracking';
 import { GOOGLE_RATING } from '@/components/landing/proof';
@@ -111,15 +111,17 @@ export default function LeadPopupPanel({ desktop, trigger, source, defaultServic
     return () => clearTimeout(timer);
   }, [status, onClose, router]);
 
-  const phoneValid = !!normalizeIndianMobile(f.phone);
+  const phoneValid = !mobileProblem(f.phone);
 
   async function submit(e) {
     e.preventDefault();
     if (status !== 'idle') return;
     const errs = {};
-    if (f.name.trim().length < 2) errs.name = 'Please enter your name.';
+    const nameErr = nameProblem(f.name);
+    if (nameErr) errs.name = nameErr === 'Required.' ? 'Please enter your name.' : nameErr;
     if (f.email.trim() && !EMAIL_RE.test(f.email.trim())) errs.email = 'Please enter a valid email.';
-    if (!phoneValid) errs.phone = 'Enter a 10-digit mobile number.';
+    const phoneErr = mobileProblem(f.phone);
+    if (phoneErr) errs.phone = phoneErr === 'Required.' ? 'Enter a 10-digit mobile number.' : phoneErr;
     if (!f.service) errs.service = 'Please choose a service.';
     if (!f.agree) errs.agree = 'Please tick the box to continue.';
     setErrors(errs);

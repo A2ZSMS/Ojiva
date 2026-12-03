@@ -7,6 +7,7 @@ import { sendLeadSms, normalizeIndianMobile } from '@/lib/sms';
 import { trackFormError } from '@/lib/formTracking';
 import { getAttribution, fireOpenAiLeadCreated } from '@/lib/attribution';
 import { fireTeleCRM } from '@/lib/telecrm';
+import { mobileProblem, nameProblem } from '@/lib/leadChecks';
 
 /* ─── Config ──────────────────────────────────────────────── */
 const WEB3_KEY  = WEB3_ACCESS_KEY;
@@ -33,13 +34,14 @@ const ACTIVITY = [
 ];
 
 /* ─── Validators ───────────────────────────────────────────── */
-// Basic checks only: every extra rule here costs real leads. Name, mobile
+// Basic checks only: every extra rule here costs real leads. Name and mobile
+// also reject obvious fakes (lib/leadChecks.js, Dec 2026). Name, mobile
 // and service are required; email is checked only when typed. The mobile
 // accepts +91 / 0 / spaces and is stored as 10 digits.
 const RULES = {
-  name:    v => !v.trim()  ? 'Required.' : v.trim().length < 2 ? 'Enter your name.' : '',
+  name:    v => nameProblem(v),
   email:   v => v.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()) ? 'Check your email, or leave it blank.' : '',
-  phone:   v => !v.trim()  ? 'Required.' : !normalizeIndianMobile(v) ? 'Enter a 10-digit mobile number.' : '',
+  phone:   v => mobileProblem(v),
   service: v => !v         ? 'Please select a service.' : '',
   company: v => companyError(v),
 };
