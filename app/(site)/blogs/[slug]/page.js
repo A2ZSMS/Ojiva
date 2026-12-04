@@ -72,6 +72,7 @@ import blog_whatsapp_business_api_for_healthcare from "../../../../public/data/b
 import blog_bulk_sms_vs_whatsapp_marketing_india from "../../../../public/data/blogs/2026/11/Nov25.json";
 import blog_whatsapp_cod_confirmation_india from "../../../../public/data/blogs/2026/11/Nov30.json";
 import blog_verified_google_rcs_business_agent_india from "../../../../public/data/blogs/2026/12/Dec02.json";
+import blog_rcs_verified_sender_india from "../../../../public/data/blogs/2026/12/Dec04.json";
 
 
 const BlogJson = {
@@ -166,6 +167,7 @@ const BlogJson = {
   "bulk-sms-vs-whatsapp-marketing-india": blog_bulk_sms_vs_whatsapp_marketing_india,
   "whatsapp-cod-confirmation-india": blog_whatsapp_cod_confirmation_india,
   "verified-google-rcs-business-agent-india": blog_verified_google_rcs_business_agent_india,
+  "rcs-verified-sender-india": blog_rcs_verified_sender_india,
 };
 
 // ── Date formatter ───────────────────────────────────────

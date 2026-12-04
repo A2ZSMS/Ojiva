@@ -1,0 +1,610 @@
+{
+  "slug": "rcs-verified-sender-india",
+  "toc": [
+    {
+      "id": "introduction",
+      "label": "Introduction"
+    },
+    {
+      "id": "short-answer",
+      "label": "The Short Answer"
+    },
+    {
+      "id": "what-is",
+      "label": "What It Is"
+    },
+    {
+      "id": "customers-see",
+      "label": "What Customers See"
+    },
+    {
+      "id": "proves",
+      "label": "What the Checkmark Proves"
+    },
+    {
+      "id": "vs-sms",
+      "label": "RCS vs SMS Header"
+    },
+    {
+      "id": "who-verifies",
+      "label": "Who Verifies"
+    },
+    {
+      "id": "why-brands",
+      "label": "Why It Matters"
+    },
+    {
+      "id": "otp",
+      "label": "OTPs and Alerts"
+    },
+    {
+      "id": "best-practices",
+      "label": "Best Practices"
+    },
+    {
+      "id": "educate",
+      "label": "Teaching Customers"
+    },
+    {
+      "id": "why-ojiva",
+      "label": "Why Ojiva AI"
+    },
+    {
+      "id": "conclusion",
+      "label": "Conclusion"
+    },
+    {
+      "id": "faq",
+      "label": "FAQs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": null,
+      "blocks": [
+        {
+          "type": "p",
+          "html": "<strong>An RCS verified sender is a business agent whose identity has been confirmed, so customers see the brand name, logo and a checkmark instead of an unknown number.</strong> That signal matters in India, where customers see many fake and look-alike messages and often cannot tell which ones to trust."
+        },
+        {
+          "type": "p",
+          "html": "This guide explains what a verified sender is, what customers see, what the checkmark proves and what it does not, how it differs from an SMS header, and how brands can use it for OTPs and alerts. Ojiva AI offers <a href=\"/rcs/\">RCS Business Messaging</a> with <a href=\"/sms/\">Bulk SMS</a> fallback on one platform. To plan your own sender, <a href=\"/book-demo/\">book a free demo</a>."
+        },
+        {
+          "type": "image",
+          "src": "/image/dec04(1).webp",
+          "alt": "RCS verified sender showing brand name, logo and verification checkmark in a customer's message screen in India"
+        }
+      ]
+    },
+    {
+      "id": "short-answer",
+      "heading": "RCS Verified Sender: The Short Answer",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Here is the idea in one view."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-patch-check-fill",
+              "title": "Identity confirmed:",
+              "desc": "Google or a carrier confirms the business behind the agent."
+            },
+            {
+              "icon": "bi-eye-fill",
+              "title": "Visible to customers:",
+              "desc": "a checkmark, the brand name, a logo and a business profile."
+            },
+            {
+              "icon": "bi-shield-check",
+              "title": "Authenticity, not encryption:",
+              "desc": "the checkmark shows who sent the message. Google states verified RCS chats are not end-to-end encrypted."
+            },
+            {
+              "icon": "bi-chat-left-text-fill",
+              "title": "A different signal from SMS:",
+              "desc": "an SMS shows a header, while an RCS agent shows a verified brand profile."
+            },
+            {
+              "icon": "bi-arrow-repeat",
+              "title": "Still needs SMS underneath:",
+              "desc": "customers without RCS get your fallback message."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "Want a verified sender for your brand? Talk to Ojiva AI about <a href=\"/rcs/\">RCS messaging</a> or <a href=\"/book-demo/\">book a free demo</a>."
+        }
+      ]
+    },
+    {
+      "id": "what-is",
+      "heading": "What Is an RCS Verified Sender?",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "An RCS business agent is the profile that sends your messages. Verification confirms that the people behind the agent are really your brand. Google defines it as an authorised brand representative verifying the agent information and the right to manage the agent, and it is a prerequisite for launch. See Google's <a href=\"https://developers.google.com/business-communications/rcs-business-messaging/guides/launch/brand-verification\" target=\"_blank\" rel=\"noopener\">brand verification guide</a>."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-person-badge-fill",
+              "title": "The agent:",
+              "desc": "your name, logo, description and contact details."
+            },
+            {
+              "icon": "bi-person-check-fill",
+              "title": "The verification:",
+              "desc": "proof that you are the brand and are allowed to manage the agent."
+            },
+            {
+              "icon": "bi-broadcast",
+              "title": "The launch:",
+              "desc": "carriers approve the agent for their networks."
+            },
+            {
+              "icon": "bi-patch-check-fill",
+              "title": "The checkmark:",
+              "desc": "Google Messages shows it next to the agent's name after verification and launch."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "For the steps, documents and common rejections, read our guide to <a href=\"/blogs/verified-google-rcs-business-agent-india/\">getting a verified Google RCS business agent in India</a>."
+        }
+      ]
+    },
+    {
+      "id": "customers-see",
+      "heading": "What Customers See",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "According to Google's <a href=\"https://support.google.com/messages/answer/7513219?hl=en\" target=\"_blank\" rel=\"noopener\">Messages help page</a>, a verified business chat looks different from a normal text."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-patch-check-fill",
+              "title": "A checkmark:",
+              "desc": "shown next to the business name."
+            },
+            {
+              "icon": "bi-card-text",
+              "title": "A verified label:",
+              "desc": "shown under the business profile details."
+            },
+            {
+              "icon": "bi-image-fill",
+              "title": "Name and logo:",
+              "desc": "shown at the top of the conversation."
+            },
+            {
+              "icon": "bi-telephone-x-fill",
+              "title": "No phone number in the header:",
+              "desc": "the header shows the business name and description instead of a number."
+            },
+            {
+              "icon": "bi-info-circle-fill",
+              "title": "A details page:",
+              "desc": "Google's brand verification guide says it also shows that the sender was verified and which entity verified them."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/image/dec04(2).webp",
+          "alt": "Customer view of a verified RCS business chat with checkmark, logo and business profile in India"
+        }
+      ]
+    },
+    {
+      "id": "proves",
+      "heading": "What the Checkmark Proves and What It Does Not",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Be precise about this, because overpromising damages trust. The checkmark answers one question: who sent this message."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-check-circle-fill",
+              "title": "It proves:",
+              "desc": "that Google, the carrier or a third-party provider confirmed the business's identity."
+            },
+            {
+              "icon": "bi-x-circle-fill",
+              "title": "It does not prove the offer is good:",
+              "desc": "a verified brand can still send a poor or irrelevant message."
+            },
+            {
+              "icon": "bi-lock-fill",
+              "title": "It does not mean the chat is private:",
+              "desc": "Google states that verified RCS chats between businesses and users are not end-to-end encrypted."
+            },
+            {
+              "icon": "bi-link-45deg",
+              "title": "It does not make every link safe:",
+              "desc": "keep links on your own domain, and do not ask customers for passwords or full card details."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "Using the checkmark honestly keeps the claim true. It is a strong identity signal, not a guarantee of safety."
+        }
+      ]
+    },
+    {
+      "id": "vs-sms",
+      "heading": "RCS Verified Sender vs SMS Header in India",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "SMS in India already has controls, and RCS adds a visible layer on top. They work differently, so compare them without exaggeration."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-chat-text-fill",
+              "title": "SMS:",
+              "desc": "the customer sees a header, registered on DLT with approved templates. It is a short text label, so customers have to judge for themselves whether it is genuine."
+            },
+            {
+              "icon": "bi-patch-check-fill",
+              "title": "RCS:",
+              "desc": "the customer sees a brand name, logo, checkmark and business profile."
+            },
+            {
+              "icon": "bi-shield-check",
+              "title": "India's SMS controls:",
+              "desc": "TRAI's <a href=\"https://trai.gov.in/sites/default/files/PR_No.80of2024.pdf\" target=\"_blank\" rel=\"noopener\">press release 80 of 2024</a> describes link whitelisting from 1 October 2024 and rejection of traffic with an undefined or mismatched telemarketer chain from 1 December 2024."
+            },
+            {
+              "icon": "bi-hash",
+              "title": "A DLT link on both:",
+              "desc": "Google's agent documentation says the India business entity identifier (PE ID) is required to launch an agent in India."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "See our guides to <a href=\"/blogs/rcs-vs-sms-key-differences-and-which-is-better-for-business/\">RCS vs SMS</a> and <a href=\"/blogs/dlt-registration-bulk-sms-india/\">DLT registration for bulk SMS</a> for the full comparison."
+        }
+      ]
+    },
+    {
+      "id": "who-verifies",
+      "heading": "Who Verifies the Sender and What They Check",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Verification involves your brand contact, Google and the carriers. Google's brand verification guide explains the process."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-person-fill",
+              "title": "An authorised brand contact:",
+              "desc": "you provide a brand employee with authority to verify. Google asks for an individual's email, not a distribution list."
+            },
+            {
+              "icon": "bi-envelope-check-fill",
+              "title": "An authorisation request:",
+              "desc": "during launch approval, Google, carriers or both contact that person."
+            },
+            {
+              "icon": "bi-broadcast",
+              "title": "Carrier-managed launches:",
+              "desc": "each carrier may contact the brand separately."
+            },
+            {
+              "icon": "bi-file-earmark-pdf-fill",
+              "title": "Optional documents:",
+              "desc": "Google lets you attach supporting PDFs."
+            },
+            {
+              "icon": "bi-key-fill",
+              "title": "Verification tokens:",
+              "desc": "Google says tokens are optional for now, but launching on certain carriers will later fail without a valid one. Ask your provider where that stands."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "why-brands",
+      "heading": "Why a Verified Sender Matters to Brands",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "The benefits are about recognition and trust. Measure them yourself instead of copying other brands' numbers."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-person-badge-fill",
+              "title": "Customers know who is writing:",
+              "desc": "your name and logo appear before they read a word."
+            },
+            {
+              "icon": "bi-shield-fill-check",
+              "title": "A harder target for impostors:",
+              "desc": "a look-alike number does not carry your verified profile."
+            },
+            {
+              "icon": "bi-telephone-inbound-fill",
+              "title": "Fewer 'is this you?' questions:",
+              "desc": "track support queries before and after launch to see if this holds for you."
+            },
+            {
+              "icon": "bi-card-image",
+              "title": "Richer messages:",
+              "desc": "cards, carousels and buttons make a genuine message easier to act on."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "See how this works in practice in our guides to <a href=\"/blogs/how-to-run-an-rcs-campaign-india/\">running an RCS campaign</a> and <a href=\"/blogs/rcs-messaging-for-ecommerce-d2c-india/\">RCS messaging for e-commerce</a>."
+        }
+      ]
+    },
+    {
+      "id": "otp",
+      "heading": "Verified Senders for OTPs and Critical Alerts",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "OTPs, payment alerts and delivery updates are the messages customers most need to trust. A verified sender can help them recognise a genuine one, but treat OTP over RCS as a decision to take with your provider."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-key-fill",
+              "title": "Keep the message minimal:",
+              "desc": "show the code, the purpose and the validity. Never ask for the code in return."
+            },
+            {
+              "icon": "bi-arrow-repeat",
+              "title": "Keep SMS as fallback:",
+              "desc": "customers who cannot receive RCS still need the OTP."
+            },
+            {
+              "icon": "bi-clock-history",
+              "title": "Check carrier rules:",
+              "desc": "category, templates and approvals vary by carrier. Confirm them with your provider."
+            },
+            {
+              "icon": "bi-lock-fill",
+              "title": "Avoid sensitive data:",
+              "desc": "do not include full card or account numbers, because verified RCS chats are not end-to-end encrypted."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "For the SMS side, read our guides to <a href=\"/blogs/otp-sms-service-india/\">OTP SMS service in India</a> and <a href=\"/blogs/whatsapp-otp-vs-sms-otp-india/\">WhatsApp OTP vs SMS OTP</a>."
+        }
+      ]
+    },
+    {
+      "id": "best-practices",
+      "heading": "Best Practices for a Verified Sender",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "A checkmark is earned once and kept through consistent behaviour."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-type",
+              "title": "Keep the profile accurate:",
+              "desc": "name, logo, description and contact details should match your website and brand."
+            },
+            {
+              "icon": "bi-diagram-3-fill",
+              "title": "Use separate agents when purposes differ:",
+              "desc": "for example, one for alerts and another for offers, so customers know what to expect."
+            },
+            {
+              "icon": "bi-link-45deg",
+              "title": "Link only to your own domain:",
+              "desc": "customers learn to expect your links, and impostors are easier to spot."
+            },
+            {
+              "icon": "bi-person-check-fill",
+              "title": "Message people who agreed:",
+              "desc": "keep opt-in records and honour opt-outs."
+            },
+            {
+              "icon": "bi-bell-slash-fill",
+              "title": "Respect timing and frequency:",
+              "desc": "too many messages teach customers to ignore your verified profile."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "educate",
+      "heading": "Teach Customers How to Spot a Genuine Message",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "A checkmark only helps if customers know to look for it. Add a short line to your website, app and onboarding."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-patch-check-fill",
+              "title": "Tell them what to look for:",
+              "desc": "the checkmark, the verified label and your logo."
+            },
+            {
+              "icon": "bi-ban",
+              "title": "Tell them what you never ask:",
+              "desc": "passwords, PINs or OTPs by reply."
+            },
+            {
+              "icon": "bi-globe2",
+              "title": "Publish your official channels:",
+              "desc": "list your verified RCS name, your SMS headers and your WhatsApp number in one place."
+            },
+            {
+              "icon": "bi-flag-fill",
+              "title": "Give them a way to report:",
+              "desc": "a support number or email for suspected fake messages."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "why-ojiva",
+      "heading": "How Ojiva AI Helps",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Ojiva AI is a Bengaluru (Bangalore) based CPaaS company and Meta Business Partner offering RCS, Bulk SMS, WhatsApp Business API, AI voice and OTP on one platform. Here is how the platform fits a verified sender."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-chat-dots-fill",
+              "title": "RCS with SMS fallback:",
+              "desc": "customers whose phone or carrier cannot receive RCS still get your message."
+            },
+            {
+              "icon": "bi-patch-check-fill",
+              "title": "Guided DLT filing:",
+              "desc": "help with entity, header and template registration, which also gives you the PE ID your India launch needs."
+            },
+            {
+              "icon": "bi-plug-fill",
+              "title": "Triggers and API:",
+              "desc": "connect order events, forms and CRM stages so verified messages go out automatically."
+            },
+            {
+              "icon": "bi-clock-history",
+              "title": "Reports with reasons:",
+              "desc": "live delivery reports that explain failures, so you can tell which are yours to fix."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/image/dec04(3).webp",
+          "alt": "Ojiva AI RCS platform with verified sender, SMS fallback and delivery reports for Indian businesses"
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "heading": "Conclusion: A Checkmark Is a Promise You Have to Keep",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "An RCS verified sender gives customers a clear answer to who is messaging them. It proves identity, not safety or privacy, so use it honestly, keep your profile accurate, link only to your own domain and keep SMS underneath for customers you cannot reach on RCS."
+        },
+        {
+          "type": "p",
+          "html": "To plan your sender, <a href=\"/book-demo/\">book a free demo</a> with Ojiva AI and we will map your agent, fallback and DLT setup together. You can also explore our <a href=\"/rcs/\">RCS messaging</a> and <a href=\"/sms/\">Bulk SMS</a> services. Build your RCS verified sender carefully, and customers learn to trust the messages that matter. Conversations that convert start with messages customers recognise."
+        }
+      ]
+    },
+    {
+      "id": "author",
+      "heading": null,
+      "blocks": []
+    },
+    {
+      "id": "related-blogs",
+      "heading": "",
+      "blocks": [
+        {
+          "type": "related",
+          "items": [
+            {
+              "title": "How to Get a Verified Google RCS Business Agent in India",
+              "href": "/blogs/verified-google-rcs-business-agent-india/"
+            },
+            {
+              "title": "RCS vs SMS: Key Differences and Which Is Better for Business",
+              "href": "/blogs/rcs-vs-sms-key-differences-and-which-is-better-for-business/"
+            },
+            {
+              "title": "How to Run an RCS Campaign: Rich Cards, Carousels and Templates That Convert",
+              "href": "/blogs/how-to-run-an-rcs-campaign-india/"
+            },
+            {
+              "title": "OTP SMS Service in India: DLT Templates, Delivery Speed and How to Choose",
+              "href": "/blogs/otp-sms-service-india/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "heading": "Frequently Asked Questions",
+      "blocks": [
+        {
+          "type": "accordion",
+          "items": [
+            {
+              "q": "What is an RCS verified sender?",
+              "a": "<p>It is an RCS business agent whose identity has been confirmed. Google describes brand verification as an authorised brand representative verifying the agent information and the right to manage the agent. After launch, Google Messages shows a checkmark next to the agent's name.</p>"
+            },
+            {
+              "q": "What does the checkmark prove?",
+              "a": "<p>Google's help page says it shows that Google, the mobile carrier or a third-party provider has confirmed the business's identity. It tells the customer who sent the message. It does not tell them the content is safe or that the chat is private.</p>"
+            },
+            {
+              "q": "Is a verified RCS chat end-to-end encrypted?",
+              "a": "<p>No. Google's help page states that verified RCS chats between businesses and users are not end-to-end encrypted. Verification is about sender identity, so keep sensitive data such as full card or account numbers out of messages.</p>"
+            },
+            {
+              "q": "How can customers tell a message is from a verified business?",
+              "a": "<p>They can look for the checkmark next to the business name, check the business profile for the verified label, and look for the business name and logo at the top of the chat, with no phone number shown in the header.</p>"
+            },
+            {
+              "q": "Is RCS safer than SMS?",
+              "a": "<p>It gives customers a stronger identity signal, because the name, logo and checkmark are shown. That does not make every message safe, and SMS in India has its own controls such as DLT headers and templates. Treat RCS as one more layer, not a replacement for fraud awareness.</p>"
+            },
+            {
+              "q": "Does a verified sender guarantee delivery or higher conversion?",
+              "a": "<p>No. Verification builds recognition, but delivery still depends on the customer's phone, network and RCS support. Measure your own open and reply rates instead of relying on figures from other brands, and keep an SMS fallback for customers who cannot receive RCS.</p>"
+            },
+            {
+              "q": "Should I send OTPs over RCS?",
+              "a": "<p>A verified sender helps customers recognise a genuine OTP message, but you should choose the channel and use case with your provider. Keep SMS as a fallback, and follow the rules of each carrier and your DLT setup.</p>"
+            },
+            {
+              "q": "How do I get my agent verified?",
+              "a": "<p>You prepare your brand assets and details, create the agent, complete brand verification and launch it with each carrier. Our guide to getting a verified Google RCS business agent in India walks through the documents, carrier approval and common rejections.</p>"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
