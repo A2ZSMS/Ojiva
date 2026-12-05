@@ -13,14 +13,6 @@ import dynamic from 'next/dynamic';
 // Below the fold: its code arrives in a separate chunk.
 const ConversationDemo = dynamic(() => import('./whatsapp-api/ConversationDemo'));
 
-// Monthly WhatsApp message volume. Values are what the CRM and Make receive.
-const volumeOptions = [
-  { value: '', label: 'Select volume' },
-  { value: '<10k', label: 'Under 10,000' },
-  { value: '10k-1L', label: '10,000 – 1 lakh' },
-  { value: '1L-10L', label: '1 lakh – 10 lakh' },
-  { value: '10L+', label: '10 lakh+' },
-];
 // Short answers next to the form; the full FAQ stays further down the page.
 const quickSteps = [
   ['Share your requirement', 'Fill the form. Our team calls you back.'],
@@ -69,7 +61,7 @@ export default function WhatsAppApiLanding() {
             <WhatsAppJourney />
           </div>
           <div className={styles.formColumn}>
-            {/* Anchors used by Google Ads sitelinks — keep these ids. */}<span id="Book-Free-Demo" aria-hidden="true" /><span id="WhatsApp-API-Pricing" aria-hidden="true" /><span id="Contact-Us" aria-hidden="true" /><div className={styles.formPanel} id="lead-form"><LandingLeadForm compact source="whatsapp-api-service" title="Book your free WhatsApp demo." subtitle="See the chatbot, shared inbox or OTP workflow your business needs. Get setup and integration guidance." introLabel="PERSONALISED DEMO FOR YOUR BUSINESS" nextStepText="Our team calls to understand your requirements and arrange your demo. You review the setup before deciding." submitLabel="Book a Free Demo →" services={null} defaultService="WhatsApp Business API" volumeOptions={volumeOptions} volumeLabel="Monthly message volume" /></div>
+            {/* Anchors used by Google Ads sitelinks — keep these ids. */}<span id="Book-Free-Demo" aria-hidden="true" /><span id="WhatsApp-API-Pricing" aria-hidden="true" /><span id="Contact-Us" aria-hidden="true" /><div className={styles.formPanel} id="lead-form"><LandingLeadForm compact source="whatsapp-api-service" title="Book your free WhatsApp demo." subtitle="See the chatbot, shared inbox or OTP workflow your business needs. Get setup and integration guidance." introLabel="PERSONALISED DEMO FOR YOUR BUSINESS" nextStepText="Our team calls to understand your requirements and arrange your demo. You review the setup before deciding." submitLabel="Book a Free Demo →" services={null} defaultService="WhatsApp Business API" shortForm /></div>
             <div className={styles.nearForm}>
               <h2 className={styles.nearFormTitle}>How it works</h2>
               <ol className={styles.quickSteps}>{quickSteps.map(([h, t], i) => <li key={h}><span>{i + 1}</span><div><strong>{h}</strong><small>{t}</small></div></li>)}</ol>

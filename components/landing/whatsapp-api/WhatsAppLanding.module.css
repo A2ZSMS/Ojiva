@@ -413,3 +413,6 @@
   .otpGrid { grid-template-columns: 1fr; gap: 36px; }
   .otpGrid h2 { font-size: 30px; }
 }
+
+/* Phones: drop the hero subline so the short form and its Submit button fit on the first screen (Dec 2026, CPL work). */
+@media (max-width: 540px) { .heroGridWa .heroCopy .heroSub { display: none; } }

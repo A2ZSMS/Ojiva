@@ -139,6 +139,7 @@ export default function LandingLeadForm({
   formLabel     = 'Request a WhatsApp Business API demo',
   urgency       = true,  /* false hides the countdown, "slots left" strip and activity ticker (full card only) */
   initialService = '',   /* pre-selects the service question */
+  shortForm      = false, /* compact card only: hide optional company + email so Submit fits on the first phone screen */
 }) {
   const router    = useRouter();
   const countdown = useCountdown(!compact && urgency);
@@ -332,7 +333,7 @@ export default function LandingLeadForm({
     return (
       <form ref={formRef} className="wa-enquiry" onSubmit={handleSubmit} noValidate aria-label={formLabel} aria-busy={submitting}>
         {hasTrap && <div aria-hidden="true" style={{ position: 'absolute', left: '-9999px', width: 1, height: 1, overflow: 'hidden' }}><label htmlFor={`${formId}-${TRAP_FIELD}`}>Leave this field empty</label><input id={`${formId}-${TRAP_FIELD}`} type="text" name={TRAP_FIELD} tabIndex={-1} autoComplete="off" data-lpignore="true" data-1p-ignore="true" data-form-type="other" defaultValue="" /></div>}
-        <div className="wa-form-intro"><span>{introLabel}</span><h2>{title}</h2><p>{subtitle}</p></div>
+        <div className="wa-form-intro">{!shortForm && <span>{introLabel}</span>}<h2>{title}</h2>{!shortForm && <p>{subtitle}</p>}</div>
         <div className="wa-field-row">
           {input('name', 'Your name', 'text', 'Full name', 'name')}
           {input('phone', 'Mobile number', 'tel', '10-digit mobile number', 'tel')}
@@ -340,7 +341,7 @@ export default function LandingLeadForm({
         {askService ? <div className={volumeOptions ? 'wa-field-row' : 'wa-field-stack'}>
           {input('email', 'Email address', 'email', 'you@company.com', 'email', requireEmail)}
           {input('company', 'Company name', 'text', 'Your business name', 'organization', requireCompany)}
-        </div> : input('company', 'Company name', 'text', 'Your business name', 'organization', requireCompany)}
+        </div> : (!shortForm || requireCompany) && input('company', 'Company name', 'text', 'Your business name', 'organization', requireCompany)}
         {!askService && requireEmail && input('email', 'Email address', 'email', 'you@company.com', 'email', true)}
         <div className={volumeOptions && askService ? 'wa-field-row' : undefined}>
         {askService && <div className="wa-field"><label htmlFor={`${formId}-service`}>{serviceLabel} <span aria-hidden="true">*</span></label>
@@ -349,16 +350,16 @@ export default function LandingLeadForm({
           </select>
           {isErr('service') && <span id={`${formId}-service-error`} className="wa-error">{errors.service}</span>}
         </div>}
-        {volumeOptions && <div className="wa-field"><label htmlFor={`${formId}-volume`}>{volumeLabel} <span aria-hidden="true">(optional)</span></label>
+        {volumeOptions && !shortForm && <div className="wa-field"><label htmlFor={`${formId}-volume`}>{volumeLabel} <span aria-hidden="true">(optional)</span></label>
           <select id={`${formId}-volume`} name="monthly_volume" disabled={submitting} value={volume} onChange={event => setVolume(event.target.value)}>
             {volumeOptions.map(option => <option key={option.value} value={option.value}>{option.label}</option>)}
           </select>
         </div>}
         </div>
-        {!askService && !requireEmail && input('email', 'Email address', 'email', 'you@company.com', 'email', requireEmail)}
-        <details className="wa-extra"><summary>Add your requirements <span>(optional)</span></summary>
+        {!askService && !requireEmail && !shortForm && input('email', 'Email address', 'email', 'you@company.com', 'email', requireEmail)}
+        {!shortForm && <details className="wa-extra"><summary>Add your requirements <span>(optional)</span></summary>
           <div className="wa-field"><label htmlFor={`${formId}-message`}>Anything we should know?</label><textarea id={`${formId}-message`} name="message" rows={2} disabled={submitting} value={form.message} onChange={handleChange('message')} placeholder="Your use case, team size or monthly volume" /></div>
-        </details>
+        </details>}
         <button type="submit" className="wa-submit" disabled={submitting}>{submitting ? 'Sending your request…' : submitLabel}</button>
         <p className="wa-consent">By submitting, you agree to the <a href="/privacy/" target="_blank" rel="noopener noreferrer">Privacy Policy</a> and <a href="/terms/" target="_blank" rel="noopener noreferrer">Terms</a>, and to be contacted by {agreeBrand}.</p>
         {apiError && <p className="wa-error" role="alert">{apiError} <a href="tel:+918431086185">Call our team</a>.</p>}
