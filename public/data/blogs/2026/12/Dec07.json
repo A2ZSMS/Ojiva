@@ -1,0 +1,638 @@
+{
+  "slug": "whatsapp-green-tick-verification-india",
+  "toc": [
+    {
+      "id": "introduction",
+      "label": "Introduction"
+    },
+    {
+      "id": "short-answer",
+      "label": "The Short Answer"
+    },
+    {
+      "id": "what-is-it",
+      "label": "Green Tick or Blue"
+    },
+    {
+      "id": "three-things",
+      "label": "Verification vs Badge"
+    },
+    {
+      "id": "eligibility",
+      "label": "Eligibility"
+    },
+    {
+      "id": "who-says-what",
+      "label": "Meta vs Providers"
+    },
+    {
+      "id": "steps",
+      "label": "How to Apply"
+    },
+    {
+      "id": "documents",
+      "label": "Documents"
+    },
+    {
+      "id": "denials",
+      "label": "Denials"
+    },
+    {
+      "id": "after",
+      "label": "After the Badge"
+    },
+    {
+      "id": "choose-partner",
+      "label": "Choosing a Partner"
+    },
+    {
+      "id": "why-ojiva",
+      "label": "Why Ojiva AI"
+    },
+    {
+      "id": "conclusion",
+      "label": "Conclusion"
+    },
+    {
+      "id": "faq",
+      "label": "FAQs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": null,
+      "blocks": [
+        {
+          "type": "p",
+          "html": "<strong>The WhatsApp green tick is now shown as a blue checkmark, and Meta calls it an Official Business Account (OBA).</strong> To get it in India, your number must be on the WhatsApp Business API, your business portfolio must be verified, and Meta must approve your request. Meta decides, so no provider can guarantee it."
+        },
+        {
+          "type": "p",
+          "html": "This guide explains what the badge is, how it differs from Business Verification, Meta's eligibility rules, the steps to apply, and why requests get denied. Ojiva AI is a Meta Business Partner offering the <a href=\"/whatsapp/\">WhatsApp Business API</a> with <a href=\"/sms/\">Bulk SMS</a> and <a href=\"/rcs/\">RCS</a> on one platform. For help preparing your request, <a href=\"/book-demo/\">book a free demo</a>."
+        },
+        {
+          "type": "image",
+          "src": "/image/dec07(1).webp",
+          "alt": "WhatsApp Official Business Account with blue checkmark beside the brand name in a customer's contact view in India"
+        }
+      ]
+    },
+    {
+      "id": "short-answer",
+      "heading": "WhatsApp Green Tick in India: The Short Answer",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Here is the path in one view. Each step is explained below."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-whatsapp",
+              "title": "Be on the Business API:",
+              "desc": "the badge is not available for WhatsApp Business app numbers."
+            },
+            {
+              "icon": "bi-building-check",
+              "title": "Verify your business:",
+              "desc": "complete Meta Business Verification for your business portfolio."
+            },
+            {
+              "icon": "bi-type",
+              "title": "Get your display name approved:",
+              "desc": "it should match your real brand name."
+            },
+            {
+              "icon": "bi-shield-lock-fill",
+              "title": "Turn on two-step verification:",
+              "desc": "Meta lists it as a requirement."
+            },
+            {
+              "icon": "bi-calendar-check-fill",
+              "title": "Wait for the 30 days:",
+              "desc": "the number must have been registered on the platform for at least 30 days."
+            },
+            {
+              "icon": "bi-send-check-fill",
+              "title": "Submit the request:",
+              "desc": "in WhatsApp Manager, then wait for Meta's decision."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "Want help preparing? Talk to Ojiva AI about the <a href=\"/whatsapp/\">WhatsApp Business API</a> or <a href=\"/book-demo/\">book a free demo</a>."
+        }
+      ]
+    },
+    {
+      "id": "what-is-it",
+      "heading": "What the Green Tick Is, and Why It Is Blue Now",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "People still search for the green tick, but Meta's own <a href=\"https://developers.facebook.com/documentation/business-messaging/whatsapp/official-business-accounts/\" target=\"_blank\" rel=\"noopener\">Official Business Accounts page</a> says OBA numbers have a blue checkmark beside their name in the contacts view. The term to look for in Meta's tools is Official Business Account."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-patch-check-fill",
+              "title": "What customers see:",
+              "desc": "a blue checkmark beside your business name in the contacts view."
+            },
+            {
+              "icon": "bi-search",
+              "title": "Discoverability:",
+              "desc": "Meta says numbers without OBA status don't appear in in-app search results, though a display name still shows if a user saves the number as a contact. Meta recommends OBA for better discoverability."
+            },
+            {
+              "icon": "bi-person-fill-slash",
+              "title": "What it is not:",
+              "desc": "a guarantee of better results. Meta's page describes criteria and outcomes only."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "Using the same idea on other channels, see our guides to the <a href=\"/blogs/rcs-verified-sender-india/\">RCS verified sender</a> and <a href=\"/blogs/verified-google-rcs-business-agent-india/\">verified Google RCS business agent</a>."
+        }
+      ]
+    },
+    {
+      "id": "three-things",
+      "heading": "Business Verification, Display Name and the Badge Are Different",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "These three get mixed up, and mixing them up is a common reason for delays."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-building-check",
+              "title": "Business Verification:",
+              "desc": "confirms your business portfolio. 360dialog's documentation says it is needed for certain WhatsApp API features and to scale on the platform."
+            },
+            {
+              "icon": "bi-type",
+              "title": "Display name approval:",
+              "desc": "your name must pass Meta's review before you can use it. Meta lists an approved display name as a criterion for the badge."
+            },
+            {
+              "icon": "bi-patch-check-fill",
+              "title": "The badge (OBA):",
+              "desc": "requested separately after verification, and Meta decides whether to grant it."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "See <a href=\"https://docs.360dialog.com/docs/waba-management/meta-business-verification\" target=\"_blank\" rel=\"noopener\">360dialog's Meta Business Verification guide</a> for how verification relates to the badge."
+        }
+      ]
+    },
+    {
+      "id": "eligibility",
+      "heading": "Meta's Eligibility Criteria",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Meta's page says a business must meet all of the following."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-file-earmark-check-fill",
+              "title": "Policy compliance:",
+              "desc": "you comply with the WhatsApp Business Messaging Policy."
+            },
+            {
+              "icon": "bi-calendar-check-fill",
+              "title": "At least 30 days on the platform:",
+              "desc": "the number must have been registered on the WhatsApp Business Platform for at least 30 days."
+            },
+            {
+              "icon": "bi-building-check",
+              "title": "A verified business portfolio:",
+              "desc": "your owning business portfolio is verified through Business Verification."
+            },
+            {
+              "icon": "bi-shield-lock-fill",
+              "title": "Two-step verification:",
+              "desc": "enabled on the number."
+            },
+            {
+              "icon": "bi-type",
+              "title": "An approved display name:",
+              "desc": "approved before you request the badge."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "Meta also says OBA is not granted to business employees, test accounts or WhatsApp Business app numbers. If you meet the criteria but don't see the option in WhatsApp Manager, Meta says to contact your Meta point of contact, your solution provider's support, or Meta Support. Our guide to <a href=\"/blogs/whatsapp-business-app-vs-api/\">the WhatsApp Business app vs the API</a> explains the difference between the two."
+        },
+        {
+          "type": "image",
+          "src": "/image/dec07(2).webp",
+          "alt": "Checklist of Meta's eligibility criteria for the WhatsApp Official Business Account badge"
+        }
+      ]
+    },
+    {
+      "id": "who-says-what",
+      "heading": "What Meta Says and What Providers Add",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Many online guides list requirements that are not on Meta's page. Keep the two apart, so you know which are rules and which are advice."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-patch-check-fill",
+              "title": "Meta's page:",
+              "desc": "lists the five criteria above, a 30-day wait after a denial, and no review timeline."
+            },
+            {
+              "icon": "bi-newspaper",
+              "title": "Press and brand presence:",
+              "desc": "providers say a professional website, active social profiles and press mentions help. One provider says Meta expects three to five press articles. Meta's page does not say this, so treat it as a vendor claim."
+            },
+            {
+              "icon": "bi-bar-chart-fill",
+              "title": "Messaging tier:",
+              "desc": "one provider says you need at least Tier 2. Meta's page does not list it, so check your tier in WhatsApp Manager instead of relying on this."
+            },
+            {
+              "icon": "bi-clock-history",
+              "title": "Timelines:",
+              "desc": "providers say a few days to a month. Meta gives none, so do not promise a date to your team."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "Our advice is to meet Meta's criteria first, then strengthen the request with the extra proof providers recommend, such as a clear website and credible mentions."
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "heading": "Step by Step: How to Apply",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "The sequence below combines Meta's page with provider guidance. Check Meta's current screens before you start, because the layout changes."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-1-circle-fill",
+              "title": "Move to the Business API:",
+              "desc": "use a number on the WhatsApp Business Platform through a provider. App numbers are not eligible."
+            },
+            {
+              "icon": "bi-2-circle-fill",
+              "title": "Complete Business Verification:",
+              "desc": "in Meta Business Suite, upload official, valid documents. Meta publishes a country-specific list, so follow the India list."
+            },
+            {
+              "icon": "bi-3-circle-fill",
+              "title": "Get your display name approved:",
+              "desc": "use your real brand name, spelled as on your documents and website."
+            },
+            {
+              "icon": "bi-4-circle-fill",
+              "title": "Turn on two-step verification:",
+              "desc": "in WhatsApp Manager, if it is not already on."
+            },
+            {
+              "icon": "bi-5-circle-fill",
+              "title": "Wait for the 30 days:",
+              "desc": "the number must be registered for at least 30 days."
+            },
+            {
+              "icon": "bi-6-circle-fill",
+              "title": "Submit the request:",
+              "desc": "in WhatsApp Manager, go to Overview, select the number, then Phone numbers, Profile, Official business account, Submit Request. Meta also offers an API for this."
+            },
+            {
+              "icon": "bi-7-circle-fill",
+              "title": "Wait for the notification:",
+              "desc": "Meta tells you whether the number was granted OBA status."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "If you are still choosing how to connect, read our guide to the <a href=\"/blogs/whatsapp-cloud-api-india/\">WhatsApp Cloud API in India</a>."
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "heading": "Documents and Details to Prepare in India",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Meta's list is the authority, and providers report the same basics. Prepare these before you start Business Verification."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-building-fill",
+              "title": "Business registration proof:",
+              "desc": "your company's registration certificate or equivalent, valid and not expired."
+            },
+            {
+              "icon": "bi-receipt",
+              "title": "Tax and address proof:",
+              "desc": "commonly requested documents that match your registered name and address."
+            },
+            {
+              "icon": "bi-globe2",
+              "title": "A working website:",
+              "desc": "with your business name, contact details and what you do."
+            },
+            {
+              "icon": "bi-envelope-fill",
+              "title": "A business contact:",
+              "desc": "an email and phone number you can reach for verification codes."
+            },
+            {
+              "icon": "bi-type",
+              "title": "Consistent naming:",
+              "desc": "your legal name, website, display name and documents should read the same."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "denials",
+      "heading": "Why Requests Get Denied and What to Do",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Meta says a denial means the account \"does not meet the eligibility requirements at this time\", and you must wait 30 days before requesting again. Use that time to fix the cause."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-building-x",
+              "title": "Business portfolio not verified:",
+              "desc": "finish Business Verification first."
+            },
+            {
+              "icon": "bi-type",
+              "title": "Display name mismatch:",
+              "desc": "make the name match your registration and website."
+            },
+            {
+              "icon": "bi-shield-x",
+              "title": "Two-step verification off:",
+              "desc": "turn it on."
+            },
+            {
+              "icon": "bi-calendar-x",
+              "title": "Registered for under 30 days:",
+              "desc": "wait until the number reaches 30 days."
+            },
+            {
+              "icon": "bi-exclamation-triangle-fill",
+              "title": "Policy problems:",
+              "desc": "review your templates, opt-in practice and complaints against the WhatsApp Business Messaging Policy."
+            },
+            {
+              "icon": "bi-globe-americas",
+              "title": "Thin public presence:",
+              "desc": "providers say a stronger website and credible mentions help. This is vendor guidance, not a Meta rule."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "Our guide to <a href=\"/blogs/send-bulk-whatsapp-messages-india/\">sending bulk WhatsApp messages without getting blocked</a> covers the policy side."
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "heading": "After You Get the Badge",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "The badge is a trust signal, not a result in itself. Keep it useful."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-shield-check",
+              "title": "Stay policy compliant:",
+              "desc": "keep opt-in records, honour opt-outs and watch your quality."
+            },
+            {
+              "icon": "bi-person-lines-fill",
+              "title": "Tell customers what to look for:",
+              "desc": "mention the checkmark on your website and in onboarding."
+            },
+            {
+              "icon": "bi-key-fill",
+              "title": "Never ask for sensitive data over chat:",
+              "desc": "no passwords, PINs or OTPs by reply."
+            },
+            {
+              "icon": "bi-graph-up",
+              "title": "Measure your own results:",
+              "desc": "compare reply and conversion rates before and after, instead of relying on figures from other brands."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "For OTP messages, see our guide to <a href=\"/blogs/whatsapp-otp-vs-sms-otp-india/\">WhatsApp OTP vs SMS OTP</a>."
+        }
+      ]
+    },
+    {
+      "id": "choose-partner",
+      "heading": "How to Choose a Partner for the Request",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "A good partner saves weeks. Ask the same questions of every provider."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-patch-check-fill",
+              "title": "Who handles Business Verification:",
+              "desc": "ask who prepares and submits the documents."
+            },
+            {
+              "icon": "bi-file-earmark-check-fill",
+              "title": "A written checklist for India:",
+              "desc": "ask what they need from you and by when."
+            },
+            {
+              "icon": "bi-clock-history",
+              "title": "Honest timelines:",
+              "desc": "be wary of promised approval dates, because Meta decides."
+            },
+            {
+              "icon": "bi-person-lines-fill",
+              "title": "Meta contact route:",
+              "desc": "ask how they escalate when the option does not show in WhatsApp Manager."
+            },
+            {
+              "icon": "bi-receipt",
+              "title": "Itemised fees:",
+              "desc": "ask what is included and what is billed separately."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "why-ojiva",
+      "heading": "How Ojiva AI Helps",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Ojiva AI is a Bengaluru (Bangalore) based CPaaS company and Meta Business Partner offering the WhatsApp Business API, RCS, Bulk SMS, AI voice and OTP on one platform. Here is how we can support your request."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-whatsapp",
+              "title": "WhatsApp Business API access:",
+              "desc": "move your number from the app to the API so it can qualify."
+            },
+            {
+              "icon": "bi-building-check",
+              "title": "Guidance on Business Verification:",
+              "desc": "help preparing documents that match your registered details."
+            },
+            {
+              "icon": "bi-plug-fill",
+              "title": "Triggers and API:",
+              "desc": "connect orders, forms and CRM stages so messages go out automatically once you are live."
+            },
+            {
+              "icon": "bi-clock-history",
+              "title": "Reports with reasons:",
+              "desc": "live delivery reports that explain failures, so you can tell which ones are yours to fix."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/image/dec07(3).webp",
+          "alt": "Ojiva AI WhatsApp Business API platform with verified profile, templates and delivery reports for Indian businesses"
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "heading": "Conclusion: Meet the Criteria Before You Apply",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "The WhatsApp green tick is now a blue checkmark called an Official Business Account badge. Meet Meta's criteria first: an API number, a verified business portfolio, an approved display name, two-step verification and at least 30 days on the platform. Then submit the request, accept that Meta decides, and plan your launch without depending on a date."
+        },
+        {
+          "type": "p",
+          "html": "To prepare your request, <a href=\"/book-demo/\">book a free demo</a> with Ojiva AI and we will check your setup against Meta's list together. You can also explore our <a href=\"/whatsapp/\">WhatsApp Business API</a> and <a href=\"/rcs/\">RCS messaging</a> services. Get ready carefully, and the WhatsApp green tick becomes a trusted mark on every conversation. Conversations that convert start with messages customers recognise."
+        }
+      ]
+    },
+    {
+      "id": "author",
+      "heading": null,
+      "blocks": []
+    },
+    {
+      "id": "related-blogs",
+      "heading": "",
+      "blocks": [
+        {
+          "type": "related",
+          "items": [
+            {
+              "title": "WhatsApp Business App vs API: Which Do You Need?",
+              "href": "/blogs/whatsapp-business-app-vs-api/"
+            },
+            {
+              "title": "WhatsApp Cloud API in India: What It Is and How Businesses Get Started",
+              "href": "/blogs/whatsapp-cloud-api-india/"
+            },
+            {
+              "title": "How to Send Bulk WhatsApp Messages in India Without Getting Blocked",
+              "href": "/blogs/send-bulk-whatsapp-messages-india/"
+            },
+            {
+              "title": "RCS Verified Sender in India: What the Checkmark Proves and How to Protect Your Brand",
+              "href": "/blogs/rcs-verified-sender-india/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "heading": "Frequently Asked Questions",
+      "blocks": [
+        {
+          "type": "accordion",
+          "items": [
+            {
+              "q": "Is the WhatsApp green tick now a blue tick?",
+              "a": "<p>Meta's documentation says Official Business Account numbers have a blue checkmark beside their name in the contacts view. Many guides and customers still say \"green tick\", so both terms refer to the same Official Business Account badge.</p>"
+            },
+            {
+              "q": "Can I get the green tick on the WhatsApp Business app?",
+              "a": "<p>No. Meta says Official Business Account status is not granted to WhatsApp Business app numbers, test accounts or business employees. Your number must be on the WhatsApp Business Platform, which means using the API through a provider.</p>"
+            },
+            {
+              "q": "What does Meta require before I can request it?",
+              "a": "<p>Meta lists these criteria: you comply with the WhatsApp Business Messaging Policy, your number has been registered on the platform for at least 30 days, your business portfolio is verified through Business Verification, two-step verification is on, and your display name is approved.</p>"
+            },
+            {
+              "q": "Is Business Verification the same as the green tick?",
+              "a": "<p>No. Business Verification confirms your business portfolio and is a prerequisite. The badge is requested separately after that, through WhatsApp Manager or the API, and Meta decides whether to grant it.</p>"
+            },
+            {
+              "q": "How long does approval take?",
+              "a": "<p>Meta's page gives no review timeline. Some providers say decisions often arrive within days and others say it can take up to a month. Treat those as vendor estimates, and plan your launch without depending on the badge.</p>"
+            },
+            {
+              "q": "Why was my request denied?",
+              "a": "<p>Meta says a denial means the account does not meet the eligibility requirements at this time, and you must wait 30 days before reapplying. Check each criterion, such as portfolio verification, display name approval, two-step verification and policy compliance, and fix gaps before you reapply.</p>"
+            },
+            {
+              "q": "Do I need press coverage or a high messaging tier?",
+              "a": "<p>Meta's page does not list either. Some providers report that press mentions, a strong website and social presence, or a higher messaging tier help your chances. These are vendor observations, not Meta rules, so treat them as ways to strengthen your request.</p>"
+            },
+            {
+              "q": "Does the badge cost money?",
+              "a": "<p>Providers we checked say Meta does not charge to review an Official Business Account request, though API and provider fees still apply. Meta also sells a separate paid Meta Verified subscription, and sources disagree on whether it covers API numbers, so check Meta's own pages.</p>"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
