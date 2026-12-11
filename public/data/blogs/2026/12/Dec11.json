@@ -1,0 +1,648 @@
+{
+  "slug": "bulk-sms-service-for-banks-financial-services-india",
+  "toc": [
+    {
+      "id": "introduction",
+      "label": "Introduction"
+    },
+    {
+      "id": "short-answer",
+      "label": "The Short Answer"
+    },
+    {
+      "id": "messages",
+      "label": "What Banks Send"
+    },
+    {
+      "id": "rules",
+      "label": "Who Sets the Rules"
+    },
+    {
+      "id": "dlt",
+      "label": "DLT Setup"
+    },
+    {
+      "id": "otp",
+      "label": "OTP SMS"
+    },
+    {
+      "id": "alerts",
+      "label": "Transaction Alerts"
+    },
+    {
+      "id": "promotional",
+      "label": "Promotional and Consent"
+    },
+    {
+      "id": "links",
+      "label": "Links"
+    },
+    {
+      "id": "fraud",
+      "label": "Fake Messages"
+    },
+    {
+      "id": "choose",
+      "label": "Choosing a Provider"
+    },
+    {
+      "id": "multichannel",
+      "label": "SMS Plus WhatsApp and RCS"
+    },
+    {
+      "id": "why-ojiva",
+      "label": "Why Ojiva AI"
+    },
+    {
+      "id": "conclusion",
+      "label": "Conclusion"
+    },
+    {
+      "id": "faq",
+      "label": "FAQs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": null,
+      "blocks": [
+        {
+          "type": "p",
+          "html": "<strong>A bulk SMS service for banks and financial services must do more than send messages: it must send the right category of message, from a registered header, with approved templates and verifiable consent, and make the delivery easy to prove.</strong> In India, RBI sets expectations for banks, and TRAI sets the rules for the SMS channel itself."
+        },
+        {
+          "type": "p",
+          "html": "This guide covers the messages banks and financial companies send, the rules that apply, DLT setup, OTP and transaction alerts, promotional SMS and consent, links, fraud safety, and how to choose a provider. It is general information, not legal or regulatory advice, so have your compliance team review your own setup. Ojiva AI offers <a href=\"/sms/\">Bulk SMS</a> with <a href=\"/whatsapp/\">WhatsApp</a> and <a href=\"/rcs/\">RCS</a> on one platform. To discuss your setup, <a href=\"/book-demo/\">book a free demo</a>."
+        },
+        {
+          "type": "image",
+          "src": "/image/dec11(1).webp",
+          "alt": "Bank and NBFC SMS alerts, OTP and notifications on a customer's phone in India"
+        }
+      ]
+    },
+    {
+      "id": "short-answer",
+      "heading": "Bulk SMS Service for Banks: The Short Answer",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Here is what to get right."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-bank2",
+              "title": "Know who sets which rule:",
+              "desc": "RBI for banking obligations, TRAI and the operators for the SMS channel."
+            },
+            {
+              "icon": "bi-hash",
+              "title": "Register on DLT:",
+              "desc": "entity, headers and content templates, before you send."
+            },
+            {
+              "icon": "bi-key-fill",
+              "title": "Treat OTPs and alerts as critical:",
+              "desc": "keep them separate from promotions."
+            },
+            {
+              "icon": "bi-person-check-fill",
+              "title": "Keep consent verifiable:",
+              "desc": "TRAI's 2026 amendment tightens how legacy consent counts."
+            },
+            {
+              "icon": "bi-link-45deg",
+              "title": "Use approved links:",
+              "desc": "only whitelisted links get through."
+            },
+            {
+              "icon": "bi-shield-check",
+              "title": "Protect customers from fakes:",
+              "desc": "consistent headers, no requests for OTPs, and a verified second channel."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "Want help planning? Talk to Ojiva AI about <a href=\"/sms/\">Bulk SMS</a> or <a href=\"/book-demo/\">book a free demo</a>."
+        }
+      ]
+    },
+    {
+      "id": "messages",
+      "heading": "What Banks and Financial Companies Send by SMS",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Different messages carry different rules, so list yours first and keep each type in its own template and category."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-key-fill",
+              "title": "OTPs and authentication:",
+              "desc": "login, payment and device verification codes."
+            },
+            {
+              "icon": "bi-credit-card-2-front-fill",
+              "title": "Transaction alerts:",
+              "desc": "debits, credits, card use and account changes."
+            },
+            {
+              "icon": "bi-calendar-check-fill",
+              "title": "Service messages:",
+              "desc": "EMI due dates, statement ready, KYC and policy renewals."
+            },
+            {
+              "icon": "bi-bell-fill",
+              "title": "Security notices:",
+              "desc": "new login, limit changes and suspicious activity."
+            },
+            {
+              "icon": "bi-megaphone-fill",
+              "title": "Promotional messages:",
+              "desc": "loan, card and insurance offers to consenting customers."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "Our guides to <a href=\"/blogs/otp-sms-service-india/\">OTP SMS service in India</a> and <a href=\"/blogs/dlt-approved-sms-template-examples-india/\">DLT-approved SMS template examples</a> show how templates are written."
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "heading": "Who Sets Which Rules",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Mixing up the two regulators is a common source of confusion. Keep them separate."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-bank2",
+              "title": "RBI (for banks):",
+              "desc": "sets obligations such as alerts and authentication. Its <a href=\"https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=11040&Mode=0\" target=\"_blank\" rel=\"noopener\">2017 circular on customer protection</a> says banks must ask customers to register for SMS alerts for electronic banking transactions, and that SMS alerts must be sent."
+            },
+            {
+              "icon": "bi-broadcast-pin",
+              "title": "TRAI and the operators:",
+              "desc": "set the SMS channel rules, including headers, templates, consent and preferences, through the TCCCPR regulations and DLT."
+            },
+            {
+              "icon": "bi-journal-check",
+              "title": "Your own compliance team:",
+              "desc": "decides how both apply to your institution, and which RBI directions cover your entity type."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "See TRAI's <a href=\"https://www.trai.gov.in/sites/default/files/2026-11/CR_10112026.pdf\" target=\"_blank\" rel=\"noopener\">consolidated TCCCPR text</a>, which defines the DLT registers for headers, consent, content templates and preferences."
+        }
+      ]
+    },
+    {
+      "id": "dlt",
+      "heading": "DLT Setup for Banks, NBFCs and Fintechs",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Every commercial SMS in India passes through the operators' DLT platforms. Set it up carefully, because a mismatch stops messages."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-building-check",
+              "title": "Register your entity:",
+              "desc": "as a principal entity on a DLT platform, with your business documents."
+            },
+            {
+              "icon": "bi-type",
+              "title": "Register headers:",
+              "desc": "TRAI's regulation defines a header as an alphanumeric string of up to eleven characters, and says commercial communication may use only headers assigned to the registered sender."
+            },
+            {
+              "icon": "bi-file-earmark-text-fill",
+              "title": "Register content templates:",
+              "desc": "separate templates for transactional and promotional messages, with variables for names, amounts and codes."
+            },
+            {
+              "icon": "bi-person-check-fill",
+              "title": "Register consent:",
+              "desc": "keep consent records and consent templates where your use case needs them."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "See our guides to <a href=\"/blogs/dlt-registration-bulk-sms-india/\">DLT registration for bulk SMS</a> and <a href=\"/blogs/dlt-registration-charges-india/\">DLT registration charges in India</a>."
+        }
+      ]
+    },
+    {
+      "id": "otp",
+      "heading": "OTP SMS for Banks: What the Rules Say",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "OTP is the most sensitive message you send. RBI's <a href=\"https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=61282\" target=\"_blank\" rel=\"noopener\">September 2025 press release on authentication</a> says the framework does not call for discontinuation of SMS-based OTP as an authentication factor, and lets issuers add risk-based checks beyond the minimum two factors. The directions were to be complied with by 1 April 2026."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-key-fill",
+              "title": "Keep the message minimal:",
+              "desc": "code, purpose and validity. Never include account numbers."
+            },
+            {
+              "icon": "bi-clock-history",
+              "title": "Set a short validity and tell the customer:",
+              "desc": "so an old code is not reusable."
+            },
+            {
+              "icon": "bi-shield-x",
+              "title": "Never ask for the code back:",
+              "desc": "say so in the message."
+            },
+            {
+              "icon": "bi-arrow-repeat",
+              "title": "Plan fallback:",
+              "desc": "if SMS is delayed, offer a resend or another factor under your own policy."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "Your compliance team decides how OTP fits each journey. For the channel comparison, read our guide to <a href=\"/blogs/whatsapp-otp-vs-sms-otp-india/\">WhatsApp OTP vs SMS OTP</a>."
+        }
+      ]
+    },
+    {
+      "id": "alerts",
+      "heading": "Transaction and Service Alerts",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Alerts are where customers trust you most, so accuracy and timing matter more than style."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-credit-card-2-front-fill",
+              "title": "Be accurate:",
+              "desc": "the amount, the account's last digits and the time should be correct."
+            },
+            {
+              "icon": "bi-telephone-fill",
+              "title": "Use the registered number:",
+              "desc": "RBI's circular says banks may not offer electronic transactions, other than ATM cash withdrawals, to customers without a mobile number."
+            },
+            {
+              "icon": "bi-flag-fill",
+              "title": "Make reporting easy:",
+              "desc": "RBI's circular lists SMS, phone, email and IVR as channels for reporting unauthorised transactions. Include your reporting number in alerts."
+            },
+            {
+              "icon": "bi-bar-chart-line-fill",
+              "title": "Watch delivery:",
+              "desc": "track failed and delayed alerts, and follow up on repeated failures."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/image/dec11(2).webp",
+          "alt": "Transaction alert and OTP SMS templates for banks with DLT-approved headers in India"
+        }
+      ]
+    },
+    {
+      "id": "promotional",
+      "heading": "Promotional SMS and Consent",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Loan, credit card and insurance offers are promotional, and customers can block them. TRAI's <a href=\"https://trai.gov.in/preference-registration\" target=\"_blank\" rel=\"noopener\">preference registration page</a> lists eight categories, including Banking, Insurance, Financial products and Credit cards."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-person-check-fill",
+              "title": "Keep verifiable consent:",
+              "desc": "TRAI's Third Amendment press release says legacy consents count only if obtained through verifiable means and registered on the operators' digital platform."
+            },
+            {
+              "icon": "bi-box-arrow-right",
+              "title": "Include an opt-out:",
+              "desc": "TRAI's consolidated regulation says promotional messages must give an opt-out in the same message."
+            },
+            {
+              "icon": "bi-clock-fill",
+              "title": "Mind the inquiry window:",
+              "desc": "TRAI says messages based on an inquiry can be sent only for seven days from the inquiry, and the inquiry must be recorded in a verifiable form."
+            },
+            {
+              "icon": "bi-exclamation-triangle-fill",
+              "title": "Watch complaints:",
+              "desc": "the amendment says action follows 3 or more unique complaints within ten days plus an AI/ML flag, and misused headers or templates must be suspended within six hours."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "The press release does not state an effective date, so confirm the final text with your compliance team. See <a href=\"https://www.trai.gov.in/sites/default/files/2026-09/PR_No119of2026.pdf\" target=\"_blank\" rel=\"noopener\">TRAI's press release</a> and our guide to <a href=\"/blogs/bulk-sms-vs-whatsapp-marketing-india/\">bulk SMS vs WhatsApp marketing</a>."
+        }
+      ]
+    },
+    {
+      "id": "links",
+      "heading": "Links in Bank SMS",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Links raise the most questions, because they are also the main tool of fraudsters."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-link-45deg",
+              "title": "Whitelist your links:",
+              "desc": "TRAI's press release 80 of 2024 says only safe and approved links get through SMS, from 1 October 2024. See <a href=\"https://trai.gov.in/sites/default/files/PR_No.80of2024.pdf\" target=\"_blank\" rel=\"noopener\">the release</a>."
+            },
+            {
+              "icon": "bi-globe2",
+              "title": "Use your own domain:",
+              "desc": "keep customers used to seeing the same domain."
+            },
+            {
+              "icon": "bi-bank2",
+              "title": "Check your domain:",
+              "desc": "RBI's <a href=\"https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12837\" target=\"_blank\" rel=\"noopener\">April 2025 circular</a> asked banks to migrate to the .bank.in domain by 31 October 2025. Ask your compliance team which domain your links should use."
+            },
+            {
+              "icon": "bi-ban",
+              "title": "Avoid unexplained short links:",
+              "desc": "customers cannot tell where they lead."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fraud",
+      "heading": "Protecting Customers From Fake Messages",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Customers see fake bank SMS every day, so your genuine messages must be easy to recognise."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-type",
+              "title": "Keep your header and wording consistent:",
+              "desc": "customers learn what a real message looks like."
+            },
+            {
+              "icon": "bi-shield-x",
+              "title": "Never ask for OTPs, PINs or passwords:",
+              "desc": "say it in every OTP message."
+            },
+            {
+              "icon": "bi-megaphone-fill",
+              "title": "Tell customers where to check:",
+              "desc": "publish your official headers, numbers and domains in one place."
+            },
+            {
+              "icon": "bi-patch-check-fill",
+              "title": "Add a verified channel:",
+              "desc": "see our guide to the <a href=\"/blogs/rcs-verified-sender-india/\">RCS verified sender</a>, with SMS as the fallback."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "choose",
+      "heading": "How to Choose a Bulk SMS Provider for a Bank or NBFC",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Ask every provider the same questions, and get the answers in writing. Have your compliance and security teams review them."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-patch-check-fill",
+              "title": "DLT support:",
+              "desc": "who files entity, header and template registration, and who fixes rejections?"
+            },
+            {
+              "icon": "bi-database-lock",
+              "title": "Consent and opt-out handling:",
+              "desc": "how are they stored, and how are they honoured?"
+            },
+            {
+              "icon": "bi-link-45deg",
+              "title": "Link handling:",
+              "desc": "how are domains whitelisted, and how are changes managed?"
+            },
+            {
+              "icon": "bi-bar-chart-line-fill",
+              "title": "Delivery reports with reasons:",
+              "desc": "do they explain failures, so you can tell which are yours to fix?"
+            },
+            {
+              "icon": "bi-arrow-repeat",
+              "title": "Failover and support:",
+              "desc": "what happens when a route fails, and who answers at what hours?"
+            },
+            {
+              "icon": "bi-receipt",
+              "title": "Itemised pricing:",
+              "desc": "what is included, and what is billed separately?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "multichannel",
+      "heading": "SMS Plus WhatsApp and RCS",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "SMS reaches nearly every phone, which is why it remains the base for alerts and OTPs. Richer channels can sit on top."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-whatsapp",
+              "title": "WhatsApp:",
+              "desc": "useful for service conversations, document requests and reminders to customers who opted in."
+            },
+            {
+              "icon": "bi-chat-dots-fill",
+              "title": "RCS:",
+              "desc": "branded, verified messages with buttons, for customers whose phones support it."
+            },
+            {
+              "icon": "bi-arrow-repeat",
+              "title": "SMS as the fallback:",
+              "desc": "critical messages still reach customers who do not receive the richer channel."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "See our guide to <a href=\"/blogs/bulk-sms-vs-whatsapp-marketing-india/\">bulk SMS vs WhatsApp marketing</a> for when to use each."
+        }
+      ]
+    },
+    {
+      "id": "why-ojiva",
+      "heading": "How Ojiva AI Helps",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Ojiva AI is a Bengaluru (Bangalore) based CPaaS company and Meta Business Partner offering Bulk SMS, WhatsApp Business API, RCS, AI voice and OTP on one platform. Ask us what fits your institution. Here is how the platform maps to the points above."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-patch-check-fill",
+              "title": "Guided DLT filing:",
+              "desc": "help with entity, header and template registration."
+            },
+            {
+              "icon": "bi-plug-fill",
+              "title": "SMS API:",
+              "desc": "trigger OTPs and alerts from your core systems and apps."
+            },
+            {
+              "icon": "bi-clock-history",
+              "title": "Reports with reasons:",
+              "desc": "live delivery reports that explain failures, so you can tell which are yours to fix."
+            },
+            {
+              "icon": "bi-chat-dots-fill",
+              "title": "WhatsApp and RCS on the same account:",
+              "desc": "add richer channels with SMS as the fallback."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/image/dec11(3).webp",
+          "alt": "Ojiva AI bulk SMS platform with DLT support, SMS API and delivery reports for banks and financial services in India"
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "heading": "Conclusion: Compliance First, Then Scale",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "A good bulk SMS service for banks keeps categories separate, registers headers and templates on DLT, stores consent in a verifiable way, uses approved links and makes genuine messages easy to recognise. Keep RBI's expectations and TRAI's channel rules apart, and have your compliance team review each journey."
+        },
+        {
+          "type": "p",
+          "html": "To plan your setup, <a href=\"/book-demo/\">book a free demo</a> with Ojiva AI and we will walk through your messages, DLT filing and delivery reporting together. You can also explore our <a href=\"/sms/\">Bulk SMS</a> and <a href=\"/rcs/\">RCS messaging</a> services. Choose a bulk SMS service for banks that treats every message as a promise to the customer. Conversations that convert start with messages customers trust."
+        }
+      ]
+    },
+    {
+      "id": "author",
+      "heading": null,
+      "blocks": []
+    },
+    {
+      "id": "related-blogs",
+      "heading": "",
+      "blocks": [
+        {
+          "type": "related",
+          "items": [
+            {
+              "title": "OTP SMS Service in India: DLT Templates, Delivery Speed and How to Choose",
+              "href": "/blogs/otp-sms-service-india/"
+            },
+            {
+              "title": "How to Write a DLT-Approved SMS Template: Examples for OTP, Orders and Offers",
+              "href": "/blogs/dlt-approved-sms-template-examples-india/"
+            },
+            {
+              "title": "DLT Registration Charges in India: Fees and What You Actually Pay",
+              "href": "/blogs/dlt-registration-charges-india/"
+            },
+            {
+              "title": "RCS Verified Sender in India: What the Checkmark Proves and How to Protect Your Brand",
+              "href": "/blogs/rcs-verified-sender-india/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "heading": "Frequently Asked Questions",
+      "blocks": [
+        {
+          "type": "accordion",
+          "items": [
+            {
+              "q": "Do banks and financial companies need DLT registration to send SMS?",
+              "a": "<p>Yes. Commercial SMS in India runs on the DLT platforms of the telecom operators. TRAI's regulations describe registers for headers, consent, content templates and preferences, and say commercial communication must use headers assigned to the registered sender. You register your entity, headers and templates before you send.</p>"
+            },
+            {
+              "q": "Are SMS alerts mandatory for bank transactions?",
+              "a": "<p>For banks, yes. RBI's 2017 circular on customer protection says banks must ask customers to register for SMS alerts for electronic banking transactions, and that SMS alerts must be sent. Check the current RBI directions that apply to your type of institution with your compliance team.</p>"
+            },
+            {
+              "q": "Can banks still use SMS OTP?",
+              "a": "<p>RBI's September 2025 press release on authentication says its framework does not call for the discontinuation of SMS-based OTP as an authentication factor. It also lets issuers add risk-based checks. Your own policy and your compliance team decide how OTP fits your flows.</p>"
+            },
+            {
+              "q": "Can I send loan or credit card offers by SMS?",
+              "a": "<p>Only to customers who have consented or have not blocked that category, and with an opt-out in the message. TRAI's preference categories include Banking, Insurance, Financial products and Credit cards, so customers can block this category. Use registered promotional templates and respect timing rules and complaints.</p>"
+            },
+            {
+              "q": "What changed in TRAI's 2026 amendment?",
+              "a": "<p>TRAI's press release on the Third Amendment says legacy consents count only if obtained through verifiable means and registered on the operators' platform, misused headers or templates must be suspended within six hours, and inquiry-based messages can be sent only for seven days from the inquiry. Confirm the final text and effective date before you rely on it.</p>"
+            },
+            {
+              "q": "Can SMS contain links?",
+              "a": "<p>Yes, but TRAI's press release 80 of 2024 says only safe, approved links get through SMS from 1 October 2024. Whitelist your domains, and use links on your own domain. RBI has also asked banks to move to the .bank.in domain, so check which domain your links should use.</p>"
+            },
+            {
+              "q": "How do we protect customers from fake bank SMS?",
+              "a": "<p>Use the same registered header and consistent wording, never ask customers to share an OTP, PIN or password, keep links on your official domain, and tell customers where to check. Add a verified RCS or WhatsApp channel where it helps, and keep SMS as the fallback.</p>"
+            },
+            {
+              "q": "What should a bank ask a bulk SMS provider?",
+              "a": "<p>Ask who handles DLT filing, how consent and opt-outs are stored, how links are whitelisted, what delivery reports show for failures, how failover works, and what support is available at what hours. Ask for these answers in writing, and have your compliance and security teams review them.</p>"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
