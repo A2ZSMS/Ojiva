@@ -1,0 +1,645 @@
+{
+  "slug": "whatsapp-chatbot-vs-meta-business-ai-india",
+  "toc": [
+    {
+      "id": "introduction",
+      "label": "Introduction"
+    },
+    {
+      "id": "short-answer",
+      "label": "The Short Answer"
+    },
+    {
+      "id": "meta-ai",
+      "label": "What Meta Business AI Does"
+    },
+    {
+      "id": "api-chatbot",
+      "label": "What an API Chatbot Is"
+    },
+    {
+      "id": "compare",
+      "label": "Side by Side"
+    },
+    {
+      "id": "cost",
+      "label": "Cost"
+    },
+    {
+      "id": "meta-enough",
+      "label": "When Meta's AI Is Enough"
+    },
+    {
+      "id": "need-api",
+      "label": "When You Need an API Chatbot"
+    },
+    {
+      "id": "rules",
+      "label": "Rules"
+    },
+    {
+      "id": "handover",
+      "label": "Human Handover"
+    },
+    {
+      "id": "checklist",
+      "label": "Checklist"
+    },
+    {
+      "id": "why-ojiva",
+      "label": "Where Ojiva AI Fits"
+    },
+    {
+      "id": "conclusion",
+      "label": "Conclusion"
+    },
+    {
+      "id": "faq",
+      "label": "FAQs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": null,
+      "blocks": [
+        {
+          "type": "p",
+          "html": "<strong>Meta Business AI is Meta's own AI assistant inside the WhatsApp Business app, while a WhatsApp chatbot on the Business API is a bot built around your systems, flows and rules.</strong> The first is quick to switch on for a small business with simple questions. The second is for businesses that need integrations, control and scale. The WhatsApp chatbot vs Meta Business AI question comes down to what you need the bot to do."
+        },
+        {
+          "type": "p",
+          "html": "This guide explains what each is, what Meta has said about Business AI in India, how they differ, and a checklist for choosing. Meta's product is new and changing, so every Meta fact here is attributed to its source and you should confirm current details. Ojiva AI is a Meta Business Partner building chatbots on the <a href=\"/whatsapp/\">WhatsApp Business API</a>, so we say where Meta's assistant may be enough. To talk through your case, <a href=\"/book-demo/\">book a free demo</a>."
+        },
+        {
+          "type": "image",
+          "src": "/image/dec14(1).webp",
+          "alt": "Comparing Meta Business AI in the WhatsApp Business app with a WhatsApp API chatbot connected to business systems in India"
+        }
+      ]
+    },
+    {
+      "id": "short-answer",
+      "heading": "WhatsApp Chatbot vs Meta Business AI: The Short Answer",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Here is the comparison in one view. Each point is explained below."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-stars",
+              "title": "Meta Business AI:",
+              "desc": "an assistant in the WhatsApp Business app, set up from the Tools tab, trained on your business information and catalog."
+            },
+            {
+              "icon": "bi-robot",
+              "title": "A WhatsApp API chatbot:",
+              "desc": "a bot on the Business API with your own flows, integrations and handover rules."
+            },
+            {
+              "icon": "bi-shop",
+              "title": "Choose Meta's assistant if:",
+              "desc": "you are a small business, use the Business app, and mainly answer common questions."
+            },
+            {
+              "icon": "bi-plug-fill",
+              "title": "Choose an API chatbot if:",
+              "desc": "you need CRM, order or payment integrations, several agents, reports or other channels."
+            },
+            {
+              "icon": "bi-question-circle-fill",
+              "title": "Ask before you assume:",
+              "desc": "Meta's pages do not say how its assistant works for API customers."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "Want help deciding? Talk to Ojiva AI about the <a href=\"/whatsapp/\">WhatsApp Business API</a> or <a href=\"/book-demo/\">book a free demo</a>."
+        }
+      ]
+    },
+    {
+      "id": "meta-ai",
+      "heading": "What Meta Says Business AI Does in India",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Meta's <a href=\"https://about.fb.com/news/2026/05/introducing-business-ai-on-whatsapp-for-small-businesses-in-india/\" target=\"_blank\" rel=\"noopener\">announcement for India</a> (May 2026) describes Business AI as follows."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-translate",
+              "title": "Languages:",
+              "desc": "it works in all native Indian languages."
+            },
+            {
+              "icon": "bi-chat-heart-fill",
+              "title": "What it does:",
+              "desc": "answers customer queries 24/7, captures leads, books appointments and helps drive sales."
+            },
+            {
+              "icon": "bi-book-fill",
+              "title": "What it knows:",
+              "desc": "it can be trained on your own information and catalog, including questions on products, services, pricing, discounts and shipping."
+            },
+            {
+              "icon": "bi-gear-fill",
+              "title": "Setup:",
+              "desc": "open the Tools tab in the WhatsApp Business app, select Your Business AI and follow the guided steps. No coding or third-party tools."
+            },
+            {
+              "icon": "bi-person-raised-hand",
+              "title": "Handover and control:",
+              "desc": "the owner can take over a chat, adjust how the AI works, or turn it off."
+            },
+            {
+              "icon": "bi-hourglass-split",
+              "title": "Not yet:",
+              "desc": "UPI payments inside chats were described as starting soon, and rollout to eligible businesses was expected over the following weeks."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "Meta's global <a href=\"https://whatsappbusiness.com/hi/blog/introducing-meta-business-agent-ai/\" target=\"_blank\" rel=\"noopener\">Meta Business Agent page</a> describes small businesses using the agent through the WhatsApp Business app, and large enterprises using a separate Agent Platform that connects to systems such as Shopify and Zendesk. TechCrunch's <a href=\"https://techcrunch.com/2026/06/03/metas-ai-agent-for-whatsapp-business-is-now-available-globally/\" target=\"_blank\" rel=\"noopener\">report</a> says the bot is now known as Meta Business Agent."
+        }
+      ]
+    },
+    {
+      "id": "api-chatbot",
+      "heading": "What a WhatsApp API Chatbot Is",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "A WhatsApp chatbot on the Business API is a bot you or a provider design and connect to your own systems. It can follow fixed flows, use AI for some answers, or combine both."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-diagram-3-fill",
+              "title": "Flows you design:",
+              "desc": "menus, buttons, lists and forms that lead customers to a result."
+            },
+            {
+              "icon": "bi-plug-fill",
+              "title": "Connections to your systems:",
+              "desc": "CRM, orders, bookings and payments, so the bot can look up and update real data."
+            },
+            {
+              "icon": "bi-people-fill",
+              "title": "Handover rules:",
+              "desc": "route a chat to the right team with context, using your own triggers."
+            },
+            {
+              "icon": "bi-bar-chart-line-fill",
+              "title": "Reports:",
+              "desc": "see what customers asked, where they dropped off and what the bot resolved."
+            },
+            {
+              "icon": "bi-arrow-repeat",
+              "title": "Other channels:",
+              "desc": "add SMS fallback or RCS on the same platform."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "See our guides to <a href=\"/blogs/whatsapp-cloud-api-india/\">the WhatsApp Cloud API in India</a> and <a href=\"/blogs/whatsapp-business-app-vs-api/\">the WhatsApp Business app vs the API</a> for how the two account types differ."
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "heading": "Side by Side: How They Differ",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Compare them on the points that decide the choice. Meta-side facts come from Meta's pages, and API-side points describe what a provider can build."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-person-badge-fill",
+              "title": "Who it suits:",
+              "desc": "Business AI is aimed at small businesses on the WhatsApp Business app. An API chatbot suits businesses that need integrations and scale."
+            },
+            {
+              "icon": "bi-lightning-charge-fill",
+              "title": "Setup effort:",
+              "desc": "Business AI is set up in the app with guided steps. An API chatbot needs design, templates and integration work."
+            },
+            {
+              "icon": "bi-sliders",
+              "title": "Control:",
+              "desc": "with Business AI you adjust how it works and can turn it off. With an API chatbot you control the flow, wording, rules and data."
+            },
+            {
+              "icon": "bi-database-fill",
+              "title": "Your systems:",
+              "desc": "Business AI is trained on your information and catalog. An API chatbot can read and write to your CRM, orders and bookings."
+            },
+            {
+              "icon": "bi-person-raised-hand",
+              "title": "Handover:",
+              "desc": "Business AI lets the owner take over. An API chatbot routes to teams with rules and context."
+            },
+            {
+              "icon": "bi-broadcast",
+              "title": "Channels:",
+              "desc": "Business AI works on Meta's apps. An API chatbot platform can add SMS, RCS and voice."
+            },
+            {
+              "icon": "bi-bar-chart-fill",
+              "title": "Reporting:",
+              "desc": "Meta describes owner insights for Business AI. An API chatbot can report in your own dashboards."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/image/dec14(2).webp",
+          "alt": "Side-by-side comparison of Meta Business AI and a WhatsApp API chatbot on setup, control, integrations and handover"
+        }
+      ]
+    },
+    {
+      "id": "cost",
+      "heading": "Cost: What Is Known and What Is Not",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Costs are changing, so this guide gives no amounts. Here is what the sources say."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-gift-fill",
+              "title": "Meta's assistant today:",
+              "desc": "Meta's global page says using the agent is free for now, and that businesses will be able to connect through paid subscriptions in the coming months."
+            },
+            {
+              "icon": "bi-receipt",
+              "title": "What TechCrunch reports:",
+              "desc": "Meta plans to include the agent in some tiers of its WhatsApp Business subscription, and large businesses will pay based on usage."
+            },
+            {
+              "icon": "bi-layers-fill",
+              "title": "An API chatbot:",
+              "desc": "Meta charges per message by category and country, as its <a href=\"https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing\" target=\"_blank\" rel=\"noopener\">pricing page</a> explains, and your provider adds its own fees. Ask for both to be itemised."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "Do not plan a budget on a price that Meta has not published. Check the current terms before you decide."
+        }
+      ]
+    },
+    {
+      "id": "meta-enough",
+      "heading": "When Meta Business AI May Be Enough",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "For many small businesses, the simplest option is a good start. Meta's assistant may fit if most of these are true."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-shop",
+              "title": "You use the WhatsApp Business app:",
+              "desc": "and are not on the API."
+            },
+            {
+              "icon": "bi-question-circle-fill",
+              "title": "Most questions are repeat ones:",
+              "desc": "timings, products, location, discounts and shipping."
+            },
+            {
+              "icon": "bi-person-fill",
+              "title": "One owner or a small team replies:",
+              "desc": "and can step in when needed."
+            },
+            {
+              "icon": "bi-puzzle-fill",
+              "title": "You have no systems to connect:",
+              "desc": "no CRM, order system or custom booking tool."
+            },
+            {
+              "icon": "bi-currency-rupee",
+              "title": "You want to try before you invest:",
+              "desc": "and can review it as Meta changes the terms."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "need-api",
+      "heading": "When You Need a WhatsApp API Chatbot",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "An API chatbot becomes the better fit when you need more than answers."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-plug-fill",
+              "title": "You need integrations:",
+              "desc": "order status, bookings, payments, lead scoring or CRM updates."
+            },
+            {
+              "icon": "bi-people-fill",
+              "title": "Several people or teams reply:",
+              "desc": "with routing, tags and context passed on."
+            },
+            {
+              "icon": "bi-megaphone-fill",
+              "title": "You send automated messages from your systems:",
+              "desc": "such as confirmations and reminders."
+            },
+            {
+              "icon": "bi-graph-up",
+              "title": "You want reports in your own tools:",
+              "desc": "and control over what the bot says."
+            },
+            {
+              "icon": "bi-chat-text-fill",
+              "title": "You want other channels:",
+              "desc": "such as SMS fallback or RCS from the same platform."
+            },
+            {
+              "icon": "bi-bank2",
+              "title": "You work in a regulated area:",
+              "desc": "and need approvals, audit trails and strict wording."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "Our guide to <a href=\"/blogs/best-whatsapp-api-platform-for-startups-india/\">choosing a WhatsApp API platform for a startup</a> lists what to check in a provider."
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "heading": "Rules to Keep in Mind",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Both options sit inside WhatsApp's rules, and those rules change. Check Meta's current documents before you launch."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-file-earmark-check-fill",
+              "title": "Opt-in and messaging policy:",
+              "desc": "customers should agree to hear from you, and you must follow the WhatsApp Business Messaging Policy."
+            },
+            {
+              "icon": "bi-slash-circle-fill",
+              "title": "General-purpose AI on the API:",
+              "desc": "TechCrunch reported in October 2025 that WhatsApp changed its terms to bar general-purpose chatbots from the Business API. Business-specific bots for support, orders and bookings are described as allowed, so keep your bot to your own business tasks."
+            },
+            {
+              "icon": "bi-shield-lock-fill",
+              "title": "Sensitive data:",
+              "desc": "do not ask customers for passwords, PINs or OTPs, and keep payment details out of chats."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "See <a href=\"https://techcrunch.com/2025/10/18/whatssapp-changes-its-terms-to-bar-general-purpose-chatbots-from-its-platform\" target=\"_blank\" rel=\"noopener\">TechCrunch's report</a> and confirm the current wording in Meta's own terms."
+        }
+      ]
+    },
+    {
+      "id": "handover",
+      "heading": "Whichever You Choose: Get Handover Right",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Most chatbot failures are handover failures. These points apply to both."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-door-open-fill",
+              "title": "Always offer a human:",
+              "desc": "a customer should be able to reach a person without guessing a keyword."
+            },
+            {
+              "icon": "bi-card-text",
+              "title": "Pass the context:",
+              "desc": "the person who takes over should see what the customer already said."
+            },
+            {
+              "icon": "bi-clock-history",
+              "title": "Set expectations:",
+              "desc": "tell the customer when a person will reply."
+            },
+            {
+              "icon": "bi-bell-fill",
+              "title": "Watch for stuck chats:",
+              "desc": "review chats the bot could not resolve every week, and fix the gaps."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "checklist",
+      "heading": "A Simple Checklist to Decide",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Answer these seven questions, then count your yes answers for each side."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-1-square-fill",
+              "title": "Do you use the WhatsApp Business app or the API today?",
+              "desc": "Meta's assistant is aimed at app users."
+            },
+            {
+              "icon": "bi-2-square-fill",
+              "title": "Must the bot read or update your systems?",
+              "desc": "If yes, plan for an API chatbot."
+            },
+            {
+              "icon": "bi-3-square-fill",
+              "title": "How many people reply to chats?",
+              "desc": "Several teams point to an API chatbot."
+            },
+            {
+              "icon": "bi-4-square-fill",
+              "title": "Do you need reports in your own tools?",
+              "desc": "If yes, plan for an API chatbot."
+            },
+            {
+              "icon": "bi-5-square-fill",
+              "title": "Do you need SMS, RCS or voice as well?",
+              "desc": "If yes, plan for an API platform."
+            },
+            {
+              "icon": "bi-6-square-fill",
+              "title": "Is your area regulated?",
+              "desc": "If yes, you will likely need stricter control."
+            },
+            {
+              "icon": "bi-7-square-fill",
+              "title": "Are you comfortable with a product still changing?",
+              "desc": "If not, plan for control you own."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "why-ojiva",
+      "heading": "Where Ojiva AI Fits",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Ojiva AI is a Bengaluru (Bangalore) based CPaaS company and Meta Business Partner offering the WhatsApp Business API, RCS, Bulk SMS, AI voice and OTP on one platform. If Meta's assistant covers what you need, start there. If you need more, here is what we build."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-robot",
+              "title": "WhatsApp API chatbots:",
+              "desc": "flows, buttons and forms, with human handover rules you define."
+            },
+            {
+              "icon": "bi-plug-fill",
+              "title": "Integrations:",
+              "desc": "triggers from your orders, forms and CRM stages."
+            },
+            {
+              "icon": "bi-chat-text-fill",
+              "title": "SMS fallback and RCS:",
+              "desc": "reach customers who do not receive WhatsApp, on the same account."
+            },
+            {
+              "icon": "bi-clock-history",
+              "title": "Reports with reasons:",
+              "desc": "live reports that explain failures, so you can tell which are yours to fix."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/image/dec14(3).webp",
+          "alt": "Ojiva AI WhatsApp API chatbot with human handover, integrations and SMS fallback for Indian businesses"
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "heading": "Conclusion: Match the Bot to the Job",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "The WhatsApp chatbot vs Meta Business AI choice depends on the job. A small business on the WhatsApp Business app with simple, repeat questions may start with Meta's assistant. A business that needs integrations, control, reports and more channels will usually need a WhatsApp API chatbot. Meta's product is still changing, so confirm current details and review your choice often."
+        },
+        {
+          "type": "p",
+          "html": "To work out which fits you, <a href=\"/book-demo/\">book a free demo</a> with Ojiva AI and we will walk through your questions, systems and handover honestly. You can also explore our <a href=\"/whatsapp/\">WhatsApp Business API</a> and <a href=\"/sms/\">Bulk SMS</a> services. Choose the bot that fits the job, and every chat gets a faster, clearer answer. Conversations that convert start with a bot that knows when to hand over."
+        }
+      ]
+    },
+    {
+      "id": "author",
+      "heading": null,
+      "blocks": []
+    },
+    {
+      "id": "related-blogs",
+      "heading": "",
+      "blocks": [
+        {
+          "type": "related",
+          "items": [
+            {
+              "title": "WhatsApp Business App vs API: Which Do You Need?",
+              "href": "/blogs/whatsapp-business-app-vs-api/"
+            },
+            {
+              "title": "WhatsApp Cloud API in India: What It Is and How Businesses Get Started",
+              "href": "/blogs/whatsapp-cloud-api-india/"
+            },
+            {
+              "title": "Best WhatsApp API Platform for Startups in India: What to Check Before You Choose",
+              "href": "/blogs/best-whatsapp-api-platform-for-startups-india/"
+            },
+            {
+              "title": "WhatsApp Green Tick in India: How Businesses Get Verified on the Business API",
+              "href": "/blogs/whatsapp-green-tick-verification-india/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "heading": "Frequently Asked Questions",
+      "blocks": [
+        {
+          "type": "accordion",
+          "items": [
+            {
+              "q": "What is Meta Business AI on WhatsApp?",
+              "a": "<p>Meta's May 2026 India announcement describes Business AI as an assistant inside the WhatsApp Business app that answers customer queries 24/7, captures leads, books appointments and helps drive sales. It works in all native Indian languages and can be trained on your own information and catalog.</p>"
+            },
+            {
+              "q": "How do I turn it on?",
+              "a": "<p>Meta says eligible businesses open the Tools tab in the WhatsApp Business app, select \"Your Business AI\" and follow the guided steps, with no coding or third-party tools. Meta also says rollout to eligible businesses was expected over the following weeks and that eligibility criteria apply, so you may not see it yet.</p>"
+            },
+            {
+              "q": "Is Meta Business AI the same as Meta Business Agent?",
+              "a": "<p>They are closely related. Meta announced Business AI in India, and TechCrunch reports the customer support bot is now known as Meta Business Agent as it became available globally. Meta's global page describes small businesses using it through the WhatsApp Business app and large enterprises using a separate Agent Platform.</p>"
+            },
+            {
+              "q": "Can it work with the WhatsApp Business API?",
+              "a": "<p>Meta's pages we checked do not say how it works for API or provider customers. Ask Meta or your provider directly, and do not assume it can run on the same number as an API chatbot.</p>"
+            },
+            {
+              "q": "Does it cost money?",
+              "a": "<p>Sources differ. Meta's global page says it is free for now and that paid subscriptions will come in the following months. TechCrunch reports Meta plans to include it in some tiers of its WhatsApp Business subscription, with large businesses paying by usage. Check Meta's current terms before you plan around it.</p>"
+            },
+            {
+              "q": "Can it connect to my CRM, store or payment system?",
+              "a": "<p>Meta's India page describes training on your business information and catalog, and says UPI payments inside chats will \"start soon\". For custom connections to your own systems, Meta points enterprises to a separate Agent Platform. An API chatbot built by a provider is designed for this kind of integration.</p>"
+            },
+            {
+              "q": "How does human handover work?",
+              "a": "<p>Meta says the owner can take over a conversation from Business AI, step in at any time, adjust how the AI works or turn it off. With an API chatbot, handover is set up in your own flow and inbox, so you decide the triggers and who receives the chat.</p>"
+            },
+            {
+              "q": "Which should my business choose?",
+              "a": "<p>A small business with simple questions, no systems to connect and no need for scale may start with Meta's assistant. A business that needs integrations, custom flows, several agents, reporting or other channels such as SMS will usually need an API chatbot. Use the checklist in this guide, and review it as Meta's product changes.</p>"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
