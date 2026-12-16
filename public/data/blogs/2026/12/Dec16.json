@@ -1,0 +1,572 @@
+{
+  "slug": "otp-sms-message-samples-india",
+  "toc": [
+    {
+      "id": "introduction",
+      "label": "Introduction"
+    },
+    {
+      "id": "short-answer",
+      "label": "The Short Answer"
+    },
+    {
+      "id": "rules",
+      "label": "The Rules"
+    },
+    {
+      "id": "samples",
+      "label": "8 OTP Samples"
+    },
+    {
+      "id": "tags",
+      "label": "Variable Tags"
+    },
+    {
+      "id": "autofill",
+      "label": "Autofill Formats"
+    },
+    {
+      "id": "writing-rules",
+      "label": "Do and Don't"
+    },
+    {
+      "id": "rejections",
+      "label": "Why Templates Fail"
+    },
+    {
+      "id": "checklist",
+      "label": "Checklist"
+    },
+    {
+      "id": "why-ojiva",
+      "label": "Where Ojiva AI Fits"
+    },
+    {
+      "id": "conclusion",
+      "label": "Conclusion"
+    },
+    {
+      "id": "faq",
+      "label": "FAQs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": null,
+      "blocks": [
+        {
+          "type": "p",
+          "html": "<strong>A good OTP message sample in India is short, names your brand, carries the code in a numeric variable, states how long it lasts and says not to share it.</strong> It is registered as a DLT template under the transactional category, and every message you send must match it. This guide gives eight OTP message sample templates to adapt, explains the variable tags that matter, and covers autofill formats and the reasons templates fail."
+        },
+        {
+          "type": "p",
+          "html": "Ojiva AI is a Bengaluru (Bangalore) based CPaaS company and Meta Business Partner. The samples are illustrations, not pre-approved text, so register your own wording and confirm the rules on your DLT portal. For the full picture, see our guides to <a href=\"/blogs/otp-sms-service-india/\">OTP SMS service in India</a> and <a href=\"/blogs/dlt-approved-sms-template-examples-india/\">DLT-approved SMS templates</a>. To send OTPs through a compliant route, explore <a href=\"/sms/\">Bulk SMS</a> or <a href=\"/book-demo/\">book a free demo</a>."
+        },
+        {
+          "type": "image",
+          "src": "/image/dec16(1).webp",
+          "alt": "OTP SMS message sample with DLT numeric variable tags for a login code in India"
+        }
+      ]
+    },
+    {
+      "id": "short-answer",
+      "heading": "OTP Message Sample Basics: The Short Answer",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Every OTP template, whatever the use case, follows the same pattern."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-123",
+              "title": "The code, in a numeric variable:",
+              "desc": "use {#numeric#} for the code so it carries digits only."
+            },
+            {
+              "icon": "bi-patch-check-fill",
+              "title": "Your brand name:",
+              "desc": "so the user knows who is asking."
+            },
+            {
+              "icon": "bi-hourglass-split",
+              "title": "A validity period:",
+              "desc": "and make it match your real expiry."
+            },
+            {
+              "icon": "bi-shield-lock-fill",
+              "title": "A do-not-share line:",
+              "desc": "a clear reminder cuts social-engineering scams."
+            },
+            {
+              "icon": "bi-ban",
+              "title": "Nothing else:",
+              "desc": "no offers and, ideally, no links."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "Next: the rules these samples must follow, then the samples themselves."
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "heading": "The Rules an OTP Template Must Follow in India",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "TRAI's <a href=\"https://trai.gov.in/advice-to-senders\" target=\"_blank\" rel=\"noopener\">advice to senders</a> applies to OTP, transactional, service and commercial messages alike. The steps are below."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-building",
+              "title": "Register as a Principal Entity:",
+              "desc": "your business identity on the operator's DLT platform."
+            },
+            {
+              "icon": "bi-person-badge-fill",
+              "title": "Get a header:",
+              "desc": "the sender name users see. TRAI describes it as an alphanumeric string of up to 11 characters."
+            },
+            {
+              "icon": "bi-file-earmark-text-fill",
+              "title": "Register the content template:",
+              "desc": "the fixed and variable parts of the message."
+            },
+            {
+              "icon": "bi-send-check-fill",
+              "title": "Send the identifiers:",
+              "desc": "the PE ID, header and content template ID go with every message you submit for delivery."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "An OTP counts as transactional. Airtel's published <a href=\"https://www.airtel.in/business/commercial-communication/assets/documents/Help_Modules/FAQs%20-%20Enterprise%20Telemarketers%20who%20want%20to%20send%20commercial%20communication-%20v3%20-%2017-09-2020.pdf\" target=\"_blank\" rel=\"noopener\">FAQ</a> describes transactional SMS as communication triggered by a transaction the user started, with a banking OTP as its example. A provider's TCCCPR summary, the <a href=\"https://developer.exotel.com/docs/faqs/tcccpr-2018\" target=\"_blank\" rel=\"noopener\">Exotel FAQ</a>, states that every SMS must match a pre-registered template and that a mismatched message is blocked."
+        }
+      ]
+    },
+    {
+      "id": "samples",
+      "heading": "8 OTP Message Sample Templates to Adapt",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Replace [Brand] with the name on your registered header. Each sample uses {#numeric#} for the code. Register your own wording, because the operator approves exact text."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-box-arrow-in-right",
+              "title": "1. Login:",
+              "desc": "\"Your [Brand] login code is {#numeric#}. Valid for {#numeric#} minutes. Do not share this code with anyone, including [Brand] staff.\""
+            },
+            {
+              "icon": "bi-person-plus-fill",
+              "title": "2. Sign-up or number check:",
+              "desc": "\"Welcome to [Brand]. Use {#numeric#} to verify your mobile number. This code expires in {#numeric#} minutes.\""
+            },
+            {
+              "icon": "bi-key-fill",
+              "title": "3. Password reset:",
+              "desc": "\"{#numeric#} is the code to reset your [Brand] password. If you did not ask for this, ignore this message.\""
+            },
+            {
+              "icon": "bi-credit-card-fill",
+              "title": "4. Payment:",
+              "desc": "\"Use {#numeric#} to authorise your payment of Rs.{#numeric#} on [Brand]. Do not share this code. Valid for {#numeric#} minutes.\""
+            },
+            {
+              "icon": "bi-truck",
+              "title": "5. Delivery handover:",
+              "desc": "\"Your [Brand] delivery code is {#numeric#}. Share it with the delivery partner only when you receive order {#alphanumeric#}.\""
+            },
+            {
+              "icon": "bi-calendar-check-fill",
+              "title": "6. Appointment or booking:",
+              "desc": "\"{#numeric#} is your verification code to confirm your booking with [Brand]. Valid for {#numeric#} minutes.\""
+            },
+            {
+              "icon": "bi-person-lines-fill",
+              "title": "7. Account change:",
+              "desc": "\"{#numeric#} is the code to confirm a change to your [Brand] account. If this was not you, call {#cbn#}.\""
+            },
+            {
+              "icon": "bi-fingerprint",
+              "title": "8. Sensitive action:",
+              "desc": "\"{#numeric#} is your [Brand] code to approve this request. Never share it. [Brand] will not ask for it by phone.\""
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "Two notes on these. In sample 4, a numeric variable accepts digits only, so an amount written with a decimal point or a comma may fail validation. Check how your portal treats amounts, or send whole numbers. In sample 7, the callback number must be one you registered for the {#cbn#} tag."
+        },
+        {
+          "type": "image",
+          "src": "/image/dec16(2).webp",
+          "alt": "Eight OTP SMS message sample templates for login, payment, delivery and account change on a DLT portal"
+        }
+      ]
+    },
+    {
+      "id": "tags",
+      "heading": "Variable Tags: Why the OTP Goes in a Numeric Field",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "A TRAI <a href=\"https://trai.gov.in/sites/default/files/2025-11/Directions_18112025_0.PDF\" target=\"_blank\" rel=\"noopener\">direction of 18 November 2025</a> requires every variable in an SMS content template to be pre-tagged with its content type and validated. The annexure lists six tags: numeric, alphanumeric, URL, app-download URL, callback number and email. The scan of the PDF is hard to read in places, so copy the exact tag names from your own portal."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-123",
+              "title": "Numeric:",
+              "desc": "digits only. Use it for the OTP, the validity period and amounts."
+            },
+            {
+              "icon": "bi-alphabet",
+              "title": "Alphanumeric:",
+              "desc": "letters and numbers for IDs, up to 40 characters during scrubbing, according to the annexure."
+            },
+            {
+              "icon": "bi-link-45deg",
+              "title": "URL and app link:",
+              "desc": "must match a link you registered."
+            },
+            {
+              "icon": "bi-telephone-fill",
+              "title": "Callback number:",
+              "desc": "must match a number you registered."
+            },
+            {
+              "icon": "bi-envelope-fill",
+              "title": "Email:",
+              "desc": "must be a valid address."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "The direction does not mention OTPs or give them a separate category, so OTPs follow the same rules. A <a href=\"https://www.fyno.io/blog/trai-sms-variable-pre-tagging-dlt-compliance\" target=\"_blank\" rel=\"noopener\">provider guide</a> warns that if your template uses a numeric tag but your app sends an alphanumeric code, validation fails and the message is rejected. Match the tag to the code your system really generates."
+        },
+        {
+          "type": "p",
+          "html": "The direction says new templates are registered only after tag compliance is checked, and that for existing templates messages failing validation are first delivered and logged, then rejected. The start date for that second phase is not fixed in the text, so confirm the current position with your provider."
+        }
+      ]
+    },
+    {
+      "id": "autofill",
+      "heading": "Formats for Android and Web Autofill",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "If your app or website fills the code automatically, the message must follow the platform's format. Google publishes both."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-android2",
+              "title": "Android SMS Retriever:",
+              "desc": "Google's <a href=\"https://developers.google.com/identity/sms-retriever/verify\" target=\"_blank\" rel=\"noopener\">documentation</a> says the message must be no longer than 140 bytes, contain a one-time code, and include an 11-character hash string that identifies your app. It says not to compute that hash dynamically on the client."
+            },
+            {
+              "icon": "bi-browser-chrome",
+              "title": "WebOTP in Chrome:",
+              "desc": "per <a href=\"https://developer.chrome.com/docs/identity/web-apis/web-otp\" target=\"_blank\" rel=\"noopener\">Chrome's guide</a>, the last line must be the domain and code in the form \"@yourdomain.com #123456\" with a single space. The message must also start with human-readable text, including a 4 to 10 character code with at least one digit."
+            },
+            {
+              "icon": "bi-apple",
+              "title": "Safari:",
+              "desc": "Chrome's guide says Safari does not support the WebOTP script API, but an input marked autocomplete=\"one-time-code\" can suggest the code from a correctly formatted SMS."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "An example layout for web autofill, with a placeholder domain: \"[Brand] code: {#numeric#}. Valid for {#numeric#} minutes.\" on the first line, and \"@yourdomain.com #{#numeric#}\" on the last. Ask your provider how the domain line and the app hash should be registered, because they must match your approved template and the domain line may be read as a link."
+        }
+      ]
+    },
+    {
+      "id": "writing-rules",
+      "heading": "Do and Don't When You Write an OTP Template",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "These habits keep templates approved and users safe."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-check-circle-fill",
+              "title": "Do put the brand name in:",
+              "desc": "users recognise the sender, and it supports trust."
+            },
+            {
+              "icon": "bi-check-circle-fill",
+              "title": "Do keep one job per template:",
+              "desc": "separate templates for login, payment and delivery make rejections easier to trace."
+            },
+            {
+              "icon": "bi-check-circle-fill",
+              "title": "Do state the real expiry:",
+              "desc": "the message and your system should agree."
+            },
+            {
+              "icon": "bi-check-circle-fill",
+              "title": "Do keep it to one SMS part:",
+              "desc": "long or non-English text can split into several parts, so test the length."
+            },
+            {
+              "icon": "bi-x-circle-fill",
+              "title": "Don't add offers:",
+              "desc": "marketing text in a transactional template is a common reason for rejection."
+            },
+            {
+              "icon": "bi-x-circle-fill",
+              "title": "Don't add links without need:",
+              "desc": "a link must be registered, and it distracts from the code."
+            },
+            {
+              "icon": "bi-x-circle-fill",
+              "title": "Don't ask users to reply or call with the code:",
+              "desc": "the code is for your form, not for a person."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rejections",
+      "heading": "Why OTP Templates Get Rejected or Messages Fail",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "An approved template does not guarantee delivery. These are the usual causes, with the fix for each."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-tags-fill",
+              "title": "Wrong category:",
+              "desc": "register OTP text as transactional, and keep promotions out."
+            },
+            {
+              "icon": "bi-diagram-3-fill",
+              "title": "Tag does not match the data:",
+              "desc": "an alphanumeric code in a numeric field fails validation. Match the tag to your real code."
+            },
+            {
+              "icon": "bi-arrow-left-right",
+              "title": "Sent text differs from approved text:",
+              "desc": "even a small change can mean the message is blocked, so send exactly what you registered."
+            },
+            {
+              "icon": "bi-link-45deg",
+              "title": "Unregistered link:",
+              "desc": "TRAI's <a href=\"https://trai.gov.in/sites/default/files/PR_No.80of2024.pdf\" target=\"_blank\" rel=\"noopener\">October 2024 order</a> allows only whitelisted links in SMS, so remove the link or register it."
+            },
+            {
+              "icon": "bi-person-badge",
+              "title": "Header not linked to the template:",
+              "desc": "check the header and template ID pairing on your portal and in your API call."
+            },
+            {
+              "icon": "bi-shield-exclamation",
+              "title": "Misuse flags:",
+              "desc": "TRAI's 2026 <a href=\"https://www.trai.gov.in/sites/default/files/2026-09/PR_No119of2026.pdf\" target=\"_blank\" rel=\"noopener\">amendment press release</a> describes suspension of a misused header or template within six hours. Confirm the effective date, and keep OTP templates clean."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "checklist",
+      "heading": "Before You Go Live: A Short Checklist",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Run through these steps for every OTP template."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-1-square-fill",
+              "title": "Confirm your entity and header are active:",
+              "desc": "and linked to the template."
+            },
+            {
+              "icon": "bi-2-square-fill",
+              "title": "Pick the transactional category:",
+              "desc": "and keep the text to the OTP job."
+            },
+            {
+              "icon": "bi-3-square-fill",
+              "title": "Tag each variable correctly:",
+              "desc": "numeric for the code, alphanumeric for IDs."
+            },
+            {
+              "icon": "bi-4-square-fill",
+              "title": "Send a real test:",
+              "desc": "check that the delivered text matches the approved text exactly."
+            },
+            {
+              "icon": "bi-5-square-fill",
+              "title": "Test autofill on real devices:",
+              "desc": "Android and your web flow."
+            },
+            {
+              "icon": "bi-6-square-fill",
+              "title": "Watch failures after launch:",
+              "desc": "review delivery reports and fix mismatches fast."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "why-ojiva",
+      "heading": "Where Ojiva AI Fits",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Ojiva AI offers OTP SMS alongside WhatsApp, RCS and AI voice on one platform, so you can add a fallback channel without a second vendor."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-chat-text-fill",
+              "title": "Bulk SMS and OTP:",
+              "desc": "transactional routes with delivery reports. See <a href=\"/sms/\">Bulk SMS</a>."
+            },
+            {
+              "icon": "bi-whatsapp",
+              "title": "WhatsApp fallback:",
+              "desc": "send the code on WhatsApp if the SMS does not arrive. See <a href=\"/whatsapp/\">WhatsApp Business API</a>."
+            },
+            {
+              "icon": "bi-clipboard-check-fill",
+              "title": "Template support:",
+              "desc": "help checking your template text and tags before you register."
+            },
+            {
+              "icon": "bi-graph-up",
+              "title": "Reports with reasons:",
+              "desc": "live reports that explain failures so you can tell which are yours to fix."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/image/dec16(3).webp",
+          "alt": "Ojiva AI OTP SMS with WhatsApp fallback and delivery reports for Indian businesses"
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "heading": "Conclusion: Keep the Template Simple and Exact",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "A strong OTP message sample is short, carries the code in a numeric variable, names your brand and says not to share it. Register it under the transactional category, match the tags to your real data, send exactly the approved text, and test autofill on real devices. Rules change, so confirm details on your DLT portal."
+        },
+        {
+          "type": "p",
+          "html": "To send OTPs through a compliant route, explore our <a href=\"/sms/\">Bulk SMS</a> service or <a href=\"/book-demo/\">book a free demo</a> and we will review your template with you. Keep every code clear and every message exact, and your users get in faster. Conversations that convert begin with a code that arrives and works."
+        }
+      ]
+    },
+    {
+      "id": "author",
+      "heading": null,
+      "blocks": []
+    },
+    {
+      "id": "related-blogs",
+      "heading": "",
+      "blocks": [
+        {
+          "type": "related",
+          "items": [
+            {
+              "title": "OTP SMS Service in India: DLT Templates, Delivery Speed and How to Choose",
+              "href": "/blogs/otp-sms-service-india/"
+            },
+            {
+              "title": "How to Write a DLT-Approved SMS Template: Examples for OTP, Orders and Offers",
+              "href": "/blogs/dlt-approved-sms-template-examples-india/"
+            },
+            {
+              "title": "WhatsApp OTP vs SMS OTP in India",
+              "href": "/blogs/whatsapp-otp-vs-sms-otp-india/"
+            },
+            {
+              "title": "DLT Registration for Bulk SMS in India",
+              "href": "/blogs/dlt-registration-bulk-sms-india/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "heading": "Frequently Asked Questions",
+      "blocks": [
+        {
+          "type": "accordion",
+          "items": [
+            {
+              "q": "What is a good OTP SMS sample for India?",
+              "a": "<p>A good sample is short, names your brand, puts the code in a numeric variable, states how long it is valid and says not to share it. For example: \"Your [Brand] login code is {#numeric#}. Valid for {#numeric#} minutes. Do not share this code with anyone.\" Register your own wording on your DLT portal, because the operator approves the exact text.</p>"
+            },
+            {
+              "q": "Does an OTP SMS need a DLT template in India?",
+              "a": "<p>Yes. TRAI's advice to senders lists the steps that apply to OTP, transactional, service and commercial messages: register as a Principal Entity, get a header, register a content template, and send the PE ID, header and content ID with each message. A message that does not match its registered template can be blocked.</p>"
+            },
+            {
+              "q": "Which variable tag should I use for an OTP?",
+              "a": "<p>The numeric tag, written <strong>{#numeric#}</strong> on most portals. A TRAI direction of 18 November 2025 requires every variable to be pre-tagged, and a numeric variable accepts digits only. If your app sends an alphanumeric code through a numeric tag, a provider guide warns the message will fail validation. Confirm the exact tag spelling on your own portal.</p>"
+            },
+            {
+              "q": "Can I put a link in an OTP SMS?",
+              "a": "<p>Avoid it. An OTP does one job, and a link adds a second. If you must include one, TRAI's direction says a URL variable is validated against a registered link, and TRAI's October 2024 order requires only whitelisted links to be sent in SMS. An unregistered link can stop delivery.</p>"
+            },
+            {
+              "q": "Does the OTP message need my brand name?",
+              "a": "<p>We recommend it. Users should recognise who is asking for the code, and it makes phishing harder. We did not find a TRAI page that makes it a stated rule for every OTP, so check your operator's template guidelines when you register.</p>"
+            },
+            {
+              "q": "How do I format an OTP SMS for Android autofill?",
+              "a": "<p>Google says an SMS Retriever message must be no longer than 140 bytes, contain a one-time code, and include an 11-character hash string that identifies your app. Ask your developers for the hash and your provider how to register it. Google also says not to compute the hash dynamically on the client.</p>"
+            },
+            {
+              "q": "How long should an OTP stay valid?",
+              "a": "<p>Set it from your own security policy and risk, and state the same period in the message. The text must match what your system actually does. We do not prescribe a number here, and we have not found an official one for all use cases.</p>"
+            },
+            {
+              "q": "Why was my OTP template rejected, or my message not delivered?",
+              "a": "<p>Common causes are the wrong category, marketing text inside an OTP template, a missing or unclear brand name, a variable tag that does not match the data, an unregistered link, a header that is not linked to the template, and a sent message that differs from the approved text. The rejection section of this guide lists the fixes.</p>"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -77,6 +77,7 @@ import blog_whatsapp_green_tick_verification_india from "../../../../public/data
 import blog_best_whatsapp_api_platform_for_startups_india from "../../../../public/data/blogs/2026/12/Dec09.json";
 import blog_bulk_sms_service_for_banks_financial_services_india from "../../../../public/data/blogs/2026/12/Dec11.json";
 import blog_whatsapp_chatbot_vs_meta_business_ai_india from "../../../../public/data/blogs/2026/12/Dec14.json";
+import blog_otp_sms_message_samples_india from "../../../../public/data/blogs/2026/12/Dec16.json";
 
 
 const BlogJson = {
@@ -176,6 +177,7 @@ const BlogJson = {
   "best-whatsapp-api-platform-for-startups-india": blog_best_whatsapp_api_platform_for_startups_india,
   "bulk-sms-service-for-banks-financial-services-india": blog_bulk_sms_service_for_banks_financial_services_india,
   "whatsapp-chatbot-vs-meta-business-ai-india": blog_whatsapp_chatbot_vs_meta_business_ai_india,
+  "otp-sms-message-samples-india": blog_otp_sms_message_samples_india,
 };
 
 // ── Date formatter ───────────────────────────────────────
