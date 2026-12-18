@@ -1,0 +1,625 @@
+{
+  "slug": "rcs-messaging-for-healthcare-india",
+  "toc": [
+    {
+      "id": "introduction",
+      "label": "Introduction"
+    },
+    {
+      "id": "short-answer",
+      "label": "The Short Answer"
+    },
+    {
+      "id": "use-cases",
+      "label": "Use Cases"
+    },
+    {
+      "id": "phi",
+      "label": "Keep Health Data Out"
+    },
+    {
+      "id": "india-rules",
+      "label": "Indian Rules"
+    },
+    {
+      "id": "consent",
+      "label": "Consent and DPDP"
+    },
+    {
+      "id": "samples",
+      "label": "Message Structures"
+    },
+    {
+      "id": "channels",
+      "label": "Reaching Every Patient"
+    },
+    {
+      "id": "integration",
+      "label": "Integrations"
+    },
+    {
+      "id": "measure",
+      "label": "What to Measure"
+    },
+    {
+      "id": "mistakes",
+      "label": "Mistakes to Avoid"
+    },
+    {
+      "id": "why-ojiva",
+      "label": "Where Ojiva AI Fits"
+    },
+    {
+      "id": "conclusion",
+      "label": "Conclusion"
+    },
+    {
+      "id": "faq",
+      "label": "FAQs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": null,
+      "blocks": [
+        {
+          "type": "p",
+          "html": "<strong>RCS messaging for healthcare lets a hospital or clinic send branded, interactive messages, such as appointment reminders with buttons, through the phone's default messaging app.</strong> Patients tap to confirm, reschedule or open a secure portal without installing anything. The catch is that health information must stay out of the message, and India adds its own consent and template rules."
+        },
+        {
+          "type": "p",
+          "html": "This guide explains how Indian hospitals and clinics can use RCS messaging for healthcare, what Google's policy allows, what TRAI and the DPDP Rules mean for you, and message structures you can adapt. Ojiva AI is a Bengaluru (Bangalore) based CPaaS company and Meta Business Partner, and we also cover the <a href=\"/blogs/whatsapp-business-api-for-healthcare/\">WhatsApp Business API for healthcare</a>. To see our <a href=\"/solutions/healthcare/\">healthcare solutions</a> or set up <a href=\"/rcs/\">RCS</a>, <a href=\"/book-demo/\">book a free demo</a>."
+        },
+        {
+          "type": "image",
+          "src": "/image/dec18(1).webp",
+          "alt": "RCS messaging for healthcare in India showing an appointment reminder with confirm and reschedule buttons"
+        }
+      ]
+    },
+    {
+      "id": "short-answer",
+      "heading": "RCS Messaging for Healthcare: The Short Answer",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "In one view:"
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-calendar-check-fill",
+              "title": "Best for:",
+              "desc": "appointment reminders, confirmations, follow-ups, feedback and portal links."
+            },
+            {
+              "icon": "bi-hand-index-thumb-fill",
+              "title": "What patients get:",
+              "desc": "branded messages with buttons and suggested replies in the default messaging app."
+            },
+            {
+              "icon": "bi-shield-exclamation",
+              "title": "The key rule:",
+              "desc": "no protected health information in the message. Send an alert and a link to a secure page."
+            },
+            {
+              "icon": "bi-file-earmark-check-fill",
+              "title": "India rules:",
+              "desc": "registered templates, a verified agent, recorded consent and a DPDP-ready notice."
+            },
+            {
+              "icon": "bi-arrow-repeat",
+              "title": "Plan a fallback:",
+              "desc": "not every phone or network supports RCS, so keep SMS or WhatsApp as a second path."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "use-cases",
+      "heading": "What Hospitals and Clinics Use RCS For",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "These are routine, low-risk messages where a button or card saves a phone call. Each one works without clinical details."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-bell-fill",
+              "title": "Appointment reminders:",
+              "desc": "date, time, clinic and two buttons, Confirm and Reschedule."
+            },
+            {
+              "icon": "bi-check2-circle",
+              "title": "Booking confirmations:",
+              "desc": "a card with the doctor's name, department, location and a map or call button."
+            },
+            {
+              "icon": "bi-file-earmark-lock-fill",
+              "title": "Report ready alerts:",
+              "desc": "\"Your report is ready. Log in to view it.\" with a link to a login-protected portal."
+            },
+            {
+              "icon": "bi-chat-heart-fill",
+              "title": "Post-visit feedback:",
+              "desc": "a short question with quick-reply buttons."
+            },
+            {
+              "icon": "bi-receipt",
+              "title": "Bill and payment notices:",
+              "desc": "an alert with a link to the payment or invoice page."
+            },
+            {
+              "icon": "bi-megaphone-fill",
+              "title": "Health camp invitations:",
+              "desc": "promotional, so they need separate consent and the right category."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "RCS supports more than text. Infobip's <a href=\"https://www.infobip.com/docs/rcs/rcs-message-types-and-templates/rcs-message-templates\" target=\"_blank\" rel=\"noopener\">template documentation</a> lists text, text with a PDF attachment, rich card and carousel formats, and says an image in a card can be up to 1 MB with a 4:3 aspect ratio. Check your provider's current limits."
+        }
+      ]
+    },
+    {
+      "id": "phi",
+      "heading": "The Rule That Matters Most: Keep Health Information Out",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Google's <a href=\"https://developers.google.com/business-communications/rcs-business-messaging/terms-and-policies/data-security\" target=\"_blank\" rel=\"noopener\">RCS Business Messaging data security page</a> is direct. It says RBM is not HIPAA compliant, and that healthcare use cases are supported only if protected health information is excluded. It names appointment reminders and a link to log in to a secure patient portal as examples. Messages that contain protected health information are prohibited."
+        },
+        {
+          "type": "p",
+          "html": "Two more facts from that page explain why. Business messages are not end-to-end encrypted, so no lock icon appears. And messages and agent metadata are stored on the patient's device until they are deleted. A lock-screen preview or a shared phone could expose what you send."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-x-octagon-fill",
+              "title": "Leave out:",
+              "desc": "diagnoses, test results, prescriptions, conditions and treatment details, in text and in variables."
+            },
+            {
+              "icon": "bi-link-45deg",
+              "title": "Use a secure portal:",
+              "desc": "send a short alert and a link to a login-protected page."
+            },
+            {
+              "icon": "bi-person-dash-fill",
+              "title": "Minimise personal data:",
+              "desc": "the date, time and clinic are usually enough."
+            },
+            {
+              "icon": "bi-eye-slash-fill",
+              "title": "Think about the lock screen:",
+              "desc": "write messages that reveal little if someone else reads them."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "HIPAA is a US law. We cite it only because Google's page does. For your own legal obligations in India, this is guidance and not legal advice, so check with a qualified professional."
+        }
+      ]
+    },
+    {
+      "id": "india-rules",
+      "heading": "The Indian Rules RCS Healthcare Messages Follow",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "RCS in India sits inside the same rule set as other commercial messages, plus Google's platform rules."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-tags-fill",
+              "title": "TRAI categories:",
+              "desc": "TRAI's <a href=\"https://trai.gov.in/preference-registration\" target=\"_blank\" rel=\"noopener\">preference registration page</a> lists health as one of its commercial communication categories. A patient can choose which categories to receive, so promotional health messages can be blocked while routine service messages may still reach them. Confirm how your template category is treated."
+            },
+            {
+              "icon": "bi-file-earmark-text-fill",
+              "title": "Registered templates:",
+              "desc": "Infobip's documentation says RCS messages to India must use registered templates, each with a template ID, and that registration and approval are handled by the RCS provider for the region. Your messaging provider handles the filing."
+            },
+            {
+              "icon": "bi-patch-check-fill",
+              "title": "A verified agent:",
+              "desc": "your hospital sends from a branded, verified RCS agent. See our guide to a <a href=\"/blogs/verified-google-rcs-business-agent-india/\">verified Google RCS Business agent in India</a>."
+            },
+            {
+              "icon": "bi-hospital-fill",
+              "title": "Google's content policy:",
+              "desc": "the <a href=\"https://developers.google.com/business-communications/rcs-business-messaging/terms-and-policies/aup\" target=\"_blank\" rel=\"noopener\">acceptable use policy</a> lists healthcare-related products and services as restricted content. It may be promoted on a limited basis and cannot be the only thing an agent promotes. Misleading health content is prohibited."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "These rules change, and some details depend on your provider and operator. Treat this as a map and confirm each point before you launch."
+        }
+      ]
+    },
+    {
+      "id": "consent",
+      "heading": "Consent, Opt-Out and the DPDP Rules",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Patient consent has two layers: the messaging rules and India's data protection law."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-clipboard-check-fill",
+              "title": "Ask before you message:",
+              "desc": "collect consent at registration, booking or the front desk, outside the RCS message."
+            },
+            {
+              "icon": "bi-card-checklist",
+              "title": "Say what they will get:",
+              "desc": "name your hospital and the message types, such as reminders and bill alerts."
+            },
+            {
+              "icon": "bi-database-fill-check",
+              "title": "Keep a record:",
+              "desc": "Google's policy asks for consent that is informed, specific, revocable and recorded in an auditable way."
+            },
+            {
+              "icon": "bi-door-closed-fill",
+              "title": "Honour opt-outs fast:",
+              "desc": "Google says agents must honour a STOP request and process it promptly."
+            },
+            {
+              "icon": "bi-megaphone",
+              "title": "Separate marketing consent:",
+              "desc": "ask on its own before sending health camp or offer messages."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "On the data law, the PIB's <a href=\"https://pib.gov.in/PressReleasePage.aspx?PRID=2190655\" target=\"_blank\" rel=\"noopener\">backgrounder on the DPDP Rules, 2025</a> says every Data Fiduciary must give a separate consent notice that is clear and explains the specific purpose, and that individuals can withdraw consent at any time. It describes an eighteen-month phased compliance period and does not set out dates for each provision, so confirm the timetable with your adviser. Hospitals handle sensitive information, so treat patient details with care from the start."
+        }
+      ]
+    },
+    {
+      "id": "samples",
+      "heading": "Patient Message Structures You Can Adapt",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Replace [Hospital] with your registered brand name. These are structures, not pre-approved text, and your provider registers the final wording as a template."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-calendar2-check",
+              "title": "Appointment reminder:",
+              "desc": "\"Hello {name}, a reminder of your appointment at [Hospital] on {date} at {time}.\" Buttons: Confirm, Reschedule, Call us."
+            },
+            {
+              "icon": "bi-check-circle",
+              "title": "Confirmation card:",
+              "desc": "Title: your doctor's name and department. Text: date, time and clinic. Buttons: View map, Call us."
+            },
+            {
+              "icon": "bi-file-earmark-lock2",
+              "title": "Report ready:",
+              "desc": "\"Your report from [Hospital] is ready. Log in to the patient portal to view it.\" Button: Open portal."
+            },
+            {
+              "icon": "bi-star-fill",
+              "title": "Feedback request:",
+              "desc": "\"How was your visit to [Hospital]?\" Quick replies: Good, Okay, Needs improvement."
+            },
+            {
+              "icon": "bi-calendar-event-fill",
+              "title": "Health camp invitation:",
+              "desc": "sent only to patients who agreed to updates. Include your name, the camp date and place, and a way to stop messages."
+            },
+            {
+              "icon": "bi-key-fill",
+              "title": "Portal login:",
+              "desc": "send the OTP by SMS. See our <a href=\"/blogs/otp-sms-service-india/\">OTP SMS service in India</a> guide."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/image/dec18(2).webp",
+          "alt": "Patient message structures for RCS in healthcare: reminder, report alert, feedback and health camp invitation"
+        }
+      ]
+    },
+    {
+      "id": "channels",
+      "heading": "RCS, WhatsApp, SMS and Voice: Reaching Every Patient",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Not every patient will see an RCS message. It needs an RCS-capable phone and network, and support varies by operator and device. Plan for that from day one."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-chat-square-text-fill",
+              "title": "RCS:",
+              "desc": "rich, branded and interactive for patients whose phones support it."
+            },
+            {
+              "icon": "bi-whatsapp",
+              "title": "WhatsApp:",
+              "desc": "widely used, with its own rules on health information. See our <a href=\"/blogs/whatsapp-business-api-for-healthcare/\">WhatsApp healthcare guide</a>."
+            },
+            {
+              "icon": "bi-envelope-paper-fill",
+              "title": "SMS:",
+              "desc": "reaches any phone with network coverage and needs a registered entity, header and template."
+            },
+            {
+              "icon": "bi-telephone-fill",
+              "title": "Voice:",
+              "desc": "a spoken reminder helps patients who do not read messages."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "Ask your provider whether RCS falls back to SMS automatically and which template that fallback needs. Record each patient's preferred channel at registration, and respect it."
+        }
+      ]
+    },
+    {
+      "id": "integration",
+      "heading": "Connect RCS to Your Booking and Hospital Systems",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "RCS saves the most time when it is connected to the system that holds appointments."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-lightning-charge-fill",
+              "title": "Trigger from events:",
+              "desc": "send a reminder when an appointment is booked or a day before it."
+            },
+            {
+              "icon": "bi-arrow-left-right",
+              "title": "Write replies back:",
+              "desc": "a Confirm or Reschedule tap should update the booking, not wait for a person."
+            },
+            {
+              "icon": "bi-people-fill",
+              "title": "Hand over to the front desk:",
+              "desc": "route free-text replies and unclear cases to staff."
+            },
+            {
+              "icon": "bi-journal-text",
+              "title": "Log everything:",
+              "desc": "keep delivery, reply and opt-out records for audit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "measure",
+      "heading": "What to Measure: Record a Baseline First",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "We do not quote results for hospitals, because they depend on your patients and processes. Record your own numbers before you switch, then compare."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-graph-down",
+              "title": "No-shows:",
+              "desc": "how many booked patients miss appointments today."
+            },
+            {
+              "icon": "bi-telephone-inbound-fill",
+              "title": "Calls to the front desk:",
+              "desc": "how many are about confirming or rescheduling."
+            },
+            {
+              "icon": "bi-reply-fill",
+              "title": "Confirmation replies:",
+              "desc": "how many patients tap Confirm or Reschedule."
+            },
+            {
+              "icon": "bi-send-x-fill",
+              "title": "Failed deliveries:",
+              "desc": "how many patients you could not reach by RCS."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mistakes",
+      "heading": "Common Mistakes to Avoid",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "These cause most of the trouble."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-x-circle-fill",
+              "title": "Putting results in the message:",
+              "desc": "send an alert and a link instead."
+            },
+            {
+              "icon": "bi-x-circle-fill",
+              "title": "Mixing promotion into reminders:",
+              "desc": "keep service and marketing messages separate, with separate consent."
+            },
+            {
+              "icon": "bi-x-circle-fill",
+              "title": "No fallback:",
+              "desc": "patients without RCS miss appointments."
+            },
+            {
+              "icon": "bi-x-circle-fill",
+              "title": "Ignoring opt-outs:",
+              "desc": "honour STOP across every list."
+            },
+            {
+              "icon": "bi-x-circle-fill",
+              "title": "Skipping the privacy notice:",
+              "desc": "tell patients what you collect and why."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "why-ojiva",
+      "heading": "How Ojiva AI Helps Healthcare Providers",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Ojiva AI is a Bengaluru (Bangalore) based CPaaS company and Meta Business Partner offering RCS, WhatsApp, Bulk SMS, AI voice and OTP on one platform. Our <a href=\"/solutions/healthcare/\">healthcare solutions</a> help hospitals and clinics keep patients informed without adding work for the front desk."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-chat-square-text-fill",
+              "title": "RCS agent and templates:",
+              "desc": "help with a verified <a href=\"/rcs/\">RCS</a> agent and template registration."
+            },
+            {
+              "icon": "bi-layers-fill",
+              "title": "One platform, several channels:",
+              "desc": "RCS, WhatsApp, SMS and voice, so a patient who cannot get one gets another."
+            },
+            {
+              "icon": "bi-plug-fill",
+              "title": "Integrations:",
+              "desc": "triggers from your booking system and replies written back."
+            },
+            {
+              "icon": "bi-graph-up",
+              "title": "Reports with reasons:",
+              "desc": "live reports that explain failures so you can tell which are yours to fix."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/image/dec18(3).webp",
+          "alt": "Ojiva AI RCS, WhatsApp and SMS for patient communication in Indian hospitals and clinics"
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "heading": "Conclusion: Automate the Admin, Protect the Patient",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "RCS messaging for healthcare works best for routine messages: reminders, confirmations, portal alerts and feedback. Keep health information out of every message, collect and record consent, register your templates and plan a fallback. Rules and operator support change, so confirm the details before you launch."
+        },
+        {
+          "type": "p",
+          "html": "To plan RCS for your hospital or clinic, <a href=\"/book-demo/\">book a free demo</a> with Ojiva AI, or explore our <a href=\"/rcs/\">RCS</a> and <a href=\"/sms/\">Bulk SMS</a> services. Send less detail, send it at the right time, and every patient gets a clearer message. Conversations that convert start with care."
+        }
+      ]
+    },
+    {
+      "id": "author",
+      "heading": null,
+      "blocks": []
+    },
+    {
+      "id": "related-blogs",
+      "heading": "",
+      "blocks": [
+        {
+          "type": "related",
+          "items": [
+            {
+              "title": "WhatsApp Business API for Healthcare",
+              "href": "/blogs/whatsapp-business-api-for-healthcare/"
+            },
+            {
+              "title": "How to Get a Verified Google RCS Business Agent in India",
+              "href": "/blogs/verified-google-rcs-business-agent-india/"
+            },
+            {
+              "title": "How to Run an RCS Campaign in India",
+              "href": "/blogs/how-to-run-an-rcs-campaign-india/"
+            },
+            {
+              "title": "OTP SMS Service in India: DLT Templates, Delivery Speed and How to Choose",
+              "href": "/blogs/otp-sms-service-india/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "heading": "Frequently Asked Questions",
+      "blocks": [
+        {
+          "type": "accordion",
+          "items": [
+            {
+              "q": "How can hospitals use RCS messaging in India?",
+              "a": "<p>Hospitals and clinics use RCS for appointment reminders with confirm and reschedule buttons, short alerts that a report is ready with a link to a secure portal, doctor and department cards, feedback requests after a visit and, with separate consent, health camp invitations. Keep clinical details out of the message itself.</p>"
+            },
+            {
+              "q": "Can I send patient reports or test results on RCS?",
+              "a": "<p>No. Google's RCS Business Messaging data security page says RBM is not HIPAA compliant and that messages containing protected health information are prohibited. It supports healthcare use cases that exclude such information, such as appointment reminders and a link to log in to a secure patient portal. Send a short alert and link instead.</p>"
+            },
+            {
+              "q": "Is RCS end-to-end encrypted?",
+              "a": "<p>Google's page says business messages are encrypted in transit and at rest on its servers but are not end-to-end encrypted, so no lock icon appears. It also says messages and agent metadata are stored on the user's device. That is another reason to keep health details out of messages.</p>"
+            },
+            {
+              "q": "Do patients need an app to receive RCS messages?",
+              "a": "<p>No separate app is needed, because RCS arrives in the phone's default messaging app. The patient does need an RCS-capable device and network, and support varies by operator and phone, so confirm coverage with your provider and keep an SMS or WhatsApp fallback.</p>"
+            },
+            {
+              "q": "What consent do patients need?",
+              "a": "<p>Collect consent at registration or booking, outside the message, and say what the patient will receive. Google's acceptable use policy asks for informed, specific, revocable consent that is recorded and auditable, and says to honour opt-outs such as STOP promptly. India's DPDP Rules also require a clear, separate consent notice that explains the purpose.</p>"
+            },
+            {
+              "q": "Can clinics send health camp offers on RCS?",
+              "a": "<p>Only with the right consent and category. A health camp invitation is promotional, so it needs separate opt-in and must follow TRAI's rules for promotional messages. Google also lists healthcare-related products and services as restricted content that may be promoted on a limited basis, so do not make promotion the only purpose of your agent.</p>"
+            },
+            {
+              "q": "RCS or WhatsApp for hospitals: which is better?",
+              "a": "<p>Neither wins for every patient. WhatsApp is widely used and our healthcare WhatsApp guide covers it. RCS suits patients whose phones and network support it, and it lives in the default messaging app. Many hospitals use both, with SMS as the fallback.</p>"
+            },
+            {
+              "q": "How do I start?",
+              "a": "<p>List the messages you send today, decide which can run without health details, collect consent, set up a verified RCS agent and register your templates through your provider. Test with real patients' devices, and measure confirmations and no-shows against a baseline you record first.</p>"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

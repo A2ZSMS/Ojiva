@@ -713,5 +713,16 @@
     "description": "OTP SMS message samples for India: login, sign-up, payment and delivery templates with DLT variable tags, autofill formats and rejection fixes.",
     "image": "/image/dec16(1).webp",
     "keywords": "OTP message sample, OTP message template, OTP sample message, OTP SMS template India, DLT OTP template, OTP SMS format, transactional OTP template, OTP text message examples, DLT template for OTP, OTP verification message, OTP SMS template examples, OTP SMS, OTP message, DLT template, transactional SMS, typed variable tags, sender ID, OTP autofill, template ID, numeric tag, login OTP"
+  },
+  {
+    "id": 73,
+    "title": "RCS Messaging for Healthcare in India",
+    "componentKey": "Dec18",
+    "slug": "rcs-messaging-for-healthcare-india",
+    "category": "RCS Messaging",
+    "date": "2026-12-18",
+    "description": "RCS messaging for healthcare in India: appointment reminders, rich cards, consent, DPDP and Google's no-health-data rule, with templates to adapt.",
+    "image": "/image/dec18(1).webp",
+    "keywords": "RCS messaging for healthcare, RCS for hospitals, RCS for clinics, RCS appointment reminders, RCS patient communication, healthcare RCS India, RCS business messaging for healthcare, patient engagement RCS, RCS healthcare use cases, RCS rich cards for hospitals, hospital RCS messaging, RCS messaging, patient communication, appointment reminders, RCS business messaging, rich cards, suggested replies, patient engagement, healthcare messaging, DPDP Act, SMS fallback"
   }
 ]
