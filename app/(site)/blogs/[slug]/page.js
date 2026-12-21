@@ -79,6 +79,7 @@ import blog_bulk_sms_service_for_banks_financial_services_india from "../../../.
 import blog_whatsapp_chatbot_vs_meta_business_ai_india from "../../../../public/data/blogs/2026/12/Dec14.json";
 import blog_otp_sms_message_samples_india from "../../../../public/data/blogs/2026/12/Dec16.json";
 import blog_rcs_messaging_for_healthcare_india from "../../../../public/data/blogs/2026/12/Dec18.json";
+import blog_rcs_messaging_provider_in_delhi from "../../../../public/data/blogs/2026/12/Dec21.json";
 
 
 const BlogJson = {
@@ -180,6 +181,7 @@ const BlogJson = {
   "whatsapp-chatbot-vs-meta-business-ai-india": blog_whatsapp_chatbot_vs_meta_business_ai_india,
   "otp-sms-message-samples-india": blog_otp_sms_message_samples_india,
   "rcs-messaging-for-healthcare-india": blog_rcs_messaging_for_healthcare_india,
+  "rcs-messaging-provider-in-delhi": blog_rcs_messaging_provider_in_delhi,
 };
 
 // ── Date formatter ───────────────────────────────────────

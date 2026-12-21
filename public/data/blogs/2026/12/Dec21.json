@@ -1,0 +1,666 @@
+{
+  "slug": "rcs-messaging-provider-in-delhi",
+  "toc": [
+    {
+      "id": "introduction",
+      "label": "Introduction"
+    },
+    {
+      "id": "short-answer",
+      "label": "The Short Answer"
+    },
+    {
+      "id": "delhi-use-cases",
+      "label": "Delhi NCR Use Cases"
+    },
+    {
+      "id": "what-provider-does",
+      "label": "What a Provider Does"
+    },
+    {
+      "id": "go-live",
+      "label": "How an Agent Goes Live"
+    },
+    {
+      "id": "google-rules",
+      "label": "Google's India Rules"
+    },
+    {
+      "id": "compliance",
+      "label": "Consent and DLT"
+    },
+    {
+      "id": "checklist",
+      "label": "Provider Checklist"
+    },
+    {
+      "id": "red-flags",
+      "label": "Red Flags"
+    },
+    {
+      "id": "samples",
+      "label": "Message Structures"
+    },
+    {
+      "id": "reach",
+      "label": "Reach and Fallback"
+    },
+    {
+      "id": "why-ojiva",
+      "label": "Where Ojiva AI Fits"
+    },
+    {
+      "id": "conclusion",
+      "label": "Conclusion"
+    },
+    {
+      "id": "faq",
+      "label": "FAQs"
+    }
+  ],
+  "sections": [
+    {
+      "id": "introduction",
+      "heading": null,
+      "blocks": [
+        {
+          "type": "p",
+          "html": "<strong>An RCS messaging provider in Delhi helps businesses across Delhi NCR launch a verified RCS agent, register message templates and send branded messages with buttons, cards and carousels in the phone's default messaging app, with SMS as a backup.</strong> The right provider gets you approved, keeps you inside the platform's limits and shows you what happened to every message."
+        },
+        {
+          "type": "p",
+          "html": "This guide explains how to choose one: what a provider actually does, how an agent goes live in India, which Google limits apply, what consent you need and what to ask before you sign. Delhi NCR here means Delhi and nearby cities such as Gurugram, Noida, Ghaziabad and Faridabad. Ojiva AI is a Bengaluru (Bangalore) based CPaaS company and Meta Business Partner. We work with Delhi NCR teams remotely, and our <a href=\"/rcs/\">RCS</a>, <a href=\"/sms/\">Bulk SMS</a> and <a href=\"/whatsapp/\">WhatsApp</a> services run on one platform. To talk it through, <a href=\"/book-demo/\">book a free demo</a>."
+        },
+        {
+          "type": "image",
+          "src": "/image/dec21(1).webp",
+          "alt": "RCS messaging provider in Delhi NCR: a verified business agent sending a message with buttons"
+        }
+      ]
+    },
+    {
+      "id": "short-answer",
+      "heading": "RCS Messaging Provider in Delhi: The Short Answer",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "In one view:"
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-geo-alt-fill",
+              "title": "Location matters little:",
+              "desc": "RCS runs over carrier networks, so judge a provider on coverage, approvals, support and reports, not on a Delhi address."
+            },
+            {
+              "icon": "bi-patch-check-fill",
+              "title": "Verification comes first:",
+              "desc": "your agent needs brand verification and launch approval before it can reach customers."
+            },
+            {
+              "icon": "bi-speedometer2",
+              "title": "Expect India's limits:",
+              "desc": "new agents start with a low reputation, and promotional traffic is capped."
+            },
+            {
+              "icon": "bi-clipboard-check-fill",
+              "title": "Consent is yours to prove:",
+              "desc": "collect it, record it and honour STOP."
+            },
+            {
+              "icon": "bi-arrow-repeat",
+              "title": "Plan a fallback:",
+              "desc": "keep SMS or WhatsApp for phones that cannot receive RCS."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "delhi-use-cases",
+      "heading": "How Delhi NCR Businesses Use RCS",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "These are common patterns, not Delhi statistics. In each, a button or card saves a call or a click."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-building-fill",
+              "title": "Real estate in Gurugram and Noida:",
+              "desc": "property cards with photos and a Book a site visit button, plus visit confirmations."
+            },
+            {
+              "icon": "bi-mortarboard-fill",
+              "title": "Coaching and education:",
+              "desc": "fee reminders, class schedules and admission follow-ups with a quick reply."
+            },
+            {
+              "icon": "bi-bag-heart-fill",
+              "title": "E-commerce and D2C:",
+              "desc": "order updates and, with consent, product carousels. See our guide to <a href=\"/blogs/rcs-messaging-for-ecommerce-d2c-india/\">RCS messaging for e-commerce</a>."
+            },
+            {
+              "icon": "bi-bank2",
+              "title": "Financial services:",
+              "desc": "onboarding steps and service updates from a verified sender. Our <a href=\"/blogs/bulk-sms-service-for-banks-financial-services-india/\">Bulk SMS for banks guide</a> covers the SMS side."
+            },
+            {
+              "icon": "bi-airplane-fill",
+              "title": "Travel and hospitality:",
+              "desc": "booking confirmations and itinerary cards for guests flying through the capital."
+            },
+            {
+              "icon": "bi-hospital-fill",
+              "title": "Clinics and hospitals:",
+              "desc": "reminders without health details. See <a href=\"/blogs/rcs-messaging-for-healthcare-india/\">RCS messaging for healthcare</a>."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-provider-does",
+      "heading": "What an RCS Provider Actually Does",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "RCS is richer than SMS. Google's <a href=\"https://developers.google.com/business-communications/rcs-business-messaging/guides/build/messages/send\" target=\"_blank\" rel=\"noopener\">send messages documentation</a> says a single request can include text, rich cards, media and PDF files, suggested replies and suggested actions. A provider turns that into something your team can use."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-person-badge-fill",
+              "title": "Sets up your agent:",
+              "desc": "name, logo, banner and use case, plus the launch request."
+            },
+            {
+              "icon": "bi-file-earmark-text-fill",
+              "title": "Registers templates:",
+              "desc": "your message formats are approved before you can send them."
+            },
+            {
+              "icon": "bi-send-fill",
+              "title": "Sends at scale:",
+              "desc": "through a dashboard or an API connected to your CRM or order system."
+            },
+            {
+              "icon": "bi-envelope-paper-fill",
+              "title": "Falls back to SMS:",
+              "desc": "so a customer without RCS still receives the message."
+            },
+            {
+              "icon": "bi-bar-chart-fill",
+              "title": "Reports on results:",
+              "desc": "delivery, replies and failures, with reasons where available."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "Providers differ in how much of this they do for you and how fast they respond. That is where to compare them."
+        }
+      ]
+    },
+    {
+      "id": "go-live",
+      "heading": "How an RCS Agent Goes Live in India",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Google's <a href=\"https://developers.google.com/business-communications/rcs-business-messaging/guides/launch\" target=\"_blank\" rel=\"noopener\">launch guide</a> sets out the path. Your provider usually runs the console, but your company has two jobs: supply an authorised contact and reply quickly."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-person-check-fill",
+              "title": "Brand verification:",
+              "desc": "per Google, an authorised brand representative confirms the agent details and your right to manage the agent. It is done once per agent, before the first launch. See <a href=\"https://developers.google.com/business-communications/rcs-business-messaging/guides/launch/brand-verification\" target=\"_blank\" rel=\"noopener\">brand verification</a>."
+            },
+            {
+              "icon": "bi-envelope-open-fill",
+              "title": "Approval emails:",
+              "desc": "for Google-managed launches, the brand contact must answer a mandatory approval email to keep the review moving."
+            },
+            {
+              "icon": "bi-diagram-3-fill",
+              "title": "Two launch types:",
+              "desc": "some carriers are managed by Google and others manage verification and approval themselves."
+            },
+            {
+              "icon": "bi-file-earmark-check-fill",
+              "title": "Direct agreements:",
+              "desc": "carrier-managed launches can require a direct agreement with the carrier before approval."
+            },
+            {
+              "icon": "bi-1-circle-fill",
+              "title": "Order matters:",
+              "desc": "Google says you must first launch on at least one carrier-managed network in a country before launching on its Google-managed carriers."
+            },
+            {
+              "icon": "bi-clock-history",
+              "title": "Timing:",
+              "desc": "Google says Google-managed launches typically take one to three business days when brand approval and assets arrive promptly. Carrier-managed timelines vary."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "Once an agent is verified and launched, Google Messages shows a verification checkmark next to its name. Our guide to the <a href=\"/blogs/rcs-verified-sender-india/\">RCS verified sender</a> explains what that mark proves. Ask any provider which carriers it has launched on and who handles each step, then check the <a href=\"https://developers.google.com/business-communications/rcs-business-messaging/guides/launch/launch-approval\" target=\"_blank\" rel=\"noopener\">launch approval page</a> for current rules."
+        }
+      ]
+    },
+    {
+      "id": "google-rules",
+      "heading": "Google's India Rules to Plan Around",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Google publishes business rules for agents in India on its <a href=\"https://developers.google.com/business-communications/rcs-business-messaging/guides/learn/agent-use-cases\" target=\"_blank\" rel=\"noopener\">agent use cases page</a>. These figures are as stated on that page when we checked, and they can change, so confirm them before you plan a campaign."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-ui-checks-grid",
+              "title": "Use cases:",
+              "desc": "OTP, transactional and promotional agents are available. The multi-use type is not available in India, so plan separate agents for service messages and promotions."
+            },
+            {
+              "icon": "bi-sunrise-fill",
+              "title": "Sending hours:",
+              "desc": "the page says businesses can start conversations only between 7 AM and 10 PM, seven days a week."
+            },
+            {
+              "icon": "bi-person-fill-down",
+              "title": "New agents start low:",
+              "desc": "reputation reflects user feedback and spam reports, and every new agent in India starts at low."
+            },
+            {
+              "icon": "bi-people-fill",
+              "title": "Per-user cap:",
+              "desc": "promotional agents are limited by reputation over a rolling 28 days. For initial messages to one user, the page lists 2 for low, 4 for medium and 8 for high reputation."
+            },
+            {
+              "icon": "bi-globe2",
+              "title": "Reach cap:",
+              "desc": "for unique users in 28 days, the page lists 1 million for low, 25 million for medium and 300 million for high."
+            },
+            {
+              "icon": "bi-reply-fill",
+              "title": "Replies are exempt:",
+              "desc": "answers to messages the customer started do not count against these limits."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "Google's <a href=\"https://developers.google.com/business-communications/rcs-business-messaging/whats-new/latest-releases\" target=\"_blank\" rel=\"noopener\">release notes</a> also describe a daily cap on promotional messages one user can receive from all low-reputation agents combined, without giving the number. Transactional agents cannot include offers or promotions, and OTP agents cannot include product information. The practical lesson: start with service messages, build a clean record and keep promotions modest."
+        }
+      ]
+    },
+    {
+      "id": "compliance",
+      "heading": "Consent, DLT and Data Rules",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Your provider can build the pipes, but consent is yours to collect and prove."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-clipboard-check-fill",
+              "title": "Consent:",
+              "desc": "Google's <a href=\"https://developers.google.com/business-communications/rcs-business-messaging/terms-and-policies/aup\" target=\"_blank\" rel=\"noopener\">acceptable use policy</a> asks for consent that is informed, specific, revocable and recorded in an auditable way."
+            },
+            {
+              "icon": "bi-door-closed-fill",
+              "title": "Opt-out:",
+              "desc": "honour a STOP request promptly, across every list."
+            },
+            {
+              "icon": "bi-card-checklist",
+              "title": "TRAI:",
+              "desc": "TRAI's <a href=\"https://trai.gov.in/advice-to-senders\" target=\"_blank\" rel=\"noopener\">advice to senders</a> lists consent registration among the steps to become a registered sender of commercial communication."
+            },
+            {
+              "icon": "bi-question-circle-fill",
+              "title": "DLT and RCS:",
+              "desc": "platform guides differ on whether DLT registration applies to RCS. Ask your provider which registrations cover your traffic, in writing."
+            },
+            {
+              "icon": "bi-shield-lock-fill",
+              "title": "DPDP:",
+              "desc": "the PIB's <a href=\"https://pib.gov.in/PressReleasePage.aspx?PRID=2190655\" target=\"_blank\" rel=\"noopener\">backgrounder on the DPDP Rules, 2025</a> says a Data Fiduciary must give a clear, separate consent notice and that people can withdraw consent at any time."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "The DPDP backgrounder describes an eighteen-month phased compliance period and does not give a date for each provision, so confirm the timetable with your adviser. This is guidance and not legal advice."
+        }
+      ]
+    },
+    {
+      "id": "checklist",
+      "heading": "What to Check Before You Choose a Provider",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Use this list on every first call. Good providers answer plainly."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-patch-check",
+              "title": "Agent launch:",
+              "desc": "who files the launch request, which carriers have they launched on, and who answers the verification email?"
+            },
+            {
+              "icon": "bi-file-earmark-text",
+              "title": "Templates:",
+              "desc": "how are templates registered, and how long do changes take?"
+            },
+            {
+              "icon": "bi-arrow-repeat",
+              "title": "Fallback:",
+              "desc": "does RCS fall back to SMS automatically, and which template does the fallback need?"
+            },
+            {
+              "icon": "bi-speedometer2",
+              "title": "Reputation:",
+              "desc": "how do they help you protect your agent's reputation and stay within the limits?"
+            },
+            {
+              "icon": "bi-journal-check",
+              "title": "Consent tools:",
+              "desc": "can they store consent records, handle STOP and keep an audit trail?"
+            },
+            {
+              "icon": "bi-chat-dots-fill",
+              "title": "Two-way replies:",
+              "desc": "can customers tap buttons and reply, and can your team or a bot answer?"
+            },
+            {
+              "icon": "bi-plug-fill",
+              "title": "Integrations:",
+              "desc": "is there an API, a CRM connection or ready workflows for your order or booking system?"
+            },
+            {
+              "icon": "bi-graph-up",
+              "title": "Reports:",
+              "desc": "do you see delivery, reads, replies and failure reasons?"
+            },
+            {
+              "icon": "bi-receipt",
+              "title": "Pricing in writing:",
+              "desc": "operators set the rates and they can change, so ask for the current rate card and what is included."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "red-flags",
+      "heading": "Red Flags When Comparing Providers",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Walk away, or ask harder questions, when you hear any of these."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-exclamation-triangle-fill",
+              "title": "Guaranteed open or click rates:",
+              "desc": "results depend on your audience, offer and consent, so nobody can promise numbers."
+            },
+            {
+              "icon": "bi-exclamation-triangle-fill",
+              "title": "No mention of limits:",
+              "desc": "a provider who skips reputation and traffic caps will leave you with surprises."
+            },
+            {
+              "icon": "bi-exclamation-triangle-fill",
+              "title": "Someone else's agent:",
+              "desc": "you should send as your own verified brand, not under another company's name."
+            },
+            {
+              "icon": "bi-exclamation-triangle-fill",
+              "title": "Consent treated as optional:",
+              "desc": "buying lists is a path to blocked traffic."
+            },
+            {
+              "icon": "bi-exclamation-triangle-fill",
+              "title": "Vague pricing:",
+              "desc": "if you cannot see what is charged and why, ask for it in writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "samples",
+      "heading": "Message Structures for Delhi NCR Businesses",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Replace [Brand] with your registered name. These are structures, not pre-approved text, and your provider registers the final wording as a template. Hindi and Hinglish text works too, but test how text, buttons and cards display on several phones before you launch."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-house-door-fill",
+              "title": "Site visit confirmation (service):",
+              "desc": "\"Hello {name}, your site visit to [Project] is confirmed for {date} at {time}.\" Buttons: View map, Reschedule."
+            },
+            {
+              "icon": "bi-book-fill",
+              "title": "Fee reminder (service):",
+              "desc": "\"Hello {name}, your fee for {course} is due on {date}.\" Buttons: Pay now, Talk to us."
+            },
+            {
+              "icon": "bi-box-seam-fill",
+              "title": "Order update (service):",
+              "desc": "a card with the order number, status and a Track order button."
+            },
+            {
+              "icon": "bi-cart-check-fill",
+              "title": "Cart reminder (promotional):",
+              "desc": "a short carousel of the items left behind, sent only to customers who opted in."
+            },
+            {
+              "icon": "bi-suitcase-fill",
+              "title": "Booking confirmation (service):",
+              "desc": "a card with dates and details and an Add to calendar action."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/image/dec21(2).webp",
+          "alt": "RCS message structures for Delhi NCR businesses: visit confirmation, fee reminder, order update and cart reminder"
+        }
+      ]
+    },
+    {
+      "id": "reach",
+      "heading": "Reach, Fallback and Hindi Content",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Not every customer will see an RCS message. It needs an RCS-capable phone and network, and support varies by operator and device. Business RCS on iPhone also depends on the carrier, so ask your provider which networks and phones it can reach today."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-phone-fill",
+              "title": "RCS first:",
+              "desc": "rich and branded where the phone supports it."
+            },
+            {
+              "icon": "bi-envelope-paper-fill",
+              "title": "SMS next:",
+              "desc": "reaches any phone with coverage and needs its own registered template. See our <a href=\"/blogs/rcs-vs-sms-key-differences-and-which-is-better-for-business/\">RCS vs SMS guide</a>."
+            },
+            {
+              "icon": "bi-whatsapp",
+              "title": "WhatsApp as a third path:",
+              "desc": "for customers who prefer it, with separate opt-in."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "html": "Record each customer's preferred channel and respect it. Compare results against a baseline you note before you start, and do not trust published uplift numbers over your own."
+        }
+      ]
+    },
+    {
+      "id": "why-ojiva",
+      "heading": "How Ojiva AI Helps Delhi NCR Businesses",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "Ojiva AI is a Bengaluru (Bangalore) based CPaaS company and Meta Business Partner offering RCS, WhatsApp, Bulk SMS, AI voice and OTP on one platform. We are not based in Delhi, and for RCS that is not a barrier, because messages travel over carrier networks."
+        },
+        {
+          "type": "icon-list",
+          "items": [
+            {
+              "icon": "bi-chat-square-text-fill",
+              "title": "RCS agent and templates:",
+              "desc": "help with a verified <a href=\"/rcs/\">RCS</a> agent and template registration."
+            },
+            {
+              "icon": "bi-layers-fill",
+              "title": "One platform, several channels:",
+              "desc": "RCS, WhatsApp, SMS and voice, so a customer who cannot get one gets another."
+            },
+            {
+              "icon": "bi-plug-fill",
+              "title": "Integrations:",
+              "desc": "triggers from your CRM, booking or order system, with replies written back."
+            },
+            {
+              "icon": "bi-graph-up",
+              "title": "Reports with reasons:",
+              "desc": "live reports that explain failures so you can tell which are yours to fix."
+            },
+            {
+              "icon": "bi-laptop-fill",
+              "title": "Remote onboarding:",
+              "desc": "Delhi NCR teams work with us over calls and email, with no office visit needed."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "/image/dec21(3).webp",
+          "alt": "Ojiva AI RCS, WhatsApp and SMS platform for Delhi NCR businesses"
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "heading": "Conclusion: Choose on Approvals, Limits and Honesty",
+      "blocks": [
+        {
+          "type": "p",
+          "html": "The best RCS messaging provider in Delhi is the one that gets your agent verified, explains Google's India limits before you hit them, keeps your consent records clean and gives you reports you can trust. Its address matters far less. Start with service messages, add promotions carefully and keep SMS as your fallback."
+        },
+        {
+          "type": "p",
+          "html": "To plan RCS for your Delhi NCR business, <a href=\"/book-demo/\">book a free demo</a> with Ojiva AI, or explore our <a href=\"/rcs/\">RCS</a> and <a href=\"/sms/\">Bulk SMS</a> services. Rules and operator support change, so confirm the details before you launch. Conversations that convert start with a message people are glad to receive."
+        }
+      ]
+    },
+    {
+      "id": "author",
+      "heading": null,
+      "blocks": []
+    },
+    {
+      "id": "related-blogs",
+      "heading": "",
+      "blocks": [
+        {
+          "type": "related",
+          "items": [
+            {
+              "title": "How to Get a Verified Google RCS Business Agent in India",
+              "href": "/blogs/verified-google-rcs-business-agent-india/"
+            },
+            {
+              "title": "RCS Verified Sender in India: What the Checkmark Proves",
+              "href": "/blogs/rcs-verified-sender-india/"
+            },
+            {
+              "title": "How to Run an RCS Campaign in India",
+              "href": "/blogs/how-to-run-an-rcs-campaign-india/"
+            },
+            {
+              "title": "RCS vs SMS: Key Differences and Which Is Better for Business",
+              "href": "/blogs/rcs-vs-sms-key-differences-and-which-is-better-for-business/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "heading": "Frequently Asked Questions",
+      "blocks": [
+        {
+          "type": "accordion",
+          "items": [
+            {
+              "q": "What does an RCS messaging provider do?",
+              "a": "<p>A provider connects your business to the RCS network. It helps you create and launch a verified RCS agent, registers your message templates, gives you a dashboard or API to send, handles an SMS fallback for phones that cannot receive RCS and supplies delivery and reply reports. You still own the brand details, the consent records and the message content.</p>"
+            },
+            {
+              "q": "Do I need an RCS provider based in Delhi?",
+              "a": "<p>No. RCS messages travel over carrier networks, so the provider's office matters far less than its coverage, approvals, support and reporting. Choose on how well it handles agent launch, templates, fallback and consent, and on how quickly it answers your questions, not on its address.</p>"
+            },
+            {
+              "q": "How does a business get a verified RCS agent in India?",
+              "a": "<p>Per Google's launch documentation, a brand representative with authority verifies the agent details and your right to manage the agent, then Google, the carriers or both approve the launch. Some carriers run their own approval and may need a direct agreement. Your provider normally handles the console steps, but someone at your company must answer the verification email. See our <a href=\"/blogs/verified-google-rcs-business-agent-india/\">verified Google RCS Business agent guide</a>.</p>"
+            },
+            {
+              "q": "What can a new RCS agent send in India?",
+              "a": "<p>Google's rules say new agents in India start with a low reputation, and promotional agents are limited by reputation over a rolling 28-day period. Google lists OTP, transactional and promotional use cases for India and says the multi-use type is not available there. Many businesses start with service and transactional messages and add promotions later. Confirm the current limits on Google's page, as they can change.</p>"
+            },
+            {
+              "q": "Do customers need an app to receive RCS messages?",
+              "a": "<p>No separate app is needed, because RCS arrives in the phone's default messaging app. The customer does need an RCS-capable phone and network, and support varies by operator and device, so keep an SMS or WhatsApp fallback.</p>"
+            },
+            {
+              "q": "Does RCS need DLT registration in India?",
+              "a": "<p>Platform guides do not agree. Some say TRAI's DLT framework covers both SMS and RCS, while others say DLT is not required for RCS. Ask your provider which registrations apply to your traffic and get the answer in writing, and record customer consent either way. This is guidance and not legal advice.</p>"
+            },
+            {
+              "q": "Can I send promotional RCS messages to anyone in Delhi NCR?",
+              "a": "<p>No. Send only to people who agreed to hear from you, keep a record of that consent and honour STOP requests quickly. Google's policy asks for informed, specific, revocable consent, and TRAI lists consent registration among the steps for registered senders of commercial messages. Promotions also count against Google's traffic limits for your agent.</p>"
+            },
+            {
+              "q": "How do I start with RCS for my Delhi business?",
+              "a": "<p>List the messages you send today, choose one or two that gain from buttons or cards, such as order updates or visit confirmations, and collect consent. Then ask a provider to launch a verified agent, register your templates and set up SMS fallback. Test on several phones and record a baseline before you compare results.</p>"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
